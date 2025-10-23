@@ -1,0 +1,49 @@
+# 简历处理系统配置文件
+# 请根据实际情况修改以下配置
+
+# 飞书开放平台配置
+feishu:
+  # 应用ID - 在飞书开放平台创建应用后获得
+  app_id: "cli_xxxxxxxxxxxxxxxxx"
+
+  # 应用密钥 - 在飞书开放平台应用管理页面获得
+  app_secret: "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+  # 日志级别：DEBUG, INFO, WARNING, ERROR, CRITICAL
+  log_level: "WARNING"
+
+# 多维表格配置
+table:
+  # 多维表格的app_token - 在多维表格URL中获得
+  # 例：https://example.feishu.cn/base/bascnxxxxxxxxxxxxxxxxx?table=tblxxxxxxxxxxxxxxxxx
+  # 其中 bascnxxxxxxxxxxxxxxxxx 就是 app_token
+  app_token: "bascnxxxxxxxxxxxxxxxxx"
+
+  # 数据表ID - 在多维表格URL中获得
+  # 例：https://example.feishu.cn/base/bascnxxxxxxxxxxxxxxxxx?table=tblxxxxxxxxxxxxxxxxx
+  # 其中 tblxxxxxxxxxxxxxxxxx 就是 table_id
+  table_id: "tblxxxxxxxxxxxxxxxxx"
+
+  # 视图ID（可选）- 如果需要指定特定视图
+  view_id: ""
+
+# 处理配置
+processing:
+  # MinerU处理方法
+  # auto: 自动选择（推荐）
+  # txt: 文本模式（适合文本型PDF）
+  # ocr: OCR模式（适合扫描型PDF）
+  # vlm: 视觉语言模型（最高精度，需要GPU）
+  mineru_method: "auto"
+
+  # 批处理大小
+  batch_size: 100
+
+  # 输出格式列表
+  output_formats:
+    - "json"     # 完整的JSON格式
+    - "feishu"   # 飞书表格格式
+    - "csv"      # CSV格式（可选）
+
+  # 临时文件目录（为空则使用系统临时目录）
+  temp_dir: ""
