@@ -306,7 +306,7 @@ def process(input_file: str, output_file: str, method: str, output_format: str):
         result = processor.process_resume(input_file, method)
 
         if result.success and result.resume_data:
-            click.echo(f"\n✅ 处理成功!")
+            click.echo(f"\n处理成功!")
             click.echo(f"   文件: {result.resume_data.来源文件名}")
             click.echo(f"   姓名: {result.resume_data.姓名 or '未识别'}")
             click.echo(f"   手机: {result.resume_data.手机号 or '未识别'}")

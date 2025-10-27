@@ -1,0 +1,296 @@
+{
+  "total": 34,
+  "success": 22,
+  "failed": 12,
+  "errors": [
+    {
+      "row": 44,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 433,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 541,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 542,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 543,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 544,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 545,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 546,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 547,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 548,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 549,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 550,
+      "error": "没有简历文件"
+    }
+  ],
+  "details": [
+    {
+      "row": 44,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 47,
+      "original_status": "待人工",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 57,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 58,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 66,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 67,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 120,
+      "original_status": "待人工",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 154,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 190,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 237,
+      "original_status": "待人工",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 272,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 287,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 308,
+      "original_status": "待人工",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 351,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 383,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 391,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 433,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 449,
+      "original_status": "待人工",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 471,
+      "original_status": "待人工",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 472,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 484,
+      "original_status": "待人工",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 511,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 519,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 522,
+      "original_status": "失败",
+      "retry_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "row": 541,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 542,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 543,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 544,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 545,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 546,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 547,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 548,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 549,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    },
+    {
+      "row": 550,
+      "original_status": "未处理",
+      "retry_count": 1,
+      "success": false,
+      "error": "没有简历文件"
+    }
+  ],
+  "generated_at": "2025-10-27T23:47:14.432729"
+}

@@ -1,0 +1,334 @@
+[
+    {
+        "type": "image",
+        "img_path": "images/e473cff96dea4e8a71ef89fb6bc490415a5f989d4022b1ca1128abbb9aa20f87.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            72,
+            39,
+            304,
+            231
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "李梦雨",
+        "text_level": 1,
+        "bbox": [
+            139,
+            242,
+            225,
+            263
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "求职意向：UI/UX设计师",
+        "bbox": [
+            77,
+            273,
+            280,
+            290
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/30dcf4b2a0cff276e8d6dfe365fb9c1526ef02bfab0b377dc02001d81a3e41d4.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>个人信息</td><td>Personal Information</td></tr><tr><td>出生年月</td><td>2000.04.01</td></tr><tr><td>政治面貌</td><td>共青团员</td></tr><tr><td>学历</td><td>研一在读</td></tr><tr><td>在读院校</td><td>武汉科技大学</td></tr><tr><td>专业</td><td>产品设计</td></tr></table>",
+        "bbox": [
+            35,
+            309,
+            342,
+            477
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/c99f057c98976cc6e71024a1da579fdc16415011da1bb8331c127c346291688d.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>联系方式</td><td>Contact Info</td></tr><tr><td>手机号码</td><td>18327026122</td></tr><tr><td>邮箱</td><td>694152787@qq.com</td></tr></table>",
+        "bbox": [
+            35,
+            500,
+            342,
+            581
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/64dc80db6682d5acde49ee673252f8b1db8459b01a60bcd97b4266ad5e2e7f92.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>软件技能</td><td>Skills Info</td></tr><tr><td>CET-4</td><td>普通话二级甲等</td></tr><tr><td>Ps</td><td>Ai</td></tr><tr><td>E</td><td></td></tr></table>",
+        "bbox": [
+            35,
+            617,
+            341,
+            790
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人概述 Personal Overview",
+        "bbox": [
+            40,
+            827,
+            315,
+            845
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "具备良好的视觉表现能力与交互思维能力具备良好的逻辑思维和沟通表达能力，学习能力与抗压能力",
+        "bbox": [
+            36,
+            870,
+            344,
+            927
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            436,
+            61,
+            522,
+            80
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/5d939f3732c4514eefe403cf0b893dfe99e031d6ef2424d845a30b7191d9f09d.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>2023-至今 O</td><td>武汉科技大学艺术与设计学院-硕士</td></tr><tr><td></td><td>产品设计 排名：前5%</td></tr><tr><td></td><td></td></tr><tr><td>O 2019-2023</td><td>武汉科技大学艺术与设计学院-本科</td></tr><tr><td></td><td>产品设计 排名：前10%</td></tr></table>",
+        "bbox": [
+            435,
+            100,
+            862,
+            190
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "获奖经历（2024）",
+        "text_level": 1,
+        "bbox": [
+            436,
+            211,
+            600,
+            230
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校二等奖学金第八届米兰设计周国赛三等奖第十八届中国好创意国赛三等奖第十八届中国好创意省赛三等奖第八届米兰设计周省赛二等奖第五届东方创意之星省赛一等奖第八届米兰设计周省赛三等奖",
+        "bbox": [
+            438,
+            250,
+            682,
+            355
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            705,
+            251,
+            947,
+            355
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目经历",
+        "text_level": 1,
+        "bbox": [
+            436,
+            378,
+            522,
+            396
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "C端 快手团购感知体验优化",
+        "text_level": 1,
+        "bbox": [
+            440,
+            426,
+            668,
+            444
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "通过自查及用户访谈发掘快手本地生活团购链路界面的交互问题，同时利用竞品分析辅助设计的执行，针对不同用户群体的需求与痛点进行整体感知体验优化，最终输出相应交互与视觉稿",
+        "bbox": [
+            438,
+            450,
+            946,
+            498
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "运营 曹操出行领券套餐页视觉设计",
+        "text_level": 1,
+        "bbox": [
+            442,
+            520,
+            726,
+            538
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "根据运营需求确定项目主导视觉风格，通过AI辅助再用PS二次优化设计产出H5出行领券页视觉、弹窗、banner、开屏页等内容",
+        "bbox": [
+            438,
+            545,
+            932,
+            577
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工业设计 青竹画材儿童马克笔与艺考生颜料盒设计",
+        "text_level": 1,
+        "bbox": [
+            440,
+            597,
+            857,
+            615
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "根据客户需求对现有市场以及用户进行调研，挖掘用户使用痛点与机会点，从人机工程、外观造型、产品材质等方面进行设计工作，对现有产品进行改良",
+        "bbox": [
+            438,
+            623,
+            947,
+            672
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校园经历",
+        "text_level": 1,
+        "bbox": [
+            438,
+            706,
+            522,
+            724
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "艺术与设计学院艺术团优秀团员",
+        "text_level": 1,
+        "bbox": [
+            442,
+            751,
+            702,
+            769
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2019.9-2020.6 ",
+        "bbox": [
+            823,
+            752,
+            946,
+            767
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.完成各类活动共5场，协助举办千人元旦晚会活动，参与 校园心理话剧”获得校级二等奖2.协助学生会主席协调负责部门的管理并参与决策工作",
+        "bbox": [
+            436,
+            776,
+            946,
+            830
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "学术部优秀部员",
+        "text_level": 1,
+        "bbox": [
+            442,
+            845,
+            571,
+            862
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2023.9-2024.6 ",
+        "bbox": [
+            821,
+            845,
+            946,
+            859
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.协助举办学院讲座十余场，负责学院讲座举办各类文档资料的撰写整理和存档工作",
+        "bbox": [
+            438,
+            869,
+            942,
+            902
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.负责学院学生的奖学金参与、评定与统计工作",
+        "bbox": [
+            438,
+            910,
+            793,
+            927
+        ],
+        "page_idx": 0
+    }
+]

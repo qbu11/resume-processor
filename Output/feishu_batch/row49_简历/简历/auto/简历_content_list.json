@@ -1,0 +1,376 @@
+[
+    {
+        "type": "image",
+        "img_path": "images/1ad651df632ff727e21b937c95cffc998057aefd49a86aef9a1d004820498b02.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            73,
+            34,
+            221,
+            96
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "许佳琪 ",
+        "text_level": 1,
+        "bbox": [
+            278,
+            40,
+            395,
+            55
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育经历2020-10至2024-06",
+        "bbox": [
+            74,
+            126,
+            258,
+            151
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "英语本科",
+        "bbox": [
+            812,
+            142,
+            919,
+            151
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业技能",
+        "text_level": 1,
+        "bbox": [
+            80,
+            182,
+            179,
+            193
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "英语已过专业四级；辅修会计；二外日语，会基本读写；熟练使用Word，office等协公软件：性格开朗活泼，热心肠，喜欢唱歌和旅游；乐于助人，多次参加学校志愿者服务活动；为人诚实守信，做事严谨，有较强的时间观念；具备一定的交流能力和团队精神，责任感很强，注重集体利益；有较强的好奇心，喜欢挑战自己，适应能力较强；综合素质较好，能坚持原则，乐于激发自身潜力；懂得人情世故，善于虚心向他人请教，乐于倾听他人建议。",
+        "bbox": [
+            75,
+            198,
+            918,
+            243
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工作经历",
+        "text_level": 1,
+        "bbox": [
+            79,
+            270,
+            179,
+            280
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2023-07至2023-09 ",
+        "bbox": [
+            79,
+            286,
+            253,
+            294
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "英孚教育",
+        "bbox": [
+            462,
+            286,
+            534,
+            294
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "助教老师",
+        "bbox": [
+            846,
+            286,
+            919,
+            294
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "负责协助主教老师顺利开展课程，维持课堂纪律，管理班级，安抚小朋友情绪，负责小朋友安全和需求",
+        "bbox": [
+            81,
+            298,
+            850,
+            307
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校内荣誉",
+        "text_level": 1,
+        "bbox": [
+            78,
+            337,
+            179,
+            347
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/5225bf2004c2d1b02c6f7503be6284dc0521ccbeb3021a1358ae7c41896e85c6.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>2023-05</td><td>学院优秀共青团员</td></tr><tr><td>2023-03</td><td>第一届中国文化外语微视频大赛一等奖</td></tr><tr><td>2022-12</td><td>2021-2022学年学院单科奖学金</td></tr><tr><td>2022-12</td><td>2021-2022学年学院一等奖学金</td></tr><tr><td>2022-09</td><td>&quot;外研社·国才杯&quot;全国英语演讲大赛三等奖</td></tr><tr><td>2021-12</td><td>2020-2021学年学院二等奖学金</td></tr><tr><td>2021-11</td><td>&quot;外研社·国才杯&quot;全国英语演讲大赛优秀奖</td></tr></table>",
+        "bbox": [
+            71,
+            350,
+            929,
+            505
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校内职务",
+        "text_level": 1,
+        "bbox": [
+            78,
+            532,
+            179,
+            542
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2020-10至2021-10 ",
+        "bbox": [
+            76,
+            548,
+            254,
+            556
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "大学生艺术团干部",
+        "bbox": [
+            778,
+            547,
+            921,
+            556
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "学生会宣传部干部",
+        "bbox": [
+            778,
+            579,
+            921,
+            588
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2020-10至2021-11 ",
+        "bbox": [
+            76,
+            612,
+            253,
+            620
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "珠江日报英语编辑",
+        "bbox": [
+            778,
+            611,
+            921,
+            620
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "收集资料，撰写文稿，翻译成英文并核对，挑选报纸作品",
+        "bbox": [
+            78,
+            625,
+            508,
+            633
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2020-10至2022-06 ",
+        "bbox": [
+            78,
+            644,
+            256,
+            652
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "参加平时的英语角活动，参加英语话剧比赛，并排练，组织成员训练口语",
+        "bbox": [
+            76,
+            657,
+            628,
+            665
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "英语社干部",
+        "bbox": [
+            829,
+            644,
+            921,
+            652
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "资格证书",
+        "text_level": 1,
+        "bbox": [
+            78,
+            693,
+            179,
+            703
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "大学英语四级",
+        "bbox": [
+            78,
+            708,
+            184,
+            716
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/23faf51e2b81aaa15f28cc9f21b8a260d3707b44347010392bd919e8ada3cd19.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            79,
+            721,
+            204,
+            764
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "大学英语六级",
+        "text_level": 1,
+        "bbox": [
+            78,
+            777,
+            184,
+            785
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/0f47ec7bcfd5a56d725a3cae3bd4dffde3dc919d66623382a68c8b1d3fbfa08a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            79,
+            791,
+            201,
+            833
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "普通话水平测试",
+        "text_level": 1,
+        "bbox": [
+            78,
+            846,
+            201,
+            854
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/98158c0888f0ef19ee99e957d3151b53ec87101df63aba43ae7d5060e6afd412.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            79,
+            859,
+            202,
+            901
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "英语专业四级",
+        "text_level": 1,
+        "bbox": [
+            78,
+            915,
+            184,
+            923
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/6fe6239176ff2068c1e345b91d5218b1aad10142d6868e26b0dc8f14a607b8cc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            80,
+            928,
+            201,
+            970
+        ],
+        "page_idx": 0
+    }
+]

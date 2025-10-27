@@ -1,0 +1,254 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        252,
+                        74,
+                        343,
+                        100
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                249,
+                                71,
+                                345,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        249,
+                                        71,
+                                        345,
+                                        104
+                                    ],
+                                    "score": 1.0,
+                                    "content": "个人简历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        46,
+                        107,
+                        547,
+                        755
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                46,
+                                107,
+                                547,
+                                755
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        107,
+                                        547,
+                                        755
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                107,
+                                                547,
+                                                755
+                                            ],
+                                            "score": 0.963,
+                                            "html": "<table><tr><td rowspan=1 colspan=7>基本信息</td></tr><tr><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>孔一宁</td><td rowspan=1 colspan=1>出生年月</td><td rowspan=1 colspan=1>2003.03.29</td><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>群众</td><td rowspan=3 colspan=1></td></tr><tr><td rowspan=1 colspan=1>民族</td><td rowspan=1 colspan=1>满族</td><td rowspan=1 colspan=1>性  别</td><td rowspan=1 colspan=1>女</td><td rowspan=1 colspan=1>学   历</td><td rowspan=1 colspan=1>本科</td></tr><tr><td rowspan=1 colspan=1>联系电话</td><td rowspan=1 colspan=1>15940330329</td><td rowspan=1 colspan=1>身  高</td><td rowspan=1 colspan=1>158cm</td><td rowspan=1 colspan=1>体  重</td><td rowspan=1 colspan=1>45kg</td></tr><tr><td rowspan=1 colspan=1>现居地址</td><td rowspan=1 colspan=1>辽宁省沈阳市</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>沈阳工学院</td><td rowspan=1 colspan=1>求职意向</td><td rowspan=1 colspan=2>财务岗、会计岗</td></tr><tr><td rowspan=1 colspan=1>教育背景</td><td rowspan=1 colspan=6>2021.07-2025.06             沈阳工学院                              会计 (本科)主修课程：基础会计学、中级财务会计、高级财务会计、经济法、税法、成本会计、经济学概论、财务管理学、管理会计</td></tr><tr><td rowspan=1 colspan=1>获奖情况</td><td rowspan=1 colspan=6>2021.07-2025.06             沈阳工学院2022一2023学年，通过国家级四级英语考试</td></tr><tr><td rowspan=1 colspan=1>实践经历</td><td rowspan=1 colspan=6>2021.07-2025.06             沈阳工学院职责描述：1、曾担任经济与管理学院团总支学生会文艺部预备干事2、曾任uniquevoice 音乐社团副部3、参加商科比赛4、2024年1月~7月于合肥和君纵达数据科技有限公司实习5、其他：社会性质兼职等</td></tr><tr><td rowspan=1 colspan=1>业务特长</td><td rowspan=1 colspan=6>1、熟悉会计法律法规，可以熟练运用财务软件，清晰有条理的完成任务。具有创新性思维。2、可以准确无误的完成会计工作，熟悉每一笔业务的发生往来，可以做到准确记录;做到正确核算，监督。3、能熟练使用办公软件，制作文档，表格以及演示文稿。</td></tr><tr><td rowspan=1 colspan=1>自我评价</td><td rowspan=1 colspan=6>性格开朗大方，社交能力强，动手能力强，有很好的语言表达能力和组织能力，为人和善，诚信带人，理解能力强，以及高的热情对待事物，有独立思考能力。</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "502d24d41e4a174d012d2a1a2589987d100a06e03db731f95bc785b6105eb91b.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        107,
+                                        547,
+                                        323.0
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                },
+                                {
+                                    "bbox": [
+                                        46,
+                                        323.0,
+                                        547,
+                                        539.0
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                },
+                                {
+                                    "bbox": [
+                                        46,
+                                        539.0,
+                                        547,
+                                        755.0
+                                    ],
+                                    "spans": [],
+                                    "index": 3
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        252,
+                        74,
+                        343,
+                        100
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                249,
+                                71,
+                                345,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        249,
+                                        71,
+                                        345,
+                                        104
+                                    ],
+                                    "score": 1.0,
+                                    "content": "个人简历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        46,
+                        107,
+                        547,
+                        755
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                46,
+                                107,
+                                547,
+                                755
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        107,
+                                        547,
+                                        755
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                107,
+                                                547,
+                                                755
+                                            ],
+                                            "score": 0.963,
+                                            "html": "<table><tr><td rowspan=1 colspan=7>基本信息</td></tr><tr><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>孔一宁</td><td rowspan=1 colspan=1>出生年月</td><td rowspan=1 colspan=1>2003.03.29</td><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>群众</td><td rowspan=3 colspan=1></td></tr><tr><td rowspan=1 colspan=1>民族</td><td rowspan=1 colspan=1>满族</td><td rowspan=1 colspan=1>性  别</td><td rowspan=1 colspan=1>女</td><td rowspan=1 colspan=1>学   历</td><td rowspan=1 colspan=1>本科</td></tr><tr><td rowspan=1 colspan=1>联系电话</td><td rowspan=1 colspan=1>15940330329</td><td rowspan=1 colspan=1>身  高</td><td rowspan=1 colspan=1>158cm</td><td rowspan=1 colspan=1>体  重</td><td rowspan=1 colspan=1>45kg</td></tr><tr><td rowspan=1 colspan=1>现居地址</td><td rowspan=1 colspan=1>辽宁省沈阳市</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>沈阳工学院</td><td rowspan=1 colspan=1>求职意向</td><td rowspan=1 colspan=2>财务岗、会计岗</td></tr><tr><td rowspan=1 colspan=1>教育背景</td><td rowspan=1 colspan=6>2021.07-2025.06             沈阳工学院                              会计 (本科)主修课程：基础会计学、中级财务会计、高级财务会计、经济法、税法、成本会计、经济学概论、财务管理学、管理会计</td></tr><tr><td rowspan=1 colspan=1>获奖情况</td><td rowspan=1 colspan=6>2021.07-2025.06             沈阳工学院2022一2023学年，通过国家级四级英语考试</td></tr><tr><td rowspan=1 colspan=1>实践经历</td><td rowspan=1 colspan=6>2021.07-2025.06             沈阳工学院职责描述：1、曾担任经济与管理学院团总支学生会文艺部预备干事2、曾任uniquevoice 音乐社团副部3、参加商科比赛4、2024年1月~7月于合肥和君纵达数据科技有限公司实习5、其他：社会性质兼职等</td></tr><tr><td rowspan=1 colspan=1>业务特长</td><td rowspan=1 colspan=6>1、熟悉会计法律法规，可以熟练运用财务软件，清晰有条理的完成任务。具有创新性思维。2、可以准确无误的完成会计工作，熟悉每一笔业务的发生往来，可以做到准确记录;做到正确核算，监督。3、能熟练使用办公软件，制作文档，表格以及演示文稿。</td></tr><tr><td rowspan=1 colspan=1>自我评价</td><td rowspan=1 colspan=6>性格开朗大方，社交能力强，动手能力强，有很好的语言表达能力和组织能力，为人和善，诚信带人，理解能力强，以及高的热情对待事物，有独立思考能力。</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "502d24d41e4a174d012d2a1a2589987d100a06e03db731f95bc785b6105eb91b.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        107,
+                                        547,
+                                        323.0
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                },
+                                {
+                                    "bbox": [
+                                        46,
+                                        323.0,
+                                        547,
+                                        539.0
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                },
+                                {
+                                    "bbox": [
+                                        46,
+                                        539.0,
+                                        547,
+                                        755.0
+                                    ],
+                                    "spans": [],
+                                    "index": 3
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [],
+            "page_idx": 1,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [],
+            "para_blocks": []
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "2.5.4"
+}

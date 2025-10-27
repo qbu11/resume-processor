@@ -1,0 +1,586 @@
+[
+    {
+        "type": "image",
+        "img_path": "images/04bfdef0d05f8f874d90a48f090e70329538c4a126a5d2502e342718f1e40d90.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            48,
+            58,
+            183,
+            193
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "苏哲",
+        "text_level": 1,
+        "bbox": [
+            240,
+            58,
+            312,
+            85
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "性别 : 女身高：163cm学历：研究生",
+        "bbox": [
+            237,
+            108,
+            347,
+            164
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "电话: 13928214890户籍：广东省佛山市顺德区邮箱: 13928214890@163.com",
+        "bbox": [
+            499,
+            111,
+            767,
+            167
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育经历",
+        "text_level": 1,
+        "bbox": [
+            43,
+            217,
+            143,
+            236
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "核心课程：金融理论和实践，金融衍生品，外汇市场，商业项目管理，市场营销",
+        "bbox": [
+            229,
+            262,
+            829,
+            277
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "澳洲蒙纳什大学",
+        "bbox": [
+            798,
+            283,
+            925,
+            300
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "会计 | 本科核心课程：财务会计，管理会计，公司法，商法，税法，宏观经济，微观经济",
+        "bbox": [
+            221,
+            306,
+            806,
+            345
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "实习经历",
+        "text_level": 1,
+        "bbox": [
+            43,
+            396,
+            141,
+            416
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021.12.20 2022.02.20 ",
+        "bbox": [
+            221,
+            402,
+            447,
+            418
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "广东金宜会计师事务所有限公司",
+        "bbox": [
+            668,
+            403,
+            925,
+            419
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "审计助理",
+        "text_level": 1,
+        "bbox": [
+            221,
+            432,
+            297,
+            448
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "数据导入：参与甲方公司财务数据的系统整理工作，主要负责财务数据的导入和初步处理。",
+        "bbox": [
+            222,
+            457,
+            900,
+            472
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "通过熟练运用Excel的功能（如透视表、数据验证、条件格式等），对财务数据进行细致的计算、分类和筛选，确保每一项数据被正确管理；",
+        "bbox": [
+            219,
+            477,
+            913,
+            510
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目助理：深度参与多个审计环节的实施。具体工作包括协助收集审计证据、参与库存盘点以及固定资产清查。参与的盘点工作包括对公司的存货和固定资产进行实地检查，确保账面记录与实际资产情况相符；",
+        "bbox": [
+            221,
+            513,
+            926,
+            568
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "信息核对：负责对审计报告和各类审计证据进行详细的校对，确保报告中的所有信息与实际数据相符。在核对过程中，保持高度的细致和严谨，确保任何细节都不被遗漏。",
+        "bbox": [
+            219,
+            571,
+            923,
+            606
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校园经历",
+        "text_level": 1,
+        "bbox": [
+            43,
+            654,
+            141,
+            673
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2022.01 2022.09学校社团：粤语社财务部部长",
+        "bbox": [
+            219,
+            658,
+            400,
+            674
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            783,
+            659,
+            928,
+            675
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            221,
+            688,
+            313,
+            704
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "财务管理：负责社团财务的记录，分类，调整和报销等工作，保证社团收支平衡及其财务数据的准确性；  \n赞助洽谈：制作赞助等合作方案，与相关赞助商的负责人跟进沟通；  \n人员纳新：参与制定人员纳新计划，负责财务部换届纳新，确保部门培训计划的顺利实施；会议记录：负责记录每次社团开会的会议内容，与各部门进行沟通协调工作，确保会议内容正确传达并执行。办公技能：基本了解Office办公软件功能，包括Excel，Word，PPT等;  \n语言能力：精通国语，粤语，英语；  \n大学本科时期积极参加多项义工活动。",
+        "bbox": [
+            219,
+            712,
+            930,
+            825
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            221,
+            870,
+            752,
+            926
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/46ddda0342478c9a4fbae5e6f256cd2132d8c18e00445f6ef8f5bdad55986137.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            47,
+            60,
+            177,
+            190
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Zhe Su ",
+        "text_level": 1,
+        "bbox": [
+            221,
+            59,
+            344,
+            86
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Gender : Female  \nHeight：163cm  \nEducation Background：Master",
+        "bbox": [
+            219,
+            125,
+            513,
+            179
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Mobile Phone : 13928214890 Place of origin : Foshan, Guangdong E-mail : 13928214890@163.com ",
+        "bbox": [
+            580,
+            124,
+            905,
+            180
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2023.02 2024.07 ",
+        "bbox": [
+            219,
+            235,
+            390,
+            250
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Education Background ",
+        "bbox": [
+            42,
+            235,
+            164,
+            274
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "University of Sydney ",
+        "bbox": [
+            739,
+            235,
+            930,
+            251
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Finance | Master ",
+        "bbox": [
+            221,
+            258,
+            382,
+            273
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Major Units：Financial theory to applications, Derivative ",
+        "bbox": [
+            221,
+            280,
+            676,
+            296
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Securities, Foreign exchange markets, Project Management in Business, International Marketing ",
+        "bbox": [
+            221,
+            302,
+            816,
+            337
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2020.03 2022.12 ",
+        "bbox": [
+            219,
+            359,
+            395,
+            374
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Monash University ",
+        "bbox": [
+            756,
+            360,
+            930,
+            377
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Accounting | Bachelor ",
+        "bbox": [
+            221,
+            383,
+            429,
+            400
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Major Units：Financial Accounting, Management Accounting, Corporations ",
+        "bbox": [
+            219,
+            406,
+            832,
+            424
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Law, Business Law, Taxation Law, Macroeconomics, Microeconomics ",
+        "bbox": [
+            219,
+            429,
+            798,
+            445
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Job Experience ",
+        "text_level": 1,
+        "bbox": [
+            43,
+            487,
+            196,
+            503
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2021.12.20 2022.02.20 ",
+        "text_level": 1,
+        "bbox": [
+            221,
+            489,
+            448,
+            504
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Guangdong JinYi Certified Public Accountants Co. LTD ",
+        "bbox": [
+            221,
+            512,
+            726,
+            527
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Audit assistant ",
+        "bbox": [
+            221,
+            537,
+            352,
+            554
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Data import: Participated in the systematic organization of client's financial data, primarily responsible for data import and initial processing. Utilized Excel functions proficiently (such as pivot tables, data validation, and conditional formatting) to carefully calculate, classify, and filter financial data, ensuring proper management of each data entry; ",
+        "bbox": [
+            221,
+            565,
+            917,
+            657
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Project Assistant: Actively engaged in the implementation of various audit procedures. Responsibilities included assisting in the collection of audit evidence, participating in inventory counts, and conducting fixed asset verifications. The inventory work involved on-site inspections of company stock and fixed assets to ensure consistency between records and actual holdings. ",
+        "bbox": [
+            221,
+            666,
+            910,
+            759
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Information Verification: Responsible for the detailed review of audit reports and supporting evidence to ensure all information in the reports aligns with the actual data. Throughout the verification process, maintained high accuracy and attention to detail to ensure no information was overlooked. ",
+        "bbox": [
+            221,
+            768,
+            933,
+            843
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2022.01 2022.09 ",
+        "bbox": [
+            221,
+            882,
+            393,
+            898
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Cantonese Student Association ",
+        "bbox": [
+            632,
+            885,
+            921,
+            900
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Finance Department Minister ",
+        "bbox": [
+            221,
+            908,
+            469,
+            924
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Financial management: Responsible for recording, classifying, adjusting and reimbursing the club's financial transactions, ensuring balanced payments and the accuracy of financial data; ",
+        "bbox": [
+            221,
+            937,
+            882,
+            993
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Sponsorship negotiation: Develop sponsorship and partnership plans, responsible for communicating with various sponsors to ensure funding and collaborations; ",
+        "bbox": [
+            221,
+            65,
+            900,
+            101
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Personnel recruitment: Participated in creating personnel recruitment strategies, handled financial department hiring, and ensured efficient development and delivery of department training plans; ",
+        "bbox": [
+            221,
+            113,
+            899,
+            167
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Meeting minutes: Recorded meeting discussions, communicating and coordinating with other departments to ensure the accurate implementation and delivery of decisions. ",
+        "bbox": [
+            221,
+            181,
+            887,
+            235
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Office skills: Basic proficiency in office software functions, including Excel, Word, PowerPoint, and other related tools.   \nLanguage skills: Fluent in Chinese, Cantonese, English;   \nActively participated in many volunteer activities during bachelor period. ",
+        "bbox": [
+            219,
+            277,
+            816,
+            352
+        ],
+        "page_idx": 2
+    }
+]

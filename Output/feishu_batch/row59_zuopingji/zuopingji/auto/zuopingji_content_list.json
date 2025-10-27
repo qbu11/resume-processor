@@ -1,0 +1,479 @@
+[
+    {
+        "type": "text",
+        "text": "个人简历",
+        "text_level": 1,
+        "bbox": [
+            395,
+            41,
+            611,
+            85
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "出生年月 2002.01毕业院校 武汉工程大学学历 本科",
+        "bbox": [
+            474,
+            121,
+            701,
+            185
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "姓名 王雪荣  \n民族汉  \n电话 17755351797  \n邮 箱 1036854675@qq.com  \n住 址 湖北省武汉市  \n求职意向 角色模型设计师",
+        "bbox": [
+            67,
+            121,
+            375,
+            252
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/ed2094587c4d91b4eb53f3c48d2673d002cc1563f2476ae23e035ac3c65b0bd3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            780,
+            120,
+            930,
+            255
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            56,
+            272,
+            158,
+            294
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021.09-2025.06 武汉工程大学 动画 (本科)",
+        "bbox": [
+            54,
+            306,
+            709,
+            326
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程：动画制作技术、造型基础、艺术设计概论、剧本创作、动画原理与运动规律、影视特效设计、人体结构与写生、交互与界面设计",
+        "bbox": [
+            56,
+            329,
+            854,
+            368
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "实习经历",
+        "text_level": 1,
+        "bbox": [
+            55,
+            384,
+            158,
+            405
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2023-07至2023-09 美术培训机构 美术老师",
+        "bbox": [
+            52,
+            426,
+            801,
+            446
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主要负责初高中学生的素描速写的教学等。",
+        "bbox": [
+            55,
+            449,
+            411,
+            467
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2024.01-2024.04 武汉深夜数字艺术传播有限公司 初级建模师 (实习生)",
+        "bbox": [
+            45,
+            493,
+            857,
+            511
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "积极参加公司组织的培训课程，学习了很多知识，提升了自己的软件技能，提升了自己的专业素养。",
+        "bbox": [
+            50,
+            515,
+            850,
+            533
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "在实习过程中，主动向领导和同事请教问题，不断改进自己的工作方法，提高了工作质量和效率。",
+        "bbox": [
+            52,
+            536,
+            837,
+            554
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校内实践",
+        "text_level": 1,
+        "bbox": [
+            56,
+            585,
+            160,
+            606
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021.10-2022.09 ",
+        "bbox": [
+            54,
+            623,
+            203,
+            639
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "学生会",
+        "bbox": [
+            416,
+            622,
+            477,
+            640
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "干事",
+        "bbox": [
+            745,
+            623,
+            788,
+            640
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "跟随学生会团队配合学校举办大小活动。",
+        "bbox": [
+            57,
+            645,
+            391,
+            663
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校内活动的举办前期的PPT的制作，中期与需参加的老师与同学沟通。后期进行了活动的收尾阶段，保证了整个活动的完整性。",
+        "bbox": [
+            52,
+            666,
+            942,
+            705
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "软件技能",
+        "text_level": 1,
+        "bbox": [
+            56,
+            724,
+            160,
+            746
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Maya/ZBrush/3dsMax/photoshop/knald/MarmosetToolbag/ MarvelousDesigner/Substance3DPainter ",
+        "bbox": [
+            54,
+            761,
+            516,
+            794
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自我评价",
+        "text_level": 1,
+        "bbox": [
+            57,
+            815,
+            157,
+            837
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "在个人性格方面，我性格开朗乐观，总是以积极的心态面对生活和工作中的各种挑战。无论遇到多大的困难，都能保持微笑，坚信办法总比问题多，这种乐观的态度也常常感染着身边的人，为团队带来正能量。",
+        "bbox": [
+            52,
+            862,
+            949,
+            902
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "在工作态度上，高度责任心，对工作认真负责，注重细节，始终以高标准要求自己，确保任务的高质量完成。具有强烈的团队合作精神，善于与不同的人沟通协作，能够充分发挥自己的优势，为团队目标的实现贡献力量。具备出色的学习能力，能够快速适应新环境和新任务，不断学习新知识和新技能，提升自己的综合素质。",
+        "bbox": [
+            52,
+            905,
+            948,
+            967
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人作品集",
+        "text_level": 1,
+        "bbox": [
+            592,
+            351,
+            998,
+            528
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "王雪荣 2024",
+        "bbox": [
+            806,
+            573,
+            999,
+            635
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/6d9041e590c329c81800c4c5568b5f91131af0367c3e5b5d6d55b3a032d292f7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            15,
+            66,
+            980,
+            929
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/5a8c81c75b58014c1519fc24397695a72b48499da5b549abc01f0a2b2ce9c8a3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            32,
+            120,
+            832,
+            887
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            243,
+            125,
+            982,
+            882
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/e064140a0b743dea872b218bc1528c0890814d5e9e2caac3bfd2ee402d4d93cf.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            2,
+            69,
+            983,
+            977
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/60c5c19f3e032461356cf9f43eb2ff6cf34e530bdda193c696d4baf9c4f02abc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            201,
+            107,
+            980,
+            913
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            15,
+            112,
+            709,
+            925
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/d6e3564f063dd4c45089717d39940310c6583fb2c9f5b5802dfdc42e1891cdb1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            0,
+            1,
+            1000,
+            998
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/5f9789a0e59ef6b77123ff9d7a0414bf54c706aa9793cf93bcbf6f41d39c6f1b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            16,
+            43,
+            985,
+            964
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/21706453e8f5393d6598050cc32500462a6f38144fc9cc810548b3435158a3fb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            10,
+            68,
+            497,
+            921
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/3008f6c8f6e716357a0988501ed2d4621094d2120d79c0a8401384f990e828c4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            550,
+            75,
+            995,
+            909
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/b2861b79a7390f01cf26cbaa019d6a610da3aebf7162ea59a7c8962a10516f53.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            159,
+            11,
+            800,
+            994
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/fd95f5c924066c33679746d20e0eb6cd140bb457a2680c549d8fc4d2aaa1842c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            3,
+            0,
+            978,
+            1001
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/ac2bf4337af49cb4f97860020d77d9e4cb09b4dda8ae116aee9a2df8d2e7f1f0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            2,
+            2,
+            436,
+            997
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/454c8df633f1a365a81dd799a0f5099566455d8d20bba1585cc0e06bb9358be0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            526,
+            0,
+            995,
+            984
+        ],
+        "page_idx": 11
+    }
+]

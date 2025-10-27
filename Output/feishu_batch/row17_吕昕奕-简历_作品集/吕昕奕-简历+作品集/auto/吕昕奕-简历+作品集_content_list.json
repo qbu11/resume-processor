@@ -1,0 +1,4620 @@
+[
+    {
+        "type": "image",
+        "img_path": "images/d71e3dedb81b12d08bbfa904c4a2f50cad822fb858b518a91a87b39af4f5f5c9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            94,
+            48,
+            246,
+            209
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "简历 RESUME ",
+        "text_level": 1,
+        "bbox": [
+            361,
+            45,
+            740,
+            87
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业MAJOR:环境设计 ENVIRONMRNTAL DESIGN",
+        "text_level": 1,
+        "bbox": [
+            358,
+            105,
+            829,
+            156
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "室内设计INTERIOR DESIGN 景观设计LANDSCAPE DESIGN",
+        "bbox": [
+            365,
+            177,
+            928,
+            194
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "姓名NAME:吕昕奕 ",
+        "bbox": [
+            17,
+            223,
+            182,
+            238
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "学历EDUCATION：硕士研究生",
+        "bbox": [
+            18,
+            243,
+            266,
+            258
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业PROFESION:环境设计",
+        "bbox": [
+            19,
+            265,
+            245,
+            281
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "院校INSTITUTION：山东科技大学",
+        "bbox": [
+            18,
+            286,
+            298,
+            303
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "政治面貌POLITION：中国共产党党员",
+        "bbox": [
+            17,
+            311,
+            315,
+            327
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "民族NATION：汉族",
+        "bbox": [
+            19,
+            335,
+            181,
+            350
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "出生年月日RIRTHDAY: 1998.11",
+        "bbox": [
+            19,
+            359,
+            285,
+            374
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "联系方式CONTACTINFO",
+        "text_level": 1,
+        "bbox": [
+            36,
+            384,
+            315,
+            403
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "手机MOBILE: 17660450019邮箱EMALL: 462140379@QQ.COM微信WDCHAT: 17660450019联系地址：山东省青岛市黄岛区前湾港路579号",
+        "bbox": [
+            15,
+            407,
+            315,
+            508
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自我评述SELF-REVIEW",
+        "text_level": 1,
+        "bbox": [
+            19,
+            513,
+            292,
+            532
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本人善于思考，乐于言谈，勇于尝试，喜欢创新和挑战一切新的事物，有强烈好奇心并且拥有满满创造力，审美好。并且人很皮实，乐观、有朝气，抗压能力极强。十分热爱设计，想一直做好的设计有趣的设计。非常想与优秀的团队共同做好玩有趣的设计！",
+        "bbox": [
+            16,
+            539,
+            327,
+            682
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工作中，愿意吃苦耐劳，乐于享受工作过程。在本专业但不仅限于本专业上，有自己独特的见解；逻辑思维缜密，具有较强的团队合作及组织沟通能力。在校期间曾担任学生会副主席、班长，具有较强的管理应变能力；本科期间学习成绩一直保持专业排名第二，22年保研至本校山东科技大学继续攻读研究生，期间专业成绩一直保持第一名。具有较强的自学能力。",
+        "bbox": [
+            16,
+            686,
+            324,
+            891
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人认为所有行业在一定程度上有相对互通性，也想打破本专业壁垒，通过自己积累的知识与新知识相结合，以期带来不一样的见解与思考，做出好的设计。",
+        "bbox": [
+            15,
+            896,
+            326,
+            976
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景EDUCATIOALEXPERIENCE·2018-2022.06 山东科技大学/艺术学院/环境设计/景观方向/学士/专业排名第二·2022.09-至今山东科技大学/艺术学院/环境设计/室内方向/硕士/专业排名第一",
+        "bbox": [
+            393,
+            221,
+            797,
+            241
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            360,
+            251,
+            953,
+            283
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "学习经历LEARNING EXPERIENCE",
+        "text_level": 1,
+        "bbox": [
+            359,
+            290,
+            769,
+            309
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "·本科GPA4.19/5历史平均成绩88.51 (学习成绩及综合测评成绩专业排名第二)·研究生GPA4.12/5 (学习成绩及综合测评成绩专业排名第一)",
+        "bbox": [
+            357,
+            320,
+            957,
+            351
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "·2018-2022－担任校新闻中心记者团副主席，班级班长，每学期均获得一等奖学金-多次获得“优秀学生标兵”“优秀共青团员”“优秀班干部”“三好学生““优秀志愿者”等称号  \n2022 －获“山东省优秀毕业生”称号  \n· 2022 -推免至本校-山东科技大学继续攻读本专业硕士研究生2023-2024－担任研究生会副主席，发表科技创新类期刊论文一篇，参与多个竞赛入围并获得奖项，带队参加“黄河治理”三下乡活动  \n·2023-至今-自学智能算法中",
+        "bbox": [
+            358,
+            366,
+            968,
+            490
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业、实习经历 INTERNSHIP EXPERIENCE",
+        "text_level": 1,
+        "bbox": [
+            377,
+            502,
+            858,
+            521
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2019－协助专业课老师参与清华大学“邮轮美学课题‘中国风’部分”相关资料梳理工作-参与北京国际设计周国庆主题展厅多媒体视频剪辑与制作  \n2020－创办个人线上工作室（淘宝）对接PS、AI、CAD、SU等专业图纸制作，后期带领组建4人小团队线上接单绘图，累计盈利3W $^ +$   \n2021－参与专业国家级课题学生组，进行舶来街道、建筑形态电脑绘制、归纳与排版-公共艺术作品参与学校艺术展览，作品参与青岛市雕塑馆公共艺术展览-青岛室内设计工作室学习，主要参与户型测量、设计建模、手绘方案剖析  \n2022－老师个人工作室实习，期间担任项目负责人，高效高质完成大小项目 $1 0 +$   \n·2023－上海统帅装饰公司实习，室内设计助理，主要参与量房，放图、效果图彩平制作，陪同设计师谈客户",
+        "bbox": [
+            357,
+            528,
+            961,
+            714
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业技能 PROFESSIONAL SKILL",
+        "text_level": 1,
+        "bbox": [
+            394,
+            721,
+            744,
+            740
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "方案设计 项目策划 项目汇报 节点把控 团队合作 客户沟通",
+        "bbox": [
+            361,
+            750,
+            958,
+            803
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "熟练使用Word、Excel、Canva、Power Point等基础办公软件；  \n熟练使用CAD、SU、犀牛、C4D、LUMION、PS、ID、AI、AU、酷家乐等专业型软件熟练使用Finalcutpro、PR等视频剪辑软件  \n普通话二级甲等、C1驾照",
+        "bbox": [
+            359,
+            808,
+            957,
+            869
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/53158973aef4684b5741fc644ea6913af4e72dcd93609eda77c12643468c09d2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            379,
+            875,
+            920,
+            964
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "吕昕奕Lv Xinyi \"Seeing is the prerequisite for transformation\" ",
+        "text_level": 1,
+        "bbox": [
+            97,
+            450,
+            312,
+            548
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "LANDSCAPE DESIGN,INTERIOR DESIGN Shandong University of Scienceand Technology ",
+        "bbox": [
+            125,
+            557,
+            312,
+            596
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/f71dd5615c88188fe31dad39202cac258b94393f9408bf11d08c5fc22426c9b3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            338,
+            457,
+            924,
+            618
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "“守望与关怀” \"Watch and Care' ",
+        "text_level": 1,
+        "bbox": [
+            174,
+            145,
+            324,
+            214
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "目录 Table of contents ",
+        "text_level": 1,
+        "bbox": [
+            444,
+            146,
+            594,
+            215
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Mr.He-Zhisen stressed in his speech that:\"Seeing istheprerequisite for transformation.\"Inthedesign,lpay attention to the needs of vulnerable groupsand care about what they areyearning,which is what i hope to conveyintheportfolio. ",
+        "bbox": [
+            85,
+            284,
+            336,
+            457
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1.通量岛：越南红树林与虾的共生设计 01 Flux Island:Symbiotic design of mangrove and shrimp in Vietnam ",
+        "bbox": [
+            445,
+            282,
+            941,
+            347
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2.鼓楼市民广场设计 09 Design Of Drum Tower Civic Square ",
+        "bbox": [
+            444,
+            360,
+            942,
+            422
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "3.D4循环 18 Loop For D4 ",
+        "bbox": [
+            444,
+            435,
+            942,
+            495
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "23 ",
+        "bbox": [
+            921,
+            512,
+            941,
+            536
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/cc51bb4e106d7498596ebe4a9febb5400bc8dd56b47016a68575fa9bc0122f6c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            116,
+            544,
+            274,
+            771
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4.北京中轴线绿地设计——以《快乐王子》为例Beijing Central Axis Green Space Design--according to $<$ Happy Prince>",
+        "bbox": [
+            445,
+            506,
+            931,
+            595
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "30 ",
+        "bbox": [
+            921,
+            613,
+            941,
+            636
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5.太湖山居一极小人居住宅空间设计 Taihu Mountain Residence -- space design of minimal human settlement residence ",
+        "bbox": [
+            446,
+            606,
+            907,
+            694
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "6.蔚蓝之境——海洋保护展厅设计 37Blue Land -- Marine protection exhibition hall design",
+        "bbox": [
+            444,
+            706,
+            939,
+            770
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "其他工作 41Other Work",
+        "bbox": [
+            444,
+            781,
+            940,
+            841
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "通量岛Flux Island越南红树林与虾的共生设计Symbiotic design of mangrove and shrimp",
+        "text_level": 1,
+        "bbox": [
+            559,
+            178,
+            817,
+            275
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "环境&景观设计Environmental&Landscape Design地点：BALAT河口，越南Location:BALATESTUARY,VIETNAM面积：1400公顷",
+        "bbox": [
+            784,
+            275,
+            916,
+            313
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/eccfe281e57906efec71af40d22d61779b92ed0644a6dcd769d7efac7109f703.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            62,
+            329,
+            495,
+            711
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            562,
+            362,
+            687,
+            399
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            562,
+            405,
+            642,
+            424
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Area:1400ha ",
+        "bbox": [
+            562,
+            428,
+            608,
+            441
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "类型：个人工作（构思；建模；拍摄；摄影） Type:individualwork(concepting；modeling；photographing;graphing) ",
+        "bbox": [
+            562,
+            447,
+            815,
+            483
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "指导老师：孙彤彤、刘伟   \nInstructor:SunTongtong、LiuWei   \n关键词：红树林、虾类养殖、生态污染、生态共生设计   \nbyword:mangroves,shrimpFarming,ecologicalPolution,EcologicalSymbiosisdesign ",
+        "bbox": [
+            560,
+            492,
+            869,
+            571
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "背景信息",
+        "text_level": 1,
+        "bbox": [
+            564,
+            580,
+            610,
+            601
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Background Information ",
+        "text_level": 1,
+        "bbox": [
+            563,
+            605,
+            654,
+            619
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "位于越南红河三角洲的巴叻河口(BALATESTUARY)多年来一直受到泥沙和洋流侵蚀的困扰.养虾是该地区的主要产业，其最大的问题之一是生态污染与该地区原产的红树林之间的冲突。自2000年以来，当地的红树林海岸线一直在退缩，很快就会到达场地的边界，在那里它将无法再生长。",
+        "bbox": [
+            561,
+            630,
+            919,
+            696
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "为了解决这些矛盾，对场地进行了改造。",
+        "bbox": [
+            578,
+            703,
+            719,
+            720
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "首先，为解决海水侵蚀的问题，我们抬高了场地的整个地形，并在外环增加了堤防，以抵御海浪。",
+        "bbox": [
+            577,
+            727,
+            919,
+            746
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "其次，考虑到场地的主要水源来自红河，并且有大量的沉积物，我们设计了一部分具有净化功能的红树林池塘，利用其根部来净化水，并将水储存在池塘中。",
+        "bbox": [
+            562,
+            752,
+            916,
+            795
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "最后，我们保留了场地中心的传统虾类养殖方式，利用红树林与虾类共生的方式，对传统虾类养殖方式进行改造，减少污染，提高虾类产量。",
+        "bbox": [
+            561,
+            802,
+            915,
+            845
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/af975bb8e2c3428f6649336da0a6cefc178368b85a523674bdeaadc221824e79.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            83,
+            1000,
+            938
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "■历史和现状HISTORICALANDCURRE SITUATION",
+        "bbox": [
+            63,
+            78,
+            268,
+            98
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/7e1563e7a38d0e7eb2406f90bb6dd729f2d652987912a16fbbbb263962eae780.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            776,
+            103,
+            945,
+            290
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/0e497d6c3497dfa455d2baa3d4bd3ff10989c3ce708a442951473435bc0fe82b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            53,
+            87,
+            773,
+            929
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/50325259e76ecc336a7584a44e0617ec7d328ca95eaa96c3cfbd987c32ccb6fb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            777,
+            346,
+            941,
+            499
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/c26a37e3ee1be5e58080d3bf4bf7f4fad1d881f0e81f95315bb95b3f61aff90c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            778,
+            565,
+            941,
+            708
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/660cd02dfee0495b5a5f905bf9dcb712aa99c7befb450aa5eb0d72950ba45880.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            777,
+            768,
+            941,
+            916
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/d094e2a126a544570182da7f649de29d867b6fd2122a1d80037e79d9921c43bc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            50,
+            74,
+            946,
+            946
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "FUNCTION:TERRAIN GENERATION ",
+        "text_level": 1,
+        "bbox": [
+            61,
+            45,
+            334,
+            72
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "■地形生成操作OPERATIONABOUTTERRAINGENERATION",
+        "bbox": [
+            62,
+            77,
+            305,
+            96
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "根据场地策略塑造地形，并将其划分为四个功能区，以解决相应的问题。 Theterainisshapedaccordingtothesitestrategy，anddividedintofourfunctionstosolvethecorrspondingproblems ",
+        "bbox": [
+            60,
+            103,
+            402,
+            129
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/5113f39cc425c55aa53a681d3d954a00d20c8cd4ca25a3139ba537c1cd709b6f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            105,
+            137,
+            118,
+            155
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "②红树林MANGROVE ",
+        "bbox": [
+            324,
+            139,
+            391,
+            155
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/025deee9eb6f1a19490cfb28660a8b7aba323ffd3ac16829b945531d2f566ed3.jpg",
+        "image_caption": [
+            "泥沙 SEDIMENT "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            153,
+            206,
+            601
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/bb6f997355157a54ea5fcb4da1811845fe8a6dacaf25b1d354208f5660f32d69.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            236,
+            166,
+            484,
+            600
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/bfda3999c808aa2e96f881e242302e25fca18aeb90e6dd5431ad6d4c8cb3ab5b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            522,
+            147,
+            935,
+            604
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/642662c506b93ff856d6f9f8d37debae10d145c5f89fe24a64d6f2d360a89fdc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            58,
+            632,
+            945,
+            925
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "PHASING DIAGRAMS ",
+        "text_level": 1,
+        "bbox": [
+            60,
+            46,
+            232,
+            72
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/bf16e3eb395dfe2a631780825c8a9ec7b3b98d0e58801f5be0794cef1e5b1b33.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            84,
+            300,
+            454
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/3779f4fa5ec5317e8fdd9cd51855332614cea4c4af97842ac4ba886d1bfd738c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            326,
+            60,
+            939,
+            927
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/a90376ee342e903356b11bb0326cd286898716f1af8486b6ac3b3b56337bfa3b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            468,
+            302,
+            926
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/763669b0b02fc9263ae7a539b7ab0a8dda7028a830f9cfbd9c7b7132ba26ee4c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            76,
+            948,
+            684
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "红树林生态养虾业MANGROVE ECOLOGICALSHRIMPFARMING ",
+        "text_level": 1,
+        "bbox": [
+            61,
+            718,
+            498,
+            746
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "针对越南传统虾池的污染问题，提出了红树林生态养虾战略，其突出特点如下：红树林重建，提高经济效益，提高养殖产品质量，显著减少排入海洋的污染物总量。颗粒污染物主要通过物理沉降收集，溶解污染物通过红树林和湿地净化，富P、N的养殖沉积物用于培育功能性耐盐植物(蔬菜、绿化、药用和能源)，美化沿海景观，促进沿海休闲渔业。",
+        "bbox": [
+            62,
+            770,
+            585,
+            839
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "InresponsetothepolutionproblemsoftraditionalshrimppondsinVietnam,astrategyofecologicalshrimpfarminginmangroveshavebenpropoedwiththefollingsalientaturestheeconstructionfangovestonceaseeconomiiiency mprovethequalityofrmedproductsandsignificantlyreducethetotalamountofpolutantsdischargedintothesea.Particulate polutantsaremainlycolectedthroughphysicalsedimentationdissolvedpollutantsarepurifiedthroughmangrovesandwetlands andPandNicfarmedsedimentsareusedtoultivatefunctionalsalttolerantplants(vegetablesgreenerymeicinalandeegy) beautifythecoastal landscapeand promotecoastalrecreational fisheries. ",
+        "bbox": [
+            62,
+            840,
+            583,
+            928
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/250b1d67cb7ee15e69b3624ad5e2eb6c360aeee1c057be12e5f128fbf16162be.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            611,
+            693,
+            941,
+            928
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/4bdd9e29e0518296d60fe529e1e69b8918124fb259414f93dd84066c82ec1eab.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            49,
+            61,
+            932,
+            939
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/d265d3cd4742f5c77f176c67a7c229548f470472e553a93875dd0a46bbf9b4ca.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            62,
+            317,
+            495,
+            695
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "时间演讲者TIMESPEAKER 南京鼓楼市民广场设计 Designof Drum Tower Civic Square,Nanjing ",
+        "text_level": 1,
+        "bbox": [
+            559,
+            174,
+            895,
+            275
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "设计&环境Design&Context",
+        "bbox": [
+            847,
+            275,
+            916,
+            313
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "地点：南京玄武区，南京Location:XUANWU DISTRICT,NANJING",
+        "bbox": [
+            562,
+            362,
+            700,
+            399
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "面积：2公顷",
+        "bbox": [
+            562,
+            405,
+            624,
+            424
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Area:2ha ",
+        "bbox": [
+            562,
+            428,
+            596,
+            441
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "类型：个人工作（构思；建模；绘图；摄影）Type:individualwork(concepting；modeling;photographing;graphing)",
+        "bbox": [
+            562,
+            447,
+            816,
+            483
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "指导老师：刘伟",
+        "bbox": [
+            562,
+            492,
+            638,
+            511
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Instructor:Liu Wei ",
+        "bbox": [
+            562,
+            514,
+            632,
+            527
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "关键词：南京钟鼓楼广场、回忆、转译、广场设计",
+        "bbox": [
+            563,
+            535,
+            793,
+            552
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Byword:Nanjing BellandDrumTowerPlazaMemoriesTranslation,Plaza Design ",
+        "bbox": [
+            563,
+            556,
+            845,
+            570
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "背景信息",
+        "text_level": 1,
+        "bbox": [
+            564,
+            580,
+            610,
+            601
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Background Information ",
+        "text_level": 1,
+        "bbox": [
+            563,
+            605,
+            654,
+            619
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "场地位于南京鼓楼区市民广场。在明朝，南京在城市的中轴线上有两座相对的建筑：钟楼和鼓楼。每天晚上和早上，它们发出钟声和鼓声，召唤人们睡觉或工作。南京城内的劳动人民，随着钟声和鼓声开始了一天的生活，他们的劳动声夹杂着钟声和鼓声。",
+        "bbox": [
+            561,
+            630,
+            915,
+            696
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "如今，虽然钟鼓楼已经不再被用来报时，但设计师们仍然希望人们在使用这个场地时，能够记住这里发生过的故事。",
+        "bbox": [
+            561,
+            703,
+            916,
+            745
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "设计使用了三种不同类型的声音：钟声、鼓声和人们过去劳动的声音，提取声波并将其抽象成不同的形状，成为不同的节点。当人们沿着规划的路线穿过场地时，可以通过不同形状的节点看到分散在明朝城市不同角落的劳动人民的日常生活。",
+        "bbox": [
+            561,
+            752,
+            915,
+            820
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "历史分析 Historical Analysis",
+        "text_level": 1,
+        "bbox": [
+            61,
+            47,
+            273,
+            77
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "城市空间格局Spatial Pattern in the City ",
+        "bbox": [
+            61,
+            83,
+            258,
+            104
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/20fa17b37d712a693da76be1eb53d0c44e80deea17ac0f36f0bcf58f2f178b0b.jpg",
+        "image_caption": [
+            "背景中的轴线AxialintheContext"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            616,
+            104,
+            934,
+            298
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/513e4903f74a2197ae5287a651855941984afa02461a7eb4e3024ac73fc8b2df.jpg",
+        "image_caption": [
+            "钟鼓功能：定时扬声器 Belland Drum’sFunction:Timer Speaker"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            108,
+            605,
+            657
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/355a828eb259dd84518fe4866d2da428d58ae769e92b9a03125afbda71af5275.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            622,
+            337,
+            945,
+            467
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/9515e923aad243eed51343c7788377d91d4fbcf25cce875e3fe3f56294ffe262.jpg",
+        "image_caption": [
+            "从晚上10点到下午4点，为了不打扰市民的睡眠，每两个小时只鸣108次钟，快18次，慢18次，还有三个循环。 From10pmto4pm，indernottodisturbcitizensseponlybelseung108timeseverytwohours18timesfast1timsslow also there are three cycles. "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            626,
+            495,
+            930,
+            612
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "时间线人们通过太阳、钟鼓、机器来调节自己的日常生活",
+        "text_level": 1,
+        "bbox": [
+            64,
+            676,
+            330,
+            697
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/7642fe64ada7b3a552f4157c6fd81b35bee90334823803e4176cadfe5f0e5d84.jpg",
+        "image_caption": [
+            "现在，人们的生活由不同的机器调节ientghtnedby NOW"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            64,
+            700,
+            915,
+            888
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "在过去，生活是由鼓和钟来调节的  \nInthepast,livesareregulated by  \nDrumand Bell",
+        "bbox": [
+            518,
+            889,
+            617,
+            922
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "现状 Current Situation ",
+        "text_level": 1,
+        "bbox": [
+            60,
+            48,
+            231,
+            76
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/449a5d662e3164ec51d5c23c91e50992c9a1321882c36c35cdb743e81e0a6d0b.jpg",
+        "image_caption": [
+            "概念和战略图Conceptand Strategy Diagram "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            130,
+            589,
+            639
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/de8861a114afe783ed485383928608fc5fea64ba10c544b4c8e71e60c3de4c25.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            605,
+            140,
+            941,
+            923
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/c47a8a4700cee4d5d2ae4d8fae06e1790ef99edc4d654d0886a10e5222369368.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            693,
+            622,
+            902
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "步骤1用声音解读过去STEP1 Sounds to interpretthe past ",
+        "text_level": 1,
+        "bbox": [
+            59,
+            47,
+            457,
+            77
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "翻译钟鼓声TranslateTheSound OfTheBellAnd Drum ",
+        "bbox": [
+            63,
+            83,
+            327,
+            103
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/54cc7490b5f4f876cfb22af55c0af4a7efa5110d635750f7b2860fd56b1f89d1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            115,
+            523,
+            248
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "提取形态Extract Morphology",
+        "text_level": 1,
+        "bbox": [
+            61,
+            254,
+            205,
+            278
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "提取形态ExtractMorpholgy WWWWwWWW 提取形态ExratMorphlgy ",
+        "bbox": [
+            535,
+            120,
+            931,
+            249
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "阶段1：设定轴向Stage1:Se Axial",
+        "bbox": [
+            60,
+            290,
+            145,
+            303
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/31b3d6c2c1c5eba63fd1806b6b5bd7dea5036b668940e25114aa7cdf9436642c.jpg",
+        "image_caption": [
+            "阶段2：扩展空间stage2Extend pace "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            210,
+            310,
+            342,
+            413
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/417076d86db4313ac9cc9bad6582c85888d0842704d197b0e0cc1fead9cf2095.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            310,
+            194,
+            412
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/5a3997f5a19f668eb380de2e471747fa860a2e04aa156df8a3c14f2edce90ce7.jpg",
+        "image_caption": [
+            "阶段3：钟声转译stage3TranslationofBellSound "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            357,
+            307,
+            643,
+            413
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/d2f0a23e445f55b09bf34d6c30c5df51b63199bbf01633bb77ad5481a37f9a49.jpg",
+        "image_caption": [
+            "阶段4：鼓声转译stage4TransltioofDrumSound "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            657,
+            310,
+            794,
+            413
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/88b4108a0013d07f941217cf9af7d7dc22e62258de464ea86cb9492db86f57c9.jpg",
+        "image_caption": [
+            "阶段5：组合Stage5Combination "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            809,
+            307,
+            937,
+            413
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "步骤2过去居民生活中的声音 STEP2 Sounds from the past residents’lives",
+        "text_level": 1,
+        "bbox": [
+            57,
+            436,
+            564,
+            463
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/3fd4f1d1e2b505b35de511615f3d0e6e830f96ec239a4d8fb9c9a46e09d8c24f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            54,
+            447,
+            947,
+            936
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/ae57d4ec44f9b0768602e308e2106475bc176fff6f66162bad725609617f7096.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            49,
+            45,
+            954,
+            934
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/a24e7c989fe84716f0d8f5fef18ffaa42d3f439fe079b625133000baddb6715e.jpg",
+        "image_caption": [
+            "顺序与功能 Sequence and Functions "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            47,
+            109,
+            970,
+            979
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/57205cb65eecf299cd1ae7b5162bb5dc0730dcc7950fac1a47294774ba646644.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            52,
+            0,
+            942,
+            950
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/40ea68afab97c74adb98576c16230c994089333326b651989270ef517a314d33.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            76,
+            257,
+            277
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/24e84e98613fc84a4338c89fd1e950e5f109e216a4aff70762d7b96acc4ad699.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            290,
+            257,
+            494
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/ffe9e88a08e0dd439fd04e3ef3e9d024804192591fe876e0f3cb6851beb78084.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            269,
+            74,
+            944,
+            720
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/b31b4ca0381de388bc027398f6e155bbc66191f845c3a1bf19b6621a584575ae.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            507,
+            257,
+            712
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/c0fcf598d7f3b0b5a3fc9762554dc4b453c43d20fb5b20d9a435bdfeb0819f78.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            724,
+            257,
+            923
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "通过不断进步探索声音EXPLORINGSOUNDSTHROUGHPROGRESSING",
+        "text_level": 1,
+        "bbox": [
+            480,
+            739,
+            793,
+            793
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/0fdea90312ac883af016b29d09fcc729a598f118d9fdd45bd82eb76af25761f1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            270,
+            740,
+            468,
+            926
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "当人们第一次进入会场，就被会场的曲折所吸引，开始了一段寻找声音的旅程。沿着道路行走，游客看到起伏的混凝土结构和规律铺设的砖块，代表着城市中明朝的钟声和鼓声。走到场地中央，游客们开始思考不同之字形背后的市民的声音，以及背后的故事。",
+        "bbox": [
+            482,
+            800,
+            940,
+            852
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Whenpeoplefirstenterthevenue,theyareattractedbyzigzagsinthevenueandbeginajourneyinsearchof sound.Astheyalklongtheroad,visitorsseeundulatingconcretetructuresandregularlylaidbrickstatrepres entthesoundofMingbellsanddrumsinthecity.Walkingtothemiddleofthesite,visitorsbegintothinkaboutthe voicesof thecitizensbehind thedifferent Zigzags and the storiesbehind them. ",
+        "bbox": [
+            481,
+            856,
+            940,
+            928
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/b149ac717aa0462e57a1f357affa2c10bdde75cfae82bd0c274a087feae4e18d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            93,
+            45,
+            942,
+            934
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/7bd3ca23da2b20ff89b62a53e43484f3cbee904fe268510b4d8277be2ee0563a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            59,
+            79,
+            505,
+            724
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "D4环路Loop For D4 ",
+        "text_level": 1,
+        "bbox": [
+            562,
+            177,
+            795,
+            224
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "用城市环线更新城市交通Renewal of urban transportation with City Loop地点：第4区，胡志明市，越南Location:DISTRICT4,HOCHIINGCITY,VETNAM",
+        "bbox": [
+            561,
+            227,
+            791,
+            274
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            562,
+            362,
+            737,
+            399
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "面积：650公顷",
+        "bbox": [
+            562,
+            405,
+            636,
+            424
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Area:650ha ",
+        "bbox": [
+            562,
+            428,
+            604,
+            441
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "类型：个人工作（构思；建模；绘图） Type:individualwork(concepting；modeling;graphing) ",
+        "bbox": [
+            562,
+            447,
+            766,
+            483
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "指导老师：孙彤彤、刘伟   \nInstructor:Sun Tongtong、LiuWei   \n关键词：胡志明市、城市环线、交通污染、城市设计   \nbyword:HoChiMinhCityUrbanRingRoad,TrafficPolution,UrbanDesigr ",
+        "bbox": [
+            562,
+            492,
+            825,
+            571
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "背景信息",
+        "text_level": 1,
+        "bbox": [
+            564,
+            581,
+            610,
+            601
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "Background Information ",
+        "text_level": 1,
+        "bbox": [
+            563,
+            605,
+            654,
+            618
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "设计场地位于胡志明市第4区，由于当地人对摩托车的依赖，交通拥堵，居民生活受到噪音和废气的影响。",
+        "bbox": [
+            563,
+            629,
+            913,
+            670
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "为了解决这些问题，我们在胡志明市的第4区设计了环路，以改善交通。",
+        "bbox": [
+            580,
+            678,
+            827,
+            696
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "设计重点关注四个不同的区域，分别是商业区、滨水空间、公共空间和学校区域。在第一阶段，我们将增加城市绿化，设计不同的种植方式。第二阶段，增加城市公共活动空间。第三阶段，我们将回收摩托车，利用物业投资公共交通。",
+        "bbox": [
+            560,
+            703,
+            916,
+            771
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "胡志明：越南摩托车之城.摩托车出行造成的交通问题",
+        "text_level": 1,
+        "bbox": [
+            60,
+            74,
+            445,
+            104
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/2693d9b477985422255bcee464e8d432cb280fd07569fb6c23cdd345cfe78136.jpg",
+        "image_caption": [
+            "摩托车随着城市的发展而增加Motorbikes ncrease withthe Developmentof ity"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            135,
+            405,
+            325
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/3e11dbf87de5080a2e481c0201eca6fae4c0ce0431c7da0ce43642f35c17aba0.jpg",
+        "image_caption": [
+            "胡志明市摩托车交通现状Currnt situationof MotorcycleTraffin HoChiMinh City "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            354,
+            400,
+            507
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/7f7f1c17438bd641b3a7d5cccb9b7845a70d79ba8af808531b4bb432106d3c65.jpg",
+        "image_caption": [
+            "胡志明市摩托车交通趋势Trendsof MotorcycleTrafficinHoChi Minh City"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            508,
+            405,
+            926
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "尾气污染",
+        "text_level": 1,
+        "bbox": [
+            450,
+            117,
+            505,
+            135
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/0d81901d8565c678961544bc075e0ec8c0ac4715418a90beda1a0cbfae5b5aed.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            410,
+            122,
+            947,
+            643
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/6614b39a0d933552267355290591539e3ac8db6c43b97031b3c6722404cb518b.jpg",
+        "image_caption": [
+            "摩托车将被禁止，未来将有更多的公共交通Motorcycleswillbebannedandtherewilbemorepublic transport in thefuture "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            413,
+            703,
+            950,
+            920
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "策略STRATEGY ",
+        "text_level": 1,
+        "bbox": [
+            58,
+            76,
+            157,
+            102
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/a6a31a2f9cbeb36db9a599d5071581524066603e094b8f60c1a199701b69fa5b.jpg",
+        "image_caption": [
+            "过程PROCESS "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            373,
+            96,
+            945,
+            935
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/c564735c465aa48cc45f4977f5b35e774d7875ddabca1128174464b4402a604b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            104,
+            357,
+            844
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "我们希望通过高架形式增加道路空间，为行人和非机动车留出更多的地面空间。整个D4通过环路连接起来。在这个环路中，将使用各种形式的交通工具，并鼓励公共交通。通过这种方式，我们希望摩托车带来的污染和噪音会减少。",
+        "bbox": [
+            61,
+            853,
+            352,
+            894
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Wewantto increase theroad space throughelevated forms,leavingmore ground space forpedestriansandnon-motorvehicles.TheentireD4isconnectedbyaloop.Inthisloopvariousformsof transportationwouldbeusedandpublictransportationwillbeencouraged.Throughthisway,wehope thepolutionand noise brought by motorbikeswould decrease. ",
+        "bbox": [
+            61,
+            895,
+            353,
+            934
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "阶段1STAGE1 ",
+        "text_level": 1,
+        "bbox": [
+            57,
+            77,
+            157,
+            101
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "a.树的形状a.Shapeof theTrees ",
+        "bbox": [
+            58,
+            103,
+            159,
+            116
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/b813fa350113a66488c125f198a7950d807b55b1beb1649758658086f5136838.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            64,
+            118,
+            291,
+            263
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "被污染的空气无法与更清洁的空气混合，因为封闭的树冠导致了隧道效应。Pollutedairisnotabletomixwithcleanerairbecauseoftheclosedtreecanopywhichresultsinthi",
+        "bbox": [
+            57,
+            268,
+            268,
+            290
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/7e98554ff92bcba2d1ee6acffbb167f99807dc8561bae310ecf66183e5bb8797.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            64,
+            296,
+            300,
+            448
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "通过减少树木的蔓生或将树木彼此隔开，可以与更清洁的空气混合。  \nByusinglessprawlingtreesorplacingtreesonadistancefromeachother,themixingwithcleaneraircantakeplace.",
+        "bbox": [
+            57,
+            455,
+            310,
+            476
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/e219d694d24b94af182c83842df3f824998e8bc64b3e8829c59b1328dec8f72f.jpg",
+        "image_caption": [
+            "b.种植形式&树种b.PlantingForm&TreeSpecies",
+            "艮据一项关于杨树人工林生物质生产和碳封存的研究，",
+            "寺定的种植密度和循环可以将二氧化碳封存量从每年6.5吨/英亩增加到30吨/英亩。"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            328,
+            120,
+            610,
+            243
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "Derivedfromastudyonbiomassproductionandcarbonsequestrationinpoplarplantationsspecficplantingdenstiesandcyclingcan increaseCO2sequestrationfrom6.5tons/acreto30tons/acreannually. ",
+        "bbox": [
+            324,
+            271,
+            612,
+            290
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/4867aa70a75329528aa7d8583bfe6b16796a66e6311875d7dd393f8693bbfe90.jpg",
+        "image_caption": [
+            "-已知在胡志明市生长旺盛 -Known to thrivein HCM ",
+            "-首选五叶植物和落叶植物-Cinlifersand deciduouspreferred"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            326,
+            296,
+            610,
+            456
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/d43f106e32556aed2e116c1b22d23e7d87d850933c14346cdfd488227bb14c45.jpg",
+        "image_caption": [
+            "",
+            "Plant insulationwall on viaduct "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            652,
+            96,
+            914,
+            282
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/e643ff6589c0016e0fd275a2f0c42f5c32979fadefc95ffbc7ff793dc1fba9d9.jpg",
+        "image_caption": [
+            "-已知的去除污染物能力 -Knownpollutant-removing capabilities "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            505,
+            611,
+            916
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/6b80b2a10af5c02c4a969d9337aa892c71b0a38cee1129c36280a8236befca41.jpg",
+        "image_caption": [
+            "通过绿色缓冲区打造舒适的住宅街道 Buildresidentialstreetcomfort through green buffer "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            654,
+            297,
+            935,
+            456
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "阶段2STAGE2 ",
+        "text_level": 1,
+        "bbox": [
+            60,
+            483,
+            158,
+            506
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "海滨商业Waterfront Business",
+        "text_level": 1,
+        "bbox": [
+            630,
+            539,
+            728,
+            555
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "我们利用LOOP与码头之间的灰色空间， 打造滨水商业空间，提高空间利用率，促进消费。 Weusethegray spacebetweenthe LOOPand wharf tocreate waterfrontcommercialspace,improvespaceutilizationrateand promote consumption. ",
+        "bbox": [
+            629,
+            561,
+            790,
+            618
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "街头广场StreetSquare ",
+        "text_level": 1,
+        "bbox": [
+            628,
+            682,
+            710,
+            697
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "LOOP拓宽了地面的步行空间，",
+        "text_level": 1,
+        "bbox": [
+            631,
+            706,
+            724,
+            718
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "在街道上形成了一个小型休闲广场，方便行人休息和换乘交通。TheLOOP broadens thepedestrian space on the groundand formsasmall leisuresquareonthestreet,whichisconvenientforpedestrianstorestand transfertraffic.",
+        "bbox": [
+            630,
+            719,
+            825,
+            762
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "汽车站Bus Station",
+        "text_level": 1,
+        "bbox": [
+            630,
+            813,
+            694,
+            827
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "有固定距离的公交车站，社区里的人可以爬楼梯，乘坐快速公交到城市的任何地方。",
+        "bbox": [
+            631,
+            834,
+            784,
+            860
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "Thereare busstopsat regular distances,which people inthecommunitycan reachbyclimbingstairsandtakingbusrapidtransittoanypart of thecity. ",
+        "bbox": [
+            631,
+            862,
+            820,
+            882
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/7891c568ac6de04fe6367bf56655d942ab6c415d27bac297267df139a44c5e98.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            839,
+            505,
+            940,
+            644
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/0e60a198fea2684f5c00585482250f624057f731c37e517eb6e63cdda51dfc15.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            840,
+            649,
+            940,
+            788
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/f27c44b1ae059711e266a696455e3c4bfd7ccbe7ef54edc65f50a59bdf08a51a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            840,
+            793,
+            940,
+            933
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "a.回收利用a.Recycling ",
+        "bbox": [
+            57,
+            103,
+            135,
+            117
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/f4b09f9adcfd8c33ec56da2c3edec16c46585b8acba69656a0c51bc399948909.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            118,
+            338,
+            488
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/6013ca2a08ea9877ad7818703b105ddbd108c5e649e2507b3bdb5f0a30976017.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            373,
+            102,
+            940,
+            494
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/b72a893210d8e3800ae9e923884216b02c1bb95e1b3142a894321b96a6d9c482.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            838,
+            505,
+            942,
+            934
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "墙面装饰由回收的摩托车灯做成自行车形状，安装在小建筑的外墙上。",
+        "text_level": 1,
+        "bbox": [
+            631,
+            558,
+            768,
+            585
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "Thewall decorationsaremade from recycled motorcyclelights intheshape ofabicycleandare installed ontheexteriorwalls of the small building. ",
+        "bbox": [
+            631,
+            585,
+            786,
+            614
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/ad5cdd27656f1965a3126c048a382a6fc4e40f5382936e5f355d174285af84db.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            59,
+            505,
+            611,
+            926
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "滑冰场SKATEPARK ",
+        "text_level": 1,
+        "bbox": [
+            630,
+            681,
+            695,
+            695
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "公园里有一个滑板公园，周围是由回收摩托车制成的灯和由回收轮胎制成的长凳。运动爱好者可以在这里玩滑板。",
+        "bbox": [
+            631,
+            702,
+            780,
+            741
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "Thepark hasaskateboard park,surroundedbylightsmade fromrecycledmotorcyclesand benchesmadefromrecycled tires.Sports loverscan skateboard here. ",
+        "bbox": [
+            631,
+            741,
+            780,
+            772
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "回收材料篮球场RECYCLEDMATERIALBASKETBALLCOURT",
+        "text_level": 1,
+        "bbox": [
+            629,
+            809,
+            817,
+            825
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "我们用回收材料设计了一个篮球场。篮球场的外栏杆上装饰着摩托车灯，篮球场上的油漆是用摩托车漆回收的。",
+        "bbox": [
+            631,
+            831,
+            781,
+            870
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "Wedesignedabasketballcourtmadefromrecycledmaterials. Theouterrailingsofthebasketball courtaredecoratedwith motorcyclelightsand thepaintonthebasketballcourtisrecycled frommotorcyclepaint. ",
+        "bbox": [
+            630,
+            871,
+            794,
+            912
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "北京中轴线绿地设计BEIJING CENTRAL AXIS GREEN SPACE DESIGN",
+        "text_level": 1,
+        "bbox": [
+            559,
+            145,
+            918,
+            221
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "《快乐王子》-according to<Happy Prince>设计&环境Design&Context地点：北京朝阳区",
+        "bbox": [
+            757,
+            227,
+            916,
+            315
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "image",
+        "img_path": "images/bc6b123196a89342866e0abc45a6e8c84ee17a0a5daf9f8a8b592ee2a147f599.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            62,
+            334,
+            495,
+            696
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            561,
+            362,
+            648,
+            381
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "Location:CHAOYANG DISTRICT,BEIJING ",
+        "bbox": [
+            562,
+            384,
+            700,
+            398
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "面积：11公顷",
+        "bbox": [
+            562,
+            405,
+            630,
+            424
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "Area:11ha ",
+        "bbox": [
+            562,
+            428,
+            602,
+            441
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "类型：个人工作（构思；建模；绘图；制作）Type:individual work（concepting;modeling;graphing；making）",
+        "bbox": [
+            562,
+            447,
+            800,
+            483
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "指导老师：孙彤彤、刘伟   \nInstructor:SunTongtong、LiuWei   \n关键词：北京中轴线绿地、人群困境、景观设计   \nByword:beijing Central Axis Green Space、Crowdedness、Landscape Design ",
+        "bbox": [
+            562,
+            492,
+            833,
+            571
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "背景信息",
+        "text_level": 1,
+        "bbox": [
+            564,
+            580,
+            610,
+            601
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "Background Information ",
+        "text_level": 1,
+        "bbox": [
+            563,
+            605,
+            654,
+            618
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "场地位于北京中轴线绿地。",
+        "bbox": [
+            578,
+            630,
+            671,
+            646
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "灵感来自奥斯卡·王尔德的《快乐王子》，这座线形桥被设计成燕子飞翔的曲线。当人们走在桥上时，可以鸟瞰世界，就像燕子在城市间飞翔一样。同时，我运用了“关爱弱势群体”的童话主题。",
+        "bbox": [
+            562,
+            653,
+            912,
+            696
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "基于场地周围人群的困境和需求，我围绕线桥为他们设计了6个不同的节点，包括通风口、工坊、活动公园。当他们在场地周围走动时，他们感觉自己的需求和界限被设计师注意到了。",
+        "bbox": [
+            561,
+            703,
+            916,
+            746
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "低收入者的时间表和工资Low-incomes‘Schedules and Salaries ",
+        "text_level": 1,
+        "bbox": [
+            62,
+            74,
+            460,
+            103
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/1b51ff1c81dab914e81ee48ad13480224799b071018109f253405e0782549f31.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            107,
+            502,
+            626
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "当前情况 Current Situationsof ",
+        "text_level": 1,
+        "bbox": [
+            62,
+            630,
+            250,
+            656
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "低收入群体Low-income Group ",
+        "bbox": [
+            62,
+            663,
+            196,
+            683
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/57a04ee39324dbbf71cdd5b4e89834eb3efc96d943037f838d93cce053652ae8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            678,
+            500,
+            889
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "当前场地平面图Current site plan ",
+        "text_level": 1,
+        "bbox": [
+            514,
+            77,
+            726,
+            104
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/f20d7ee8a846381038843d6e55bd7dec012aa7a6d1c9192afe780f6e1fe15189.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            513,
+            110,
+            938,
+            525
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "使用状况UseCondition",
+        "text_level": 1,
+        "bbox": [
+            515,
+            539,
+            664,
+            565
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "这一部分和下面的图表显示了来自网站周围不同地方的人们使用它的时间段Thissectionandthechartbelowindicatesthetimeperiodswhenpeoplewhocomefromdifferent placesaround the siteuses it",
+        "bbox": [
+            670,
+            536,
+            935,
+            577
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/8513d6d6b873017aac397ed8c85a15ef6f0952b92f3d1e1941ebb671510f3f94.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            510,
+            586,
+            938,
+            929
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "奥斯卡·王尔德将故事分为六章，",
+        "text_level": 1,
+        "bbox": [
+            802,
+            73,
+            931,
+            90
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "描述了王子自我牺牲和救赎的过程。",
+        "text_level": 1,
+        "bbox": [
+            786,
+            91,
+            934,
+            107
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "Oscar Wilde divided thestory intosixchapters,which dscribed the ",
+        "bbox": [
+            703,
+            108,
+            940,
+            134
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/a8572ce6a2dce84470c9642ab7bc5ef7d78fd22c62683043572d7ea5b1b3195d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            42,
+            117,
+            985,
+            382
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "设计理念Concept of The Design",
+        "text_level": 1,
+        "bbox": [
+            60,
+            385,
+            272,
+            416
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "设计元素Elements of The Design",
+        "text_level": 1,
+        "bbox": [
+            508,
+            387,
+            726,
+            414
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "我们将《快乐公主》归纳为三个部分：Reality，Donation和Utopia，这三个部分由三个不同的部分组成。  \n而我们会在我们的设计中表达出来。WeconcludedHappyPrincess>withthreeparts:RealityDonationandUtopiawhichconsistedofthreediferentparts.  \nAndwe willexpress themin ourdesign.奥斯卡王尔德关注的是低收入群体，这些思想将在设计中被采用。  \nOscarWildefocusedtheirconcerntrationsonthelow-incomegroups,thesethoughtswillbeadoptedinthedesign..",
+        "bbox": [
+            507,
+            425,
+            933,
+            458
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            507,
+            460,
+            932,
+            487
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/59a451f6593d070ec610b69483a484cd90c64e4b68423908d97e5b0f48393a11.jpg",
+        "image_caption": [
+            "同样，贫富差距也存在于我们的日常生活中。similarythegapbetweentherichandthepooralsoexisinourdailylife"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            65,
+            497,
+            292,
+            904
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/243719aabb040b0118c78b7279debc49f7be827349ca93ff6eb7a88d4e098a09.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            303,
+            498,
+            465,
+            903
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            57,
+            437,
+            470,
+            468
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/391979c5fc71fe24bf00fa2c70d95c5b7b243e72c40f6fdfc7512dc03b1b9c3b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            511,
+            497,
+            946,
+            940
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/0d2beb6f0a55504184bfd51ae419033a1b17074183fdf09b3a149ab0815f42c0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            67,
+            299,
+            945
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/8eb50e1fb9245656f363c10b989c7bbdeeb3226d7480c2c96867841cc24d865d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            311,
+            67,
+            950,
+            923
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/0d5f7fe069036dd11a30e1e34564d523b4511dd6f23cacd2e3cf8669536be1c5.jpg",
+        "image_caption": [
+            "阶段一STAGE1 ",
+            "《快乐王子》中燕子的飞行轨迹草图SketchFlighttracksof swallows in<Happy Prince>"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            140,
+            273,
+            294
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/22864701a021a5efde5b631b18e146ee02967f9c2671aae7ac8160e70d2155ed.jpg",
+        "image_caption": [
+            "阶段四STAGE4 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            724,
+            140,
+            937,
+            294
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/fde90c7b537c1ef205839af9a3db6ad0e59a9c9eb63e760f3979993f60656618.jpg",
+        "image_caption": [
+            "阶段二STAGE2 ",
+            "获得基本的精简 Getting fundamental streamlines "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            282,
+            140,
+            495,
+            294
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/6841e00bcda4f6b8f3cade42452c564c09d3d44b425eff7a1719137f763bfdf0.jpg",
+        "image_caption": [
+            "阶段三STAGE3 ",
+            "绘制基本图形 Sketch the basic graph "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            504,
+            140,
+            715,
+            294
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "跟随趋势，制定计划 Followthe trendand gettheplan ",
+        "bbox": [
+            724,
+            303,
+            846,
+            334
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "场地平面图Site Plan ",
+        "text_level": 1,
+        "bbox": [
+            62,
+            347,
+            197,
+            376
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/2a07cc26e6cce773e1165124278dbaa7bfb8cd030cabba24fece7328dafb13a1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            386,
+            939,
+            684
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/cc1f562d07124b1567cc31a04ea4c52efd93d92e63529c242497f113e12dff93.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            695,
+            337,
+            927
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/668ab34ff3fde37bbe4402fc6ca6ba9b407375e400c6f46f4c5f172f16d0e758.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            360,
+            699,
+            634,
+            927
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/e82fb924799b28bf9b0cf32fd481fcc31f213025b4a47da05628a31cf296df4f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            657,
+            684,
+            940,
+            927
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/b0ff422c6837af91c0457611042b0cc9b1050b3f84fdfef1ff10fac7cd64ecf8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            25,
+            117,
+            973,
+            488
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "渲染图Humanperspectiverendering ",
+        "text_level": 1,
+        "bbox": [
+            57,
+            498,
+            289,
+            527
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/42084582b776beb4b7d44d7df01b4f4e9a2f13d10dc6a135a882d89c7542a30b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            28,
+            538,
+            335,
+            921
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/9d62141587c71e922b6ad7413902b038b3281d1bda7ec5e57555d97b9255cb8b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            346,
+            538,
+            653,
+            914
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/e20d34c919fdd216134a03ee7712ac69e588899b84c30ffce7886255c77a35f6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            666,
+            538,
+            972,
+            914
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/c6726fa397fcb4e9f0426dde3df57c27bbccd9b3d324464d0d15425845815279.jpg",
+        "image_caption": [
+            "模型Green Space"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            124,
+            226,
+            267
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/e1b6b4b47bd448643a6021d4ff5726f660867c1b00caf001975f69d86a6b5ddb.jpg",
+        "image_caption": [
+            "讲座和工作坊Talks andWorkshops"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            240,
+            124,
+            402,
+            265
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/9c5dbaa90b0b0d022ec2c62cbe0b52cf35a6326bc33d5db9c0627a3317e12673.jpg",
+        "image_caption": [
+            "儿童乐园Children'sPayground "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            417,
+            124,
+            581,
+            265
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/e14bf6ad40dee5a3b7e05730c9f95dc5dfce5e9d1f20d1172f8ee5fd0dbcce1f.jpg",
+        "image_caption": [
+            "户外KTV和运动场OutdoorKTVandExerciseField "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            596,
+            124,
+            758,
+            266
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/2c3b80ede6bbdf8c42d84d34eace50278e653c14cf3b42b4e756672a1eacc403.jpg",
+        "image_caption": [
+            "观影厅Fimsand Documentaries "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            774,
+            124,
+            938,
+            265
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/97e55b45e22f592535170b735515ad9f28d7705d2c2313190f298db136b1bc6b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            693,
+            704,
+            926
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/9c64c8745bf63543a5100ff04f103c27a91a1a18ad9ca5df5eacc8fa8f984997.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            730,
+            316,
+            938,
+            926
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/cfbb5ffb5eb92635dddb7511be7cb041cfe3e20f2297ed669f9215a11e12ad63.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            107,
+            411,
+            462,
+            615
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "太湖山居 Taihu Mountain Residence 极小人居住宅空间设计 Space design of minimal human settlement residence ",
+        "text_level": 1,
+        "bbox": [
+            559,
+            145,
+            819,
+            274
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "地点：山东青岛Location:SHANDONG QINGDAO",
+        "bbox": [
+            561,
+            362,
+            678,
+            399
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "面积： $3 m \\times 3 m \\times 6 m$ ",
+        "bbox": [
+            562,
+            406,
+            662,
+            423
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "Area:3mx3mx6m ",
+        "bbox": [
+            562,
+            428,
+            626,
+            441
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "类型：个人工作（构思；建模；绘图；制作；摄影）Type:individualwork（concepting；modeling;graphing；making;shoot）",
+        "bbox": [
+            561,
+            447,
+            826,
+            483
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "指导老师：刘伟",
+        "bbox": [
+            562,
+            492,
+            637,
+            511
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "Instructor:Liu Wei ",
+        "bbox": [
+            561,
+            514,
+            631,
+            527
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "关键词：居住空间设计、空间转译、太湖石、极小居住空间Byword:Residentialspacedesign,Spatialtranslation,aiustone,inimalivingspace",
+        "bbox": [
+            561,
+            533,
+            866,
+            570
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "背景信息",
+        "text_level": 1,
+        "bbox": [
+            564,
+            581,
+            610,
+            601
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "Background Information ",
+        "text_level": 1,
+        "bbox": [
+            563,
+            604,
+            654,
+            619
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "以具有中华传统意趣的太湖石为原型，  \n抽取其“透、漏、瘦、皱‘的意向形态进行演变，以 $3 m \\times 3 m \\times 6 m$ 为基础空间，  \n在不扩大占地面积的前提下进行少量的体块推拉变换，挑战极限状态下的人居住宅空间设计。",
+        "bbox": [
+            561,
+            629,
+            750,
+            746
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "方案以一位女性的人生进程作为故事背景，从独居空间到情侣住宅，再到人与猫的共享生活，变换人物的生活状态，探索不同居住空间在有限条件下的丰富性。",
+        "bbox": [
+            560,
+            777,
+            736,
+            870
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "image",
+        "img_path": "images/f2ff53ff2a8e6e541088c22db2149237665709ac5dff923193038a0fe1f299c8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            49,
+            120,
+            942,
+            323
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "太湖石—空间转译思路过程Taihu Stone-- theprocess of spatial translation ",
+        "bbox": [
+            62,
+            349,
+            449,
+            372
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "image",
+        "img_path": "images/2b1a6663396499119e34663fca8a7dbc7ddef435c79c7ca588f0a4b6b0e372ef.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            56,
+            382,
+            945,
+            627
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "顶视图Top view ",
+        "text_level": 1,
+        "bbox": [
+            295,
+            643,
+            379,
+            664
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "image",
+        "img_path": "images/0582a324601a9086aa4426c9e9d0e898db7475076db870a72a549e9a2de6136c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            295,
+            676,
+            429,
+            925
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "剖面图Profilemap ",
+        "text_level": 1,
+        "bbox": [
+            442,
+            643,
+            537,
+            664
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "image",
+        "img_path": "images/c736b111474a05e7c79cc3a3fb4592b92c52bdf833a263120fd07f636f167f85.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            441,
+            655,
+            942,
+            923
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "image",
+        "img_path": "images/a3748d367625e283ac05ebe2c0955f46818402f461a3eb093739779ffb5b9b97.jpg",
+        "image_caption": [
+            "功能介绍Function introduction "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            326,
+            165,
+            939,
+            629
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "image",
+        "img_path": "images/46b33463e8d92801e7ed1d57350cc1d3bb51c514a82cd61bebdebeb565aab21e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            62,
+            82,
+            305,
+            665
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "image",
+        "img_path": "images/13f2b2c1f75c1f0f55f7eea498f94a48dd1a4fc19548c57be85c15f5555b62f5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            69,
+            689,
+            938,
+            925
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "image",
+        "img_path": "images/b77e2fb67c488335aaf14f27239a1c58d76218ebb91249a2081dbb4f012ad073.jpg",
+        "image_caption": [
+            "转译HOUSE--A结果Translation HOUSE--Aresult "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            121,
+            607,
+            325
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "太湖石—空间转译思路过程Taihu Stone-- theprocess of spatial translation ",
+        "bbox": [
+            62,
+            349,
+            448,
+            372
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/db6375b4e3d6976af44a311652d0748fd24488a36eaba9335a563ed56ec24845.jpg",
+        "image_caption": [
+            "使用几何形态归纳轮廓，初步形成“瘦”的曲线Usegeometricformtosummarizetheoutline,andinitiallforma“thin’curve"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            384,
+            450,
+            590
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/b092e1be93bb197de6e59127f51c06832afde6f4edc12c3e26897580390290dc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            630,
+            118,
+            942,
+            322
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/11c3da911c68d8f2c941866120dc4a122f8e67937635a393b646d782c1b53a5d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            499,
+            386,
+            584,
+            586
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/955eb719b0072d5b3310aea1f4743a3398377d16d68a169a6bcfcfe1a6afbdc4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            648,
+            386,
+            726,
+            586
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/d6da0071a259622fdbbded55c6594cb7ed2d77858113084140991fd13d5baa90.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            798,
+            385,
+            909,
+            587
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "进行内部结构塑造，形成孔洞  \n塑造出“透”的内外沟通以及“漏”的内部链接Toshapetheintemal structure,toformholes,  \nCreate“transparent” intemalandexternal communicationand“leaky”internallinks",
+        "bbox": [
+            792,
+            601,
+            941,
+            643
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "顶视图Top view ",
+        "text_level": 1,
+        "bbox": [
+            295,
+            643,
+            379,
+            664
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/c5d502ad8ec27db36b72f3a5367be1560a482a3d97acb9fb4bfbb1150bca7b3b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            64,
+            652,
+            267,
+            856
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/7515227427f0911c8b509f2b382da2575b08bf076da20c5e3a36b262d4be1d69.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            295,
+            676,
+            429,
+            923
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "剖面图Profilemap ",
+        "text_level": 1,
+        "bbox": [
+            442,
+            643,
+            537,
+            664
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "优化空间结构，整合完成 Optimizethespatialstructureandcomplete theintegration ",
+        "bbox": [
+            183,
+            889,
+            291,
+            912
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/09cbfc6f8848e914a0ab39bfb735597f54dcda83346cfaf02b7ddf71b6e88020.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            441,
+            665,
+            942,
+            923
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/8f2ed8215418b9290f2316c26a12246a77ad2bd336accf4987ded2799fdecfeb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            329,
+            166,
+            397,
+            263
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "image",
+        "img_path": "images/92fb4bcd96ac0ff0825aa13db3bee2c9d7e4d3d7f57f206f045a22445d681191.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            503,
+            167,
+            567,
+            263
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "厨房   \n主要公共空间   \nKitchen-Major publicareas ",
+        "bbox": [
+            439,
+            243,
+            489,
+            272
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "错层储藏区 次要公共空间 Staggered ReservoirareaSecondarypublic space ",
+        "bbox": [
+            600,
+            234,
+            647,
+            271
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "公共空间主要设置于较为整体的厨房空间内，配合错层过度区域的储藏读书区。  \n形成上下交错的活动区域，以爬梯链接，具有独特的层次感。  \n充分考虑层高使用，将空间在立体形态上合理利用。  \nThepublicspaceismainlysetintheoverallkitchenspace,withthestorageandreadingareaofthesplit-levelarea.  \nFormupanddownstaggeredactivityareastoclimbladderlinks,withauniquesenseofhierarchy.  \nTakefullaccountoftheuseofheight,thespaceinthethree-dimensionalformofreasonableuse.  \n卧室  \n主要私人空间  \nBedroom-Major personal areas  \n洗手间  \n狭小极限空间  \nThe bathroom-Narrowlimit space",
+        "bbox": [
+            696,
+            215,
+            900,
+            271
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "image",
+        "img_path": "images/2e9f481d10c33a629d4398e5e209b4895dcd82b600878587daae5aa0f722ae11.jpg",
+        "image_caption": [
+            "功能介绍Function introduction "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            83,
+            295,
+            659
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "image",
+        "img_path": "images/eb09ffdb9ef620e981278df44c876c64a6ce7720bc76a533e00b8d2a25c1f82e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            330,
+            334,
+            393,
+            438
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "image",
+        "img_path": "images/20a4df9808c24e0e748e5545b1c238687e179e182b5be45e54d16846292426c6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            504,
+            332,
+            564,
+            438
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            438,
+            412,
+            497,
+            441
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            597,
+            412,
+            661,
+            441
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "极为私人的空间整体占比在房屋面积中并不很大，基本以三层为主， 卧室作为主要私密区域，与天台以爬梯相连。 洗手间与我是齐平，设计以私人使用为主，空间极小，不做干湿分离。 Theoverallproportionofveryprivatespaceisnotverylargeinthehousearea,basicallythreefloors, Thebedroomservesasthemainprivateareaandisconnectedtotherooftopbyaladder. Thebathroomisflushwithme,designedforprivateuse,withminimalspaceandnoseparationofdryandwet. ",
+        "bbox": [
+            695,
+            384,
+            893,
+            441
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "image",
+        "img_path": "images/2de8ca5b40fe42f650eeb4a383ab5452b219385e3bf12107b4478ee271b6917d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            330,
+            500,
+            428,
+            599
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "image",
+        "img_path": "images/ed5a986252f4061b753630e3bb0ea7178b8b0704d12dfe543d9f23cc5b3cf801.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            504,
+            501,
+            565,
+            598
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "折叠家具   \n折叠推拉柜   \nFolding push-pullcabinel   \n折叠家具   \n折叠柜桌   \nFolding furniture-foldingtable ",
+        "bbox": [
+            439,
+            573,
+            487,
+            600
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            597,
+            570,
+            654,
+            600
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "房屋内设置少量可变折叠家具，主要放置于厨房内， 充分利用小空间收纳，根据情况变化。 Asmallamountofvariablefoldingfumitureissetinthehouse,mainlyplacedinthekitchen, makingfulluseofsmallspacestorage,accordingtothesituation. ",
+        "bbox": [
+            695,
+            561,
+            860,
+            599
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "image",
+        "img_path": "images/91da935a70528890de9e951e7c0b4561d19f8ce4341b7e1ba3d73a58e0f66ec4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            67,
+            682,
+            927,
+            925
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "image",
+        "img_path": "images/1d2c392e39ac1e731f0608a5f01d7e191b7ce801b41185308132813cc71dfb99.jpg",
+        "image_caption": [
+            "功能介绍Function introduction ",
+            "模型Model"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            82,
+            313,
+            664
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "客厅   \n主要公共空间   \nLiving Room-Majorpublicareas ",
+        "bbox": [
+            439,
+            243,
+            499,
+            272
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "厨房 次要公共空间 Kitchenand dining roomSecondary public space ",
+        "bbox": [
+            600,
+            234,
+            647,
+            271
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "公共空间集中分布于一二层，由步梯连接，空间上上下沟通，动线流畅。   \n客厅作为主要的公共空间采光良好，使用大面积玻璃窗。厨房则间距餐厅的功能，一体实用，   \n楼层上下的莫埃帕加也相互联系，使猫咪自由穿梭。   \nThepublicspaceisconcentratedinthefirstandsecondfloos,connectedbystairs,andthespaceiscommunicatedupanddown, andthemovinglineissmooth.   \nThlivingroepbsaceielliihging   \nThekitchenisthefunctionoftherestaurant,onepractical,   \nTheMoepagasaboveandbelowthefloorarealsoconnectedtoeachother,allowingthecats tomovefreely   \n休闲阳台   \n人猫共享空间   \nLeisure balcony  \nPeopleand cats share space   \n卧室   \n人猫共享空间   \nBedroom  \nPeopleand cats share space ",
+        "bbox": [
+            696,
+            195,
+            927,
+            269
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "image",
+        "img_path": "images/3823b724f86e915258ab05eed747f4be1b57b8ec9d044f5cb21abe05e8fd2fa1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            502,
+            324,
+            584,
+            439
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            440,
+            400,
+            492,
+            438
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            597,
+            401,
+            650,
+            438
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "猫咪作为第三栋房屋中不可或缺的一部分而存在，为了使人与猫的生活更加融合， 方案在设计中采用了大量联通猫爬架，包括在墙壁上和楼板上进行扶助打板及打孔。 设计重多处采用人与猫共享的空间形式，以平等的视角看待生物。 Catsareanintegralpartofthethirdhouse,andinordertointegratethelivesofpeopleandcats, Inthedesign of thescheme,alargenumberof Unicomcat climbingframesareused, including assistingtheplateanddrilling onthe wallandfloor slab. The design focuses on the form of spaceshared by humans and cats in many places, lookingatcreaturesfromanequalperspective. ",
+        "bbox": [
+            696,
+            365,
+            870,
+            439
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "image",
+        "img_path": "images/63081365a935657eb72e7b8e807e55747acf7c829a9fbdcd27dc7e6f23850fec.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            501,
+            494,
+            561,
+            599
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "折叠家具   \n折叠沙发   \nFolding furmiture-Folding safa 猫爬架作为猫咪的重要通行工具和玩耍设施置入空间内   \n而折叠家具在房屋内占比较少，只以备不时之需。   \nCatsareanintegralpartofthethirdhouse,andinordertointegratethelivesofpeopleandcats, Inthedesignof thescheme,alargenumberofUnicomcat climbingframesareused,   \nincludingassistingtheplateanddrllingonthewallandfloorslab.   \nThedesignfocusesontheformofspacesharedbyhumansandcatsinmanyplaces,   \nlookingatcreaturesfromanequalperspective. ",
+        "bbox": [
+            598,
+            570,
+            653,
+            600
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            696,
+            533,
+            869,
+            598
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "image",
+        "img_path": "images/299544d63036ac744a96dd6f7616c644a499618efad3aa1480e2c4162e13fbb3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            67,
+            722,
+            932,
+            925
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "image",
+        "img_path": "images/42aa67b046f480a2cd4264243751939493ffd85e66df10bba6667320e72305f3.jpg",
+        "image_caption": [
+            "转译HOUSE--A结果Translation HOUSE--Aresult "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            42,
+            117,
+            945,
+            321
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "太湖石—空间转译思路过程Taihu Stone-- the processof spatial translation ",
+        "bbox": [
+            63,
+            349,
+            448,
+            372
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "image",
+        "img_path": "images/001dac29926df725277d7ded32dc00736c0658139ec1e3b74e1dceeb11b72ba7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            385,
+            950,
+            629
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "Toshapetheintemal structure,toformholes, Create“transparent” intemalandexternal communicationand“leaky”internallinks ",
+        "bbox": [
+            792,
+            601,
+            941,
+            643
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "顶视图Top view ",
+        "text_level": 1,
+        "bbox": [
+            295,
+            643,
+            379,
+            664
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "image",
+        "img_path": "images/2b6865a6071b10b0e5aee2496c93db2e96f1b3180e18445955cb7b0e872750ec.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            676,
+            421,
+            923
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "剖面图Profilemap ",
+        "text_level": 1,
+        "bbox": [
+            442,
+            643,
+            537,
+            664
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "image",
+        "img_path": "images/b6d014688d3f5ff55f89a5bd55416c1c288f0c32a171308e9045042c8ed35e22.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            441,
+            663,
+            942,
+            923
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "蔚蓝之境 Azure 海洋保护展厅设计 Marine protection exhibition hall design ",
+        "text_level": 1,
+        "bbox": [
+            560,
+            145,
+            758,
+            275
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "image",
+        "img_path": "images/c21741e5d26d6e5fd63f1eeef45ee19f78cd3a428e727dd3a65dd6c7e054d90c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            62,
+            332,
+            496,
+            696
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "地点：山东青岛Location:SHANDONG QINGDAO面积：1120m",
+        "bbox": [
+            561,
+            362,
+            678,
+            399
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            562,
+            405,
+            630,
+            423
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "Area:1120m ",
+        "bbox": [
+            562,
+            428,
+            609,
+            441
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "类型：个人工作（构思；建模；绘图；制作）Type:individual work（concepting；modeling;graphing；making）",
+        "bbox": [
+            562,
+            447,
+            800,
+            483
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "指导老师：孙彤彤   \nInstructor:Sun Tongtong   \n关键词：展厅设计、海洋保护、沉浸式   \nByword:Exhibitionhalldesign,Marineprotection,Immersion ",
+        "bbox": [
+            561,
+            492,
+            779,
+            571
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "背景信息",
+        "text_level": 1,
+        "bbox": [
+            564,
+            581,
+            610,
+            601
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "Background Information ",
+        "text_level": 1,
+        "bbox": [
+            563,
+            604,
+            654,
+            619
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "场地位于青岛市黄岛区金沙滩临海一处空间。",
+        "bbox": [
+            578,
+            630,
+            735,
+            646
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "海洋是生命的摇篮，孕育着丰富的自然资源与生物资源。",
+        "bbox": [
+            579,
+            655,
+            775,
+            671
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "随着科技的不断进步，人类、对海洋的探索、开发与利用将逐步加强。在开发利用海洋的过程中，人类更应关注海洋环境保护。",
+        "bbox": [
+            562,
+            678,
+            919,
+            720
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "因此通过做一处海洋保护主题的展厅，将通过科普性的讲解、艺术教育装置、沉浸式互动体验、发布观影展示等方面让参与者更直观的了解海洋生物，呼吁人们保护濒危生物。",
+        "bbox": [
+            561,
+            728,
+            910,
+            771
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "image",
+        "img_path": "images/73be2b154d5a8c4277887f61328b552f773d600a0e786d7893dc2edffa82af2c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            730,
+            104,
+            913,
+            190
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "海洋是生命的摇篮，孕育着丰富的自然资源与生物资源随着科技的不断进步，人类、对海洋的探索、开发与利用将逐步加强。在开发利用海洋的过程中，人类更应关注海洋环境保护。因此我想做一个海洋保护主题的展厅，将通过科普性的讲解、艺术教育装置、沉浸式互动体验、发布观影展示等方面让参与者更直观的了解海洋生物，呼吁人们保护濒危生物。",
+        "bbox": [
+            727,
+            198,
+            915,
+            300
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "image",
+        "img_path": "images/e6fa19b5ebdaae5eed415add2265b528a99f15c1deb9b07540c0348793155601.jpg",
+        "image_caption": [
+            "设计说明 Design Specification",
+            "现状分析Analysis Of Current Situation"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            76,
+            726,
+            602
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "image",
+        "img_path": "images/dad8e8615c29ebcb4ce78b223052fed48aef9ca13d4d985619fd6c4db8e1e0b6.jpg",
+        "image_caption": [
+            "概念输出ConceptOutput "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            726,
+            331,
+            915,
+            650
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "image",
+        "img_path": "images/5d7c5fd077ff00a1ef1615392527b78f3e8d1f76bf715f61316f7adcc7bc4009.jpg",
+        "image_caption": [
+            "人群分析Population Analysis"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            674,
+            326,
+            921
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "image",
+        "img_path": "images/ef669f81ad3d5cccde6c0d3e6c57d29a5e2ed6f8329a4eb87951d76ab8bd649e.jpg",
+        "image_caption": [
+            "选址分析 Location Analysis "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            349,
+            671,
+            724,
+            920
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "image",
+        "img_path": "images/c05250a47bc232d9c1cbbc902a9e7265a7efa03bf51b2979d3f420eac5d6a2ac.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            728,
+            680,
+            917,
+            916
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "image",
+        "img_path": "images/1fe02919093ee2e926372a82e677bc37d422229239934690539d061879976f60.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            107,
+            489,
+            931
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "image",
+        "img_path": "images/e9e952b2e1aa6bd7c03d3e70970056f9881205d3229ed63f0a92f812a89c67d4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            565,
+            105,
+            939,
+            922
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "image",
+        "img_path": "images/fdeb34acec5cf2a53413ef1b97172068057a0545cf26171161a6367231596497.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            121,
+            296,
+            486
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "image",
+        "img_path": "images/8763349e788039724fa842f3a89a9596a7d3acc781ce172ceca0b431c6d4bffe.jpg",
+        "image_caption": [
+            "Effect Drawing效果图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            323,
+            111,
+            939,
+            457
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "image",
+        "img_path": "images/2039cb6989f236aa796217f21ea4a25682056cd7ee6625e221a65d1bd5ab0ee5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            61,
+            487,
+            591,
+            921
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "image",
+        "img_path": "images/1cecb8fbd820cfae1c2b46025c558e36410efa2aea9d12bfed8f6dc1db454e83.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            605,
+            489,
+            938,
+            921
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "其他工作OtherWork",
+        "text_level": 1,
+        "bbox": [
+            559,
+            175,
+            800,
+            223
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "户外采风、在校业余时间的手绘与摄影",
+        "bbox": [
+            560,
+            227,
+            842,
+            253
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "Outdoor sampling,freehand painting and photography in school spare time ",
+        "bbox": [
+            559,
+            255,
+            916,
+            274
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "手绘&摄影Hand-Painting&Photography",
+        "bbox": [
+            797,
+            275,
+            916,
+            313
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "image",
+        "img_path": "images/60c1f840f62db52bc9ffb2a6e4c29eafa55ae2e288c0c5f5e2196f7212962ad5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            56,
+            321,
+            939,
+            923
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "·在青岛的西部者城区存在着一些建筑形式别致的房屋，被人们亲切地称为”里院”。”里院“是东西方文化融合的体现，里院建筑是中国和德国结合的种特殊的建筑形式，是一定历史背景之下城市文化在民居上的反映。它非常巧妙地将西方的建筑风格“主动拿来”，井融入了中国传统的建筑形式和符号，形成了独特的青岛本土里院建筑形式，青岛的里院形成于上世纪二三十年代。上世纪四十年代，达到鼎盛时期。然而随着现代社会的不断发展和城市发展重心的转移，传统的里院建筑正处于逐渐衰落和消逝中。",
+        "bbox": [
+            70,
+            173,
+            933,
+            230
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "image",
+        "img_path": "images/db1519d64df7d729dc5e3606a3a5213a54814c889d72fbb1db9a5eb86e6b36e8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            342,
+            941,
+            922
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "image",
+        "img_path": "images/b7422facb1a22089ca2225660c40aec26867b044a4f9f16fcbd0f4fa3ff6d807.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            76,
+            947,
+            732
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "image",
+        "img_path": "",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            52,
+            307,
+            951,
+            878
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "image",
+        "img_path": "images/c65a1af94b7df32ad06a503a5b3b2d7d32ac4ca0c2e47b51e720f53cd5b078ad.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            126,
+            130,
+            452,
+            445
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "image",
+        "img_path": "images/601e5e3286178002124d95601128df38d45cf06ab9e6473e3e380894a2ff8aff.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            545,
+            130,
+            872,
+            444
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "image",
+        "img_path": "images/5a79a21db66aa56363ed90a3dc9d80fe372ac535600cfd54ae8bacd260cc1cc0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            126,
+            554,
+            452,
+            869
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "image",
+        "img_path": "images/2336b72abe91673bbb6ce85bfe9b17a10f8bd80583e38391d11a4880b5ae9d52.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            552,
+            872,
+            869
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "Lv Xinyi ",
+        "text_level": 1,
+        "bbox": [
+            421,
+            426,
+            581,
+            499
+        ],
+        "page_idx": 47
+    }
+]

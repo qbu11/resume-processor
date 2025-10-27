@@ -1,0 +1,379 @@
+[
+    {
+        "type": "text",
+        "text": "张俊婷",
+        "text_level": 1,
+        "bbox": [
+            82,
+            64,
+            205,
+            96
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "出生年月：1999/8 民族：汉族 政治面貌：共青团员",
+        "bbox": [
+            78,
+            115,
+            605,
+            134
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/4877da2c9aaa89fe76c9e53883b68a8edb65496dbe1b1fae3cab1cefc1b38a53.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            742,
+            36,
+            917,
+            162
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "住址：深圳市宝安区 电话：176 8871 1329 邮箱：zjunting2023@163.com",
+        "bbox": [
+            78,
+            146,
+            719,
+            162
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            131,
+            173,
+            218,
+            192
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/1f31056040792e49742f10c2a1bc74acd8683e6e4260e2c0e96af5e13dcc9263.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>2022.09-2025.07</td><td>广东工业大学</td><td>化学工程与技术</td><td>硕士</td></tr><tr><td>2018.09-2022.07</td><td>广东医科大学</td><td>应用化学</td><td>学士</td></tr></table>",
+        "bbox": [
+            80,
+            196,
+            912,
+            236
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程：高等无机化学、物理化学、现代分析测试与技术、无机功能材料、应用电化学及研究方法、能源化学与节能技术、大型仪器实践与操作等。",
+        "bbox": [
+            80,
+            240,
+            922,
+            278
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "科研经历",
+        "text_level": 1,
+        "bbox": [
+            131,
+            282,
+            216,
+            300
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2022.9-2023.3 二维锗烯纳米片用于构建超级电容器新电极",
+        "text_level": 1,
+        "bbox": [
+            78,
+            306,
+            616,
+            324
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主要负责人",
+        "bbox": [
+            823,
+            306,
+            919,
+            324
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工作描述：从纳米基的理性设计首次通过湿法合成法合成层状锗烯，其原子结构在排列时可形成褶皱，利于电荷在充放电过程扩散，能够保证其稳定运行，通过与离子液体电解液的结合检测其电化学电容性能。",
+        "bbox": [
+            80,
+            329,
+            919,
+            368
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2023.1-2024.10 二维锗烯的原位功能化及其光电性能研究 光电材料与技术国家重点实验室开发基金",
+        "bbox": [
+            84,
+            372,
+            922,
+            391
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目一： 基于锗烯基复合材料集成高响应度和探测率的超灵敏光电探测器的研究与构建 主要负责人",
+        "bbox": [
+            82,
+            394,
+            922,
+            412
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工作描述：针对锗烯高电子空穴复合的问题，采用二步法制备尺寸、厚度和表面终端可控的二维锗烯，研究其能带结构通过掺杂调控电子结构，构筑高性能光电探测电子器件，撰写文章和专利并进行发表。",
+        "bbox": [
+            80,
+            417,
+            922,
+            456
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目二： 与纳米粒子相结合诱导SPR 效应增强氢化锗烯光电性能",
+        "bbox": [
+            85,
+            461,
+            635,
+            479
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主要负责人",
+        "bbox": [
+            825,
+            461,
+            919,
+            478
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工作描述：以氢化锗烯为基础，设计一种纳米粒子与片状氢化锗烯复合材料，通过化学还原法将纳米颗粒还原到氢化锗烯纳米片上，利用表面等离子体共振效应，使光电探测器的光电流和响应度显著提高。以此课题带领本科生完成国家级立项项目。",
+        "bbox": [
+            80,
+            482,
+            926,
+            543
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "学术成果",
+        "text_level": 1,
+        "bbox": [
+            132,
+            549,
+            216,
+            568
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1、High Performance Flexible Photodetector Based on Ge-GeH Heterojunction Engaged with Self-powered Function. ",
+        "bbox": [
+            84,
+            575,
+            926,
+            592
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Submitted to ACS Nano. (一作拟发表) ",
+        "bbox": [
+            82,
+            596,
+            381,
+            613
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2、Facile synthesis of fine-grained CoFe2O4 anchored on porous carbon for simultaneous removal of tetracycline and arsenite via peroxymonosulfate activation. (Separation And Purification ",
+        "bbox": [
+            75,
+            617,
+            929,
+            657
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Technology SCI 一区,本人四作）",
+        "bbox": [
+            82,
+            661,
+            344,
+            677
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3、一种高光电响应锗烯基复合材料的制备方法 专利申请进入实质审查: 202410635260X (本人二，导师一)",
+        "bbox": [
+            78,
+            681,
+            929,
+            699
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "实习经历",
+        "text_level": 1,
+        "bbox": [
+            131,
+            707,
+            216,
+            725
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2022.4-2022.6 ",
+        "bbox": [
+            82,
+            730,
+            213,
+            745
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "华测检测认证集团股份有限公司",
+        "text_level": 1,
+        "bbox": [
+            339,
+            728,
+            593,
+            746
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "检测员（实习）",
+        "bbox": [
+            806,
+            730,
+            922,
+            746
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主要负责样品检测的开展，包括样品、试剂的准备和仪器的调整，根据检测结果出具检测报告，完成数据统计及上传系统，跟踪并处理检测中发生的问题，完成领导交办的工作和任务。",
+        "bbox": [
+            80,
+            750,
+            926,
+            789
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "获奖证书",
+        "text_level": 1,
+        "bbox": [
+            132,
+            795,
+            216,
+            813
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本科期间：GPA(3.24/5) 学业三等奖学金、创业实践奖学金、自强不息奖学金、文体艺术奖学金、优秀共青团员、优秀干部  \n硕士期间：GPA（3.32/5） 新生奖学金、二等奖学金、三等奖学金",
+        "bbox": [
+            75,
+            820,
+            926,
+            883
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "证书：英语六级、C1 驾驶证",
+        "bbox": [
+            80,
+            884,
+            307,
+            900
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自我评价",
+        "text_level": 1,
+        "bbox": [
+            134,
+            907,
+            218,
+            926
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "软件技能：熟练使用 X 射线衍射仪、日立透射电镜、辰华电化学工作站、泊菲莱光电测试系统、拉曼光谱等表征仪器，掌握 Office、Origin、Jade、Avantage、Chi760e、Chemdraw 等分析软件。自我评价：兴趣广泛，吃苦耐劳，喜欢稳定，可以承受较强的工作压力。",
+        "bbox": [
+            78,
+            929,
+            926,
+            991
+        ],
+        "page_idx": 0
+    }
+]

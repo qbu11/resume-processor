@@ -1,0 +1,268 @@
+[
+    {
+        "type": "text",
+        "text": "Personal Resume ",
+        "text_level": 1,
+        "bbox": [
+            60,
+            28,
+            321,
+            53
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/4b4b35049cd516b3b33428990ac0e7b2b1be993f3633f1f80e7e7ad36974662f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            741,
+            27,
+            900,
+            182
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "姓 名：张均瑶  \n年 龄：21 岁  \n学 历：本科学士学位地 址：重庆市渝北区电 话：17830349981",
+        "bbox": [
+            63,
+            71,
+            302,
+            210
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景 Education",
+        "text_level": 1,
+        "bbox": [
+            114,
+            219,
+            366,
+            239
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021.9-2025.6 ",
+        "bbox": [
+            65,
+            248,
+            215,
+            266
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "重庆外语外事学院",
+        "text_level": 1,
+        "bbox": [
+            411,
+            247,
+            579,
+            267
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "新闻学",
+        "text_level": 1,
+        "bbox": [
+            784,
+            247,
+            852,
+            267
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程： 新闻学概论 中国新闻事业史 外国新闻事业史 新闻采访与写作 新闻编辑与评论马列新闻论著选读 基础写作 现代汉语基础",
+        "bbox": [
+            65,
+            276,
+            926,
+            318
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校内荣誉：文明寝室 全国大学生英语竞赛二等奖",
+        "bbox": [
+            105,
+            346,
+            547,
+            365
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工作经历 Experience",
+        "text_level": 1,
+        "bbox": [
+            115,
+            371,
+            381,
+            393
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "导购 ",
+        "bbox": [
+            605,
+            408,
+            652,
+            427
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 完成销售目标  \n2. 为顾客服务解答  \n3. 负责衣服的陈列",
+        "bbox": [
+            65,
+            438,
+            250,
+            504
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2024.7-9 丝芙兰",
+        "bbox": [
+            65,
+            510,
+            352,
+            528
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "销售导购 ",
+        "text_level": 1,
+        "bbox": [
+            598,
+            509,
+            685,
+            529
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 了解化妆品相关知识并为顾客解答和推荐  \n2. 完成销售目标  \n3. 做好当天负责区域的试用品清洁",
+        "bbox": [
+            65,
+            539,
+            472,
+            608
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2024.9-10 家教",
+        "text_level": 1,
+        "bbox": [
+            67,
+            612,
+            329,
+            631
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 负责孩子每天语文，英语教学，并写教案  \n2. 负责孩子兴趣指导如书法，绘画，手工等",
+        "bbox": [
+            65,
+            642,
+            477,
+            686
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人技能 Expertise ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            712,
+            369,
+            733
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业证书：大学英语四级证书、教师资格证书、普通话二级甲等、计算机一级。",
+        "bbox": [
+            62,
+            758,
+            764,
+            777
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "掌握技能：具有教师工作经验，擅长销售等技巧，能熟练使用 WPS 等办公软件。",
+        "bbox": [
+            63,
+            783,
+            774,
+            804
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/3e348379ae1e0762d5f2da87124cb47345beb06c6f380d702c7dd20a24ac2ff3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            823,
+            105,
+            856
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自我评价 Evaluation",
+        "text_level": 1,
+        "bbox": [
+            117,
+            830,
+            374,
+            851
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本人拥有爱心，耐心，且喜欢小孩子，能掌握基本技能,如：英语优秀。擅于与小孩子打交道。性格外向大方，擅长与人沟通，与团队协作能力较好，乐观积极。",
+        "bbox": [
+            65,
+            864,
+            931,
+            909
+        ],
+        "page_idx": 0
+    }
+]

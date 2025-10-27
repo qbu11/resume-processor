@@ -1,0 +1,266 @@
+[
+    {
+        "type": "text",
+        "text": "彭聪 （硕士研究生）",
+        "text_level": 1,
+        "bbox": [
+            321,
+            78,
+            610,
+            104
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/dee59e7de8cb07d75cf3e76de9d6981eaed1e2c732191ae35c1d83df27bf9ca9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            62,
+            63,
+            236,
+            185
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业：能源动力 联系方式：15279460285  \n邮箱：3490400753@qq.com  \n求职意向：JAVA 后端工程师",
+        "bbox": [
+            319,
+            111,
+            721,
+            174
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            68,
+            197,
+            193,
+            218
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/1e72ae95f96b245442719cb701f232954e8ce12321d1755063b350d344892e0f.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>2023.09~现在</td><td>同济大学 (985)</td><td>能源动力</td><td>研二在读</td></tr><tr><td></td><td>研究方向：车用新能源技术 (燃料电池)</td><td></td><td></td></tr><tr><td>2019.09~2023.06</td><td>华东理工大学 (211)</td><td>过程装备与控制</td><td>理学学士</td></tr></table>",
+        "bbox": [
+            55,
+            230,
+            702,
+            316
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人技能",
+        "text_level": 1,
+        "bbox": [
+            55,
+            344,
+            176,
+            366
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 编程语言：熟悉 JAVA 编程语言，具备扎实的编程基础和较强的编程及程序分析能力；",
+        "bbox": [
+            72,
+            391,
+            761,
+            409
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 数据库：熟悉 MySQL、Redis 等数据库的基础操作，掌握数据库设计和优化，能够进行表的创建、维护及数据分析，了解索引优化、事务管理、缓存设计等数据库性能提升技巧；",
+        "bbox": [
+            68,
+            412,
+            956,
+            451
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 框架与工具：熟练掌握 Spring、Spring Boot、MyBatis 等常用 Java 开发框架，熟悉 Git、Maven、Docker等开发和构建工具；",
+        "bbox": [
+            67,
+            456,
+            946,
+            494
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 外语水平：英语六级（CET-6）625 分，能够熟练阅读和理解英文技术文档，能够利用 Google、StackOverflow等英文资源高效地查找解决方案和调试方法。",
+        "bbox": [
+            68,
+            498,
+            956,
+            538
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目经历",
+        "text_level": 1,
+        "bbox": [
+            84,
+            561,
+            181,
+            581
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2024.6\\~2024.9 ",
+        "bbox": [
+            70,
+            599,
+            216,
+            615
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "天机学堂",
+        "text_level": 1,
+        "bbox": [
+            423,
+            598,
+            510,
+            617
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "应用技术：Java、Spring Boot、MySQL、Redis、RabbitMQ、Spring Cloud、MybatisPlus",
+        "bbox": [
+            70,
+            621,
+            808,
+            639
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目描述：本项目是一款大型的在线学习网站，基于 SpringCloudAlibaba 微服务技术栈，实现了包含在线教育、社交、电商等服务。项目分为两部分，学生端核心业务为视频点播、积分排行、互动问答、课程购买等，管理端核心业务主要为用户管理、课程管理、优惠券管理等。",
+        "bbox": [
+            68,
+            643,
+            934,
+            703
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主要职责：主要负责点赞功能，用户学习模块中的学习进度管理，用户积分系统中的积分排行榜，优惠券管理。",
+        "bbox": [
+            63,
+            707,
+            927,
+            725
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 利用 Redis 重新设计了点赞数据结构，解除了与业务的耦合使之成为一个通用的点赞系统。",
+        "bbox": [
+            70,
+            728,
+            801,
+            746
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. 采用 Redis 中的 BitMap 结构记录签到数据，节省了储存，提高查询效率。",
+        "bbox": [
+            75,
+            750,
+            677,
+            768
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3. 通过 Redis $^ +$ RabbitMQ实现了合并写请求完成用户的学习计划和进度信息的储存。",
+        "bbox": [
+            70,
+            771,
+            741,
+            789
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4. 采用分表方式进行动态数据存储，并使用 XXL-JOB 完成定时创建历史榜单。",
+        "bbox": [
+            75,
+            794,
+            684,
+            810
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5. 在高并发情况下，利用 Redisson 分布式锁，解决优惠券的超发问题。",
+        "bbox": [
+            70,
+            815,
+            631,
+            832
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "荣誉奖励 ",
+        "text_level": 1,
+        "bbox": [
+            87,
+            845,
+            186,
+            866
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ $2 0 2 3 { \\sim } 2 0 2 4$ 年研究生校级奖学金$\\bullet$ 2019\\~2023 年本科校级奖学金$\\bullet$ 2019\\~2020 年校优秀学生",
+        "bbox": [
+            70,
+            888,
+            346,
+            948
+        ],
+        "page_idx": 0
+    }
+]

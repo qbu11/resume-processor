@@ -1,0 +1,883 @@
+[
+    {
+        "type": "text",
+        "text": "基本信息",
+        "text_level": 1,
+        "bbox": [
+            57,
+            53,
+            156,
+            74
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "姓 名：龙诗瑜  \n民 族：汉  \n联系电话：17876442357  \n邮 箱：17876442357@163.com",
+        "bbox": [
+            55,
+            89,
+            354,
+            171
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "出生年月：1999.07政治面貌：共青团员学 历：本科籍 贯：广东湛江",
+        "bbox": [
+            462,
+            89,
+            630,
+            172
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7fb78a88a95837a31bf3aadc6c771fcee72b8c7661481cdd8fa1e05039777b41.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            810,
+            83,
+            944,
+            197
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            57,
+            179,
+            156,
+            200
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2022.09-2024.06   \n2019.09-2022.06 ",
+        "bbox": [
+            57,
+            210,
+            215,
+            248
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "桂林信息科技学院广西电力职业技术学院",
+        "bbox": [
+            373,
+            210,
+            556,
+            248
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自动化 本科工业过程自动化 专科",
+        "bbox": [
+            699,
+            210,
+            927,
+            248
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程：锅炉设备及系统、汽轮机设备及系统、自动控制原理、计算机分散控制系统应用、单片机原理及应用、PLC应用技术、自动化仪表与过程控制、传感器与检测技术、火电机组 DCS系统组态设计与调试等。",
+        "bbox": [
+            57,
+            254,
+            927,
+            291
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "在校经历",
+        "text_level": 1,
+        "bbox": [
+            55,
+            296,
+            154,
+            317
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2023-2024.06 期间",
+        "bbox": [
+            60,
+            329,
+            226,
+            346
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "桂林信息科技学院",
+        "text_level": 1,
+        "bbox": [
+            452,
+            329,
+            598,
+            347
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "课程设计",
+        "bbox": [
+            852,
+            330,
+            927,
+            347
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 项目概述：《基于单片机的抢答器设计》",
+        "bbox": [
+            63,
+            350,
+            388,
+            368
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 项目内容： 根据控制要求，设计 STC89C52 控制系统硬件电路，包括主电路、控制电路及 STC89C52 硬件配置电路，并编写 STC89C52 控制应用程序；最后通过与或非门、定时器、计时器，数码管显示程序设计，实现抢答器抢答与计时功能；",
+        "bbox": [
+            60,
+            373,
+            931,
+            432
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 2020.11 月",
+        "bbox": [
+            62,
+            437,
+            181,
+            453
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "广西电力职业技术学院",
+        "text_level": 1,
+        "bbox": [
+            450,
+            436,
+            631,
+            454
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 项目概述：《火电机组运行实训》",
+        "bbox": [
+            62,
+            457,
+            336,
+            475
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 项目内容：深入学习火电机组的工作原理、系统构成及运行特性。在仿真系统中进行火电机组的启动、停机、负荷调整等操作，熟悉操作流程。学习并分析火电机组常见的故障现象，掌握故障诊断与排除的方法。",
+        "bbox": [
+            62,
+            479,
+            924,
+            518
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 技能提升：熟练掌握了火电机组的基本操作流程与监控要点；提高了对火电机组故障的快速响应与处理能力。",
+        "bbox": [
+            62,
+            521,
+            924,
+            541
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "实习经历",
+        "text_level": 1,
+        "bbox": [
+            55,
+            556,
+            156,
+            577
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021.10-2022.03 ",
+        "bbox": [
+            58,
+            589,
+            211,
+            605
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "广西川金诺化工有限公司",
+        "text_level": 1,
+        "bbox": [
+            435,
+            589,
+            635,
+            606
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "仪表实习生",
+        "bbox": [
+            831,
+            589,
+            924,
+            606
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 主要职责：进行仪表设备的日常维护、检查与校准；记录并分析仪表数据，确保数据准确性；处理仪表设备故障，及时报告问题；学习并遵守仪表相关操作规范与安全规程。 专业技能：熟练掌握了多种仪表的工作原理、选型原则及安装调试流程，提高了解决实际问题的能力。",
+        "bbox": [
+            55,
+            611,
+            929,
+            671
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2024.02-2024.05 ",
+        "bbox": [
+            58,
+            675,
+            211,
+            690
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "湛江安特船舶工程有限公司",
+        "text_level": 1,
+        "bbox": [
+            435,
+            675,
+            652,
+            692
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "办公室主任助理",
+        "bbox": [
+            796,
+            675,
+            924,
+            692
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 日常行政管理：协助管理办公室的日常运营，包括办公用品采购、设备维护、环境整洁等；",
+        "bbox": [
+            60,
+            696,
+            783,
+            713
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 文件与资料管理：协助处理文件的收发、登记、归档工作；整理和维护办公室文件数据库，确保信息的准确性；",
+        "bbox": [
+            67,
+            718,
+            924,
+            734
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 沟通协调：担任内部和外部沟通的桥梁，协助办公室主任处理各类往来信函、邮件和电话。协调各部门之间的工作，促进团队合作和跨部门协作；接待来访客人，处理咨询和投诉，维护良好的企业形象。",
+        "bbox": [
+            58,
+            739,
+            924,
+            778
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人荣誉 ",
+        "text_level": 1,
+        "bbox": [
+            55,
+            794,
+            154,
+            815
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 2024 年 6 月荣获桂林信息科技学院“2024 届优秀毕业生”",
+        "bbox": [
+            55,
+            832,
+            541,
+            850
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 2024 年 5 月评为桂林信息科技学院优秀学生，荣获“优秀学生一等奖学金”;",
+        "bbox": [
+            60,
+            853,
+            705,
+            871
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 2023 年 4 月-11 月连续两次评为优秀学生，荣获桂林信息科技学院“优秀学生二等奖学金”;",
+        "bbox": [
+            57,
+            876,
+            800,
+            892
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 2023 年 11 月荣获桂林信息科技学院“三好学生”;",
+        "bbox": [
+            55,
+            897,
+            480,
+            914
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 2019-2020 年荣获广西电力职业技术学院“优秀学生、优秀学生干部”;",
+        "bbox": [
+            58,
+            919,
+            642,
+            936
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自我评价",
+        "text_level": 1,
+        "bbox": [
+            53,
+            59,
+            152,
+            80
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": " 本人自动化专业毕业生，有丰富的本专业知识做基础，熟悉 51 单片机，有使用国产芯片开发板的经历,并了解电子电路基本知识；  \n 熟练使用 AD 进行原理图以及 PCB 设计，能够使用 EDA 等软件独立完成双层板设计，同时也掌握了一些基本设计操作规范；  \n 熟练使用 Portel , Keil5, MATLAB, CAD, ${ \\mathsf { C } } + +$ ,STEP7；  \n 同时我具有良好的团队合作精神和沟通能力，能够高效地与他人协作完成项目。",
+        "bbox": [
+            48,
+            93,
+            927,
+            221
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "桂林信息科技学院学生成绩表",
+        "text_level": 1,
+        "bbox": [
+            322,
+            66,
+            684,
+            85
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "姓名：龙诗瑜性别：女学号：2062200403培养层次：本科专业：电子工程学院/自动化学制：4",
+        "bbox": [
+            92,
+            95,
+            428,
+            120
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/ebfa698c3956ea5d7d2e8cef97eb938544acb3cb893f105ecf5ac3a2417e2d73.jpg",
+        "table_caption": [],
+        "table_footnote": [
+            "总学时：794 取得学分：76"
+        ],
+        "table_body": "<table><tr><td rowspan=1 colspan=3>2022-2023学年上学期</td><td rowspan=1 colspan=3>2022-2023学年下学期</td></tr><tr><td rowspan=1 colspan=1>课程名称</td><td rowspan=1 colspan=1>成绩</td><td rowspan=1 colspan=1>考试类别</td><td rowspan=1 colspan=1>课程名称</td><td rowspan=1 colspan=1>成绩</td><td rowspan=1 colspan=1>考试类别</td></tr><tr><td rowspan=1 colspan=1>C语言程序设计A（专升本）</td><td rowspan=1 colspan=1>91</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>PLC应用技术（专升本）</td><td rowspan=1 colspan=1>97</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>C语言程序设计A实训（专升本）</td><td rowspan=1 colspan=1>中</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>传感器与检测技术实训（专升本）</td><td rowspan=1 colspan=1>83</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>传感器与检测技术（专升本）</td><td rowspan=1 colspan=1>89</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>单片机原理及应用（专升本）</td><td rowspan=1 colspan=1>76</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>传感器与检测技术实验（专升本）</td><td rowspan=1 colspan=1>中</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>单片机原理及应用实训（专升本）</td><td rowspan=1 colspan=1>中</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>创业教育</td><td rowspan=1 colspan=1>83</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>单片机原理及应用实验（专升本）</td><td rowspan=1 colspan=1>中</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>电子线路CAD及仿真（专升本）</td><td rowspan=1 colspan=1>83</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>管理沟通（选修）</td><td rowspan=1 colspan=1>80</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>马克思主义基本原理</td><td rowspan=1 colspan=1>78</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>模拟电子技术（专升本选修）</td><td rowspan=1 colspan=1>85</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>形势与政策（专升本）1</td><td rowspan=1 colspan=1>85</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>求职实务（专升本）</td><td rowspan=1 colspan=1>88</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>自动控制原理（专升本）</td><td rowspan=1 colspan=1>86</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>市场营销学（工科类专升本选修）</td><td rowspan=1 colspan=1>81</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>、</td><td rowspan=1 colspan=1>形势与政策（专升本）2</td><td rowspan=1 colspan=1>83</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>中国近现代史纲要</td><td rowspan=1 colspan=1>84</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>/</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>自动化仪表与过程控制（专升本）</td><td rowspan=1 colspan=1>85</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>自动化仪表与过程控制实验（专升本）</td><td rowspan=1 colspan=1>优</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=3>2023-2024学年上学期</td><td rowspan=1 colspan=3>2023-2024学年下学期</td></tr><tr><td rowspan=1 colspan=1>课程名称</td><td rowspan=1 colspan=1>成绩</td><td rowspan=1 colspan=1>考试类别</td><td rowspan=1 colspan=1>课程名称</td><td rowspan=1 colspan=1>成绩</td><td rowspan=1 colspan=1>考试类别</td></tr><tr><td rowspan=1 colspan=1>PLC应用技术实训（专升本）</td><td rowspan=1 colspan=1>良</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>毕业设计（工科类）</td><td rowspan=1 colspan=1>良</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>电机与拖动技术（专升本）</td><td rowspan=1 colspan=1>89</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>形势与政策（专升本）4</td><td rowspan=1 colspan=1>88</td><td rowspan=1 colspan=1>正考</td></tr><tr><td rowspan=1 colspan=1>电机与拖动技术实验（专升本）</td><td rowspan=1 colspan=1>优</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td></tr><tr><td rowspan=1 colspan=1>工业通信网与控制技术（专升本）</td><td rowspan=1 colspan=1>87</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td></tr><tr><td rowspan=1 colspan=1>工业通信网与控制技术实训（专升本）</td><td rowspan=1 colspan=1>良</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td></tr><tr><td rowspan=1 colspan=1>论文写作（电子类）</td><td rowspan=1 colspan=1>良</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>T</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>数字逻辑电路（选修）</td><td rowspan=1 colspan=1>76</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>/</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td></tr><tr><td rowspan=1 colspan=1>形势与政策（专升本）3</td><td rowspan=1 colspan=1>88</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>科龙</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td></tr><tr><td rowspan=1 colspan=1>自动控制综合实训（专升本）</td><td rowspan=1 colspan=1>优</td><td rowspan=1 colspan=1>正考</td><td rowspan=1 colspan=1>长</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1</td></tr></table>",
+        "bbox": [
+            92,
+            134,
+            915,
+            550
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "荣誉证书",
+        "text_level": 1,
+        "bbox": [
+            208,
+            83,
+            351,
+            104
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            216,
+            107,
+            341,
+            114
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "龙诗瑜同学：",
+        "bbox": [
+            174,
+            128,
+            253,
+            140
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在校期间，成绩优异，各方面表现突出，被评为“2024届优秀毕业生”。",
+        "bbox": [
+            168,
+            142,
+            410,
+            170
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "特发此证，以资鼓励。",
+        "bbox": [
+            194,
+            174,
+            310,
+            185
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "荣誉证书",
+        "text_level": 1,
+        "bbox": [
+            630,
+            87,
+            798,
+            115
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "龙诗瑜同学：",
+        "bbox": [
+            556,
+            118,
+            663,
+            134
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在2023-2024学年第一学期中，各方面表现优秀，荣获专升本“优秀学生奖”一等奖。",
+        "bbox": [
+            554,
+            136,
+            878,
+            164
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "特发此证，以资鼓励。",
+        "bbox": [
+            586,
+            166,
+            744,
+            180
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/fd63db6c5ac14d6d98db05a31c18612cc79a61b4a35d434e82305a2cdcc87efe.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            184,
+            260,
+            369,
+            316
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "龙诗瑜同学：",
+        "bbox": [
+            132,
+            328,
+            208,
+            341
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在2022一2023学年第一学期中，各方面表现优秀，荣获专升本“优秀学生奖”二等奖。",
+        "bbox": [
+            129,
+            343,
+            423,
+            369
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "特发此证，以资鼓励。",
+        "bbox": [
+            146,
+            373,
+            278,
+            385
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/02603b795002b743e60ff14f9ce07642267e146d5c03b8695ddac6e7c3379b9e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            312,
+            369,
+            426,
+            385
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "荣誉证书",
+        "text_level": 1,
+        "bbox": [
+            628,
+            291,
+            806,
+            319
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "龙诗瑜同学：",
+        "bbox": [
+            569,
+            332,
+            643,
+            343
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在2022-2023学年中，成绩优异，各方面表现突出，被评为“三好学生”。特发此证，以资鼓励。",
+        "bbox": [
+            556,
+            349,
+            878,
+            376
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "荣誉证书",
+        "text_level": 1,
+        "bbox": [
+            191,
+            493,
+            364,
+            521
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "龙诗瑜同学：",
+        "bbox": [
+            147,
+            530,
+            213,
+            542
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在2022-2023学年第二学期中，各方面表现优秀，荣获专升本“优秀学生奖”二等奖。",
+        "bbox": [
+            124,
+            548,
+            436,
+            575
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "特发此证，以资鼓励。",
+        "bbox": [
+            152,
+            580,
+            295,
+            592
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "荣誉证书",
+        "text_level": 1,
+        "bbox": [
+            616,
+            491,
+            831,
+            519
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "龙诗瑜同学：",
+        "bbox": [
+            556,
+            535,
+            636,
+            545
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在2019-2020学年中表现优秀，被评为“优秀学生”。",
+        "bbox": [
+            554,
+            548,
+            887,
+            573
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "特发此证，以资鼓励。",
+        "bbox": [
+            583,
+            575,
+            724,
+            587
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "荣誉证书",
+        "text_level": 1,
+        "bbox": [
+            171,
+            703,
+            386,
+            734
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "龙诗瑜同学：",
+        "bbox": [
+            112,
+            750,
+            191,
+            762
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在2019-2020学年中表现优秀，被评为“优秀学生干部”。",
+        "bbox": [
+            110,
+            764,
+            442,
+            790
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "特发此证，以资鼓励。",
+        "bbox": [
+            141,
+            793,
+            278,
+            804
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/635d69ac641d611b9a81279ab7f7979b4b0d1736edea125f912d07fa293b9182.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            321,
+            816,
+            426,
+            846
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "高等学校英语应用能力考试Practical English TestForColleges",
+        "text_level": 1,
+        "bbox": [
+            579,
+            684,
+            848,
+            714
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "证书",
+        "text_level": 1,
+        "bbox": [
+            680,
+            726,
+            746,
+            745
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/230b22f2ccb9fa7c9205f0c9bef2771d8418b41ef6093ed50ba09a8a31638e95.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            848,
+            713,
+            894,
+            744
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "广西电力职业技术学院能源动力与环境工程学院系/专业一九级学生龙诗瑜于2020年12月参加高等学校英语应用能力考试（B级）成绩合格，颁发此证。用",
+        "bbox": [
+            541,
+            758,
+            848,
+            803
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "身份证号：440881199907235743  \n证书编号：2022452320110610265",
+        "bbox": [
+            547,
+            835,
+            689,
+            856
+        ],
+        "page_idx": 3
+    }
+]

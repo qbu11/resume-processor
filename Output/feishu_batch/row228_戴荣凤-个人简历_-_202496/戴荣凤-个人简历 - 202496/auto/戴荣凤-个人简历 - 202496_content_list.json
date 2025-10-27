@@ -1,0 +1,333 @@
+[
+    {
+        "type": "text",
+        "text": "基本信息",
+        "text_level": 1,
+        "bbox": [
+            72,
+            122,
+            157,
+            141
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "姓 名：戴荣凤  \n籍 贯：山东济南  \n电 话：17865818022  \n邮 箱：rongfengdai123@163.com  \n出生年月：1998 年 1 月  \n政治面貌：共青团员  \n专 业：畜牧  \n方 向：动物遗传育种与繁殖",
+        "bbox": [
+            92,
+            152,
+            398,
+            247
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            472,
+            153,
+            715,
+            248
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/04ec4691561ad31049b1821390a6423eb0765d1f60506b8520a68f66fa094f5d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            778,
+            149,
+            904,
+            263
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            72,
+            263,
+            157,
+            281
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2020.9-2023.6 ",
+        "bbox": [
+            94,
+            299,
+            220,
+            313
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "中国农业科学院 兰州畜牧与兽药研究所 畜牧专业 硕士2015.9-2019.6聊城大学 农学与农业工程学院（原农学院） 动物科学专业 学士",
+        "bbox": [
+            87,
+            305,
+            734,
+            403
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "发表论文",
+        "text_level": 1,
+        "bbox": [
+            73,
+            413,
+            157,
+            431
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 戴荣凤，黄纯，扎老，路建卫，唐月琴，梁春年. 牦牛 FABP3 基因克隆及组织表达谱分析[J]. 西北农林科技大学学报(自 然科学版),2024,(01):1-8.   \n2. Dai R, Huang C, Wu $\\mathsf { X } ,$ et al. Copy number variation (CNV) of the AHR gene in the Ashidan yak and its association with growth traits [J]. Gene. 2022, 826:146454. (中科院三区， $\\vert \\mathsf { F } { = } 3 . 9 1 3$ )   \n3. Dai R, Ma X, Dingkao R, et al. Effects of dietary crude protein levels in the concentrate supplement after grazing on rumen microbiota and metabolites by using metagenomics and metabolomics in Jersey-yak [J]. Frontiers in Microbiology. 2023, 14:1124917. (中科院二区， $1 5 { = } 5 . 2$ )   \n4. Dai R, Huang C, Ma $\\mathsf { X } ,$ et al. Metagenomics and Metabolome Reveal the Effects of Varieties and Host Inheritance on Microbial Community Composition and Metabolism. (Preparing to contribute)   \n5. Huang C, Feng F, Dai $\\scriptstyle \\mathsf { R } _ { \\prime }$ et al. Whole-transcriptome analysis of longissimus dorsi muscle in cattle-yaks reveals the regulatory functions of ADAMTS6 gene in myoblasts [J]. International journal of biological macromolecules. Published online February 9, 2024. (中科院一区， $1 5 { = } 8 . 2$ )   \n6. Huang C, Dai $\\scriptstyle \\mathsf { R } _ { \\prime }$ Meng $\\mathsf { G } ,$ et al. Transcriptome-Wide Study of mRNAs and lncRNAs Modified by $\\mathsf { m } ^ { 6 } \\mathsf { A }$ RNA Methylation in the Longissimus Dorsi Muscle Development of Cattle-Yak [J]. Cells. 2022;11(22):3654. (中科院二区， $1 F { = } 6 . 0$ )   \n7. Yang G, Zhang J, Dai R, et al. Comparative Study on Nutritional Characteristics and Volatile Flavor Substances of Yak Milk in Different Regions of Gannan [J]. Foods. 2023;12(11):2172. (中科院二区， $1 5 { = } 5 . 2$ )   \n8. Liu M, Huang C, Dai R, et al. Copy Number Variations in the MICALL2 and MOGAT2 Genes Are Associated with Ashidan Yak Growth Traits [J]. Animals (Basel). 2022;12(20):2779. (中科院二区， $1 F = 3 . 0$ )   \n9. Yang G, Dai R, Ma X, et al. Proteomic Analysis Reveals the Effects of Different Dietary Protein Levels on Growth and Development of Jersey-Yak [J]. Animals (Basel). 2024;14(3):406. (中科院二区， $1 F = 3 . 0$ ) ",
+        "bbox": [
+            80,
+            448,
+            931,
+            910
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程",
+        "text_level": 1,
+        "bbox": [
+            75,
+            57,
+            161,
+            74
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/de99a396511ed57a92a0771af93fed9e8845ec20a004647c165756b3c1bc6a38.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            168,
+            54,
+            215,
+            76
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（硕士期间）",
+        "text_level": 1,
+        "bbox": [
+            220,
+            55,
+            299,
+            71
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "统计分析与 SAS 软件、R 语言数据分析、高级试验设计与统计、分子生物学实验理论与操作技术、实用生物信息学、分子遗传学、数量遗传学、高级动物营养学、高级动物育种学、动物遗传原理与育种方法、动物繁殖理论与生物技术",
+        "bbox": [
+            94,
+            96,
+            924,
+            175
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "参与项目",
+        "text_level": 1,
+        "bbox": [
+            75,
+            202,
+            157,
+            219
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "国家现代农业产业技术体系专项：国家肉牛牦牛产业技术体系牦牛品种改良岗位（CARS-37，2009.1-2022.12）（参与）；",
+        "bbox": [
+            132,
+            237,
+            919,
+            281
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "中国农业科学院科技创新工程：牦牛资源与育种（25-LZIHPS-01，2014.1-2022.12）（参与）；",
+        "bbox": [
+            134,
+            288,
+            835,
+            307
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "书籍—《大通牦牛》的参编者之一",
+        "bbox": [
+            136,
+            315,
+            396,
+            332
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "自我评价",
+        "text_level": 1,
+        "bbox": [
+            75,
+            355,
+            159,
+            374
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "熟练操作 SAS、SPSS、Graphpad Prism 和 R 等分析绘图软件，能够进行统计分析和数据可视化；",
+        "bbox": [
+            131,
+            395,
+            858,
+            413
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "熟练运用 R 和 SAS 进行多种试验设计；",
+        "bbox": [
+            131,
+            420,
+            421,
+            437
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "较熟悉 R 语言，能够初步进行生物信息学分析与作图；",
+        "bbox": [
+            131,
+            447,
+            536,
+            463
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "熟练掌握分子生物学实验技能，如引物设计、基因克隆、荧光定量 qPCR 等；",
+        "bbox": [
+            132,
+            472,
+            702,
+            488
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "跟随导师多次出差采样，熟悉动物生产性能测定、瘤胃液采集、血液采集等工作；",
+        "bbox": [
+            131,
+            498,
+            734,
+            514
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "具备良好的网络和英语运用能力，能够流畅地阅读和撰写英文文献，并熟练使用英文搜索引擎和数据库等。",
+        "bbox": [
+            126,
+            523,
+            915,
+            541
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "自我评价",
+        "text_level": 1,
+        "bbox": [
+            77,
+            560,
+            159,
+            579
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "兴趣爱好：摄影，烹饪，练字，阅读。",
+        "bbox": [
+            92,
+            590,
+            373,
+            607
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "获得证书：CET-4、普通话二级甲等。",
+        "bbox": [
+            92,
+            617,
+            369,
+            633
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "所获荣誉：研究生期间获得中国农业科学院一等学业奖学金；本科期间获得一等国家助学金。",
+        "bbox": [
+            87,
+            642,
+            776,
+            659
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "其他方面：具有较强的学习能力，能够快速理解并掌握新知识；耐力和毅力比较好，可以坚持完成一件事情，抗压能力好，并且适应能力良好；有较强的团队精神，能够合理的统筹安排生活中的事务。",
+        "bbox": [
+            90,
+            667,
+            910,
+            711
+        ],
+        "page_idx": 1
+    }
+]

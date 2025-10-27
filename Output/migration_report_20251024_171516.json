@@ -1,0 +1,50 @@
+{
+  "migration_time": "2025-10-24 17:15:16",
+  "source": {
+    "spreadsheet_token": "ZvYissq5khBkkStwMzrcBrj3nde",
+    "sheet_id": "ppyDFs",
+    "total_rows": 539
+  },
+  "target": {
+    "app_token": "UxY8byQnGaufHusM87pcgmZ2nmb",
+    "table_id": "tbl1peqv1uGZyayI",
+    "url": "https://u6lb91ymjl.feishu.cn/base/UxY8byQnGaufHusM87pcgmZ2nmb?table=tbl1peqv1uGZyayI"
+  },
+  "result": {
+    "success_count": 0,
+    "error_count": 539,
+    "success_rate": "0.00%"
+  },
+  "errors": [
+    {
+      "batch": 1,
+      "error": "FieldNameNotFound",
+      "records_count": 100
+    },
+    {
+      "batch": 2,
+      "error": "FieldNameNotFound",
+      "records_count": 100
+    },
+    {
+      "batch": 3,
+      "error": "FieldNameNotFound",
+      "records_count": 100
+    },
+    {
+      "batch": 4,
+      "error": "FieldNameNotFound",
+      "records_count": 100
+    },
+    {
+      "batch": 5,
+      "error": "FieldNameNotFound",
+      "records_count": 100
+    },
+    {
+      "batch": 6,
+      "error": "FieldNameNotFound",
+      "records_count": 39
+    }
+  ]
+}

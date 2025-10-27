@@ -1,0 +1,278 @@
+[
+    {
+        "type": "text",
+        "text": "刘雨欣",
+        "text_level": 1,
+        "bbox": [
+            319,
+            19,
+            625,
+            91
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/291b4c81049ad135d2256fa859dfbe16c32dcaa4d49bf3f0e1a1c2402569e481.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            65,
+            30,
+            344,
+            216
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "年龄:23岁",
+        "bbox": [
+            405,
+            119,
+            499,
+            140
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/76ef6bf0f14b4b18d8ea9fb94346eba67ae73e5bac3decc16b5126dad3d825ff.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            663,
+            121,
+            694,
+            142
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "18739306535 ",
+        "bbox": [
+            707,
+            121,
+            835,
+            140
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/6fc928b52a988333e1ea1e7f0032168098516c660c5dac70c22eabe6eeb6d3e0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            364,
+            155,
+            396,
+            180
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "现居：开封市尉氏县",
+        "bbox": [
+            403,
+            157,
+            591,
+            178
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "xyes9911@qq.com ",
+        "bbox": [
+            727,
+            167,
+            968,
+            190
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教 育 背 景",
+        "text_level": 1,
+        "bbox": [
+            146,
+            228,
+            258,
+            247
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2020-2023濮阳职业技术学院小学教育专业",
+        "text_level": 1,
+        "bbox": [
+            122,
+            267,
+            489,
+            285
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程： 心理学、教育学，语言文字信息处理等。",
+        "bbox": [
+            95,
+            294,
+            521,
+            312
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业 技能",
+        "text_level": 1,
+        "bbox": [
+            127,
+            368,
+            265,
+            387
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业职称： 小学数学教师资格证；普通话二级乙等；",
+        "bbox": [
+            110,
+            415,
+            537,
+            433
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "其他技能： 熟练使用各种办公软件等。",
+        "bbox": [
+            110,
+            446,
+            428,
+            463
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "实 习 经 历",
+        "text_level": 1,
+        "bbox": [
+            124,
+            490,
+            272,
+            509
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2022年上半年在尉氏县滨河路小学代课",
+        "bbox": [
+            151,
+            553,
+            678,
+            579
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "内容：小五年级下册数学",
+        "bbox": [
+            151,
+            604,
+            490,
+            631
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2023年下半年在辅导托管班担任托管教师",
+        "bbox": [
+            147,
+            672,
+            702,
+            698
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "内容：小学数学知识点",
+        "bbox": [
+            152,
+            723,
+            457,
+            749
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自 我 评 价",
+        "text_level": 1,
+        "bbox": [
+            137,
+            787,
+            272,
+            806
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1、工作认真踏实，责任心很强，对待自己的每一份工作都全力以赴；",
+        "bbox": [
+            109,
+            833,
+            668,
+            851
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2、性格积极阳光，能为身边的朋友传递“正能量”；",
+        "bbox": [
+            109,
+            864,
+            539,
+            881
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3、善于反思，每天坚持写总结，每场活动都及时记录总结，从反思去学习；",
+        "bbox": [
+            110,
+            894,
+            722,
+            910
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4、热情、开朗的性格，严谨的教学风格，根据学生特性安排教学；",
+        "bbox": [
+            109,
+            923,
+            650,
+            941
+        ],
+        "page_idx": 0
+    }
+]

@@ -17,12 +17,12 @@ table:
   # 多维表格的app_token - 在多维表格URL中获得
   # 例：https://example.feishu.cn/base/bascnxxxxxxxxxxxxxxxxx?table=tblxxxxxxxxxxxxxxxxx
   # 其中 bascnxxxxxxxxxxxxxxxxx 就是 app_token
-  app_token: "your_app_token_here"
+  app_token: "HelybKMeoaQB3csDXk4cfQAAnSb"
 
   # 数据表ID - 在多维表格URL中获得
   # 例：https://example.feishu.cn/base/bascnxxxxxxxxxxxxxxxxx?table=tblxxxxxxxxxxxxxxxxx
   # 其中 tblxxxxxxxxxxxxxxxxx 就是 table_id
-  table_id: "your_table_id_here"
+  table_id: "tblgOIj4KD71G7MY"
 
   # 视图ID（可选）- 如果需要指定特定视图
   view_id: ""

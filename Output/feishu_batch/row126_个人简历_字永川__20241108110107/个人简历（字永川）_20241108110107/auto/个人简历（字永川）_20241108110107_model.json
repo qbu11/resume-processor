@@ -1,0 +1,191 @@
+[
+    {
+        "layout_dets": [
+            {
+                "category_id": 5,
+                "poly": [
+                    66,
+                    347,
+                    1579,
+                    347,
+                    1579,
+                    2099,
+                    66,
+                    2099
+                ],
+                "score": 0.961,
+                "html": "<table><tr><td rowspan=11 colspan=1>基本信息</td><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>字永川</td><td rowspan=1 colspan=1>性别</td><td rowspan=1 colspan=1>男</td><td rowspan=1 colspan=1>民族</td><td rowspan=1 colspan=2>彝</td><td rowspan=6 colspan=1></td></tr><tr><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>团员</td><td rowspan=1 colspan=1>籍贯</td><td rowspan=1 colspan=1>云南临沧</td><td rowspan=1 colspan=1>出生年月</td><td rowspan=1 colspan=2>1993. 4.16</td></tr><tr><td rowspan=1 colspan=1>最高学历学位</td><td rowspan=1 colspan=1>本科</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>云南师范大学</td><td rowspan=1 colspan=1>专业</td><td rowspan=1 colspan=2>汉语言文学（自考）</td></tr><tr><td rowspan=1 colspan=1>第一学历</td><td rowspan=1 colspan=1>高中</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>临沧凤庆县第一中学</td><td rowspan=1 colspan=1>专业</td><td rowspan=1 colspan=2>/</td></tr><tr><td rowspan=1 colspan=1>职称/资格</td><td rowspan=1 colspan=3>/</td><td rowspan=1 colspan=1>婚姻状况</td><td rowspan=1 colspan=2>未婚</td></tr><tr><td rowspan=1 colspan=1>身高</td><td rowspan=1 colspan=1>169cm</td><td rowspan=1 colspan=1>体重</td><td rowspan=1 colspan=1>70kg</td><td rowspan=1 colspan=1>血型</td><td rowspan=1 colspan=2>B</td></tr><tr><td rowspan=1 colspan=1>户口所在地</td><td rowspan=1 colspan=1>临沧市云县爱华镇昔汉村委会下邦伍组</td><td rowspan=1 colspan=1>身份证号</td><td rowspan=1 colspan=2>533523199304162412</td><td rowspan=1 colspan=2>入党时间</td><td rowspan=1 colspan=1>/</td></tr><tr><td rowspan=1 colspan=1>家庭电话</td><td rowspan=1 colspan=1>/</td><td rowspan=1 colspan=1>手机号码</td><td rowspan=1 colspan=2>15808834419</td><td rowspan=1 colspan=2>E-mail</td><td rowspan=1 colspan=1>/</td></tr><tr><td rowspan=2 colspan=1>现居住地址及邮编</td><td rowspan=2 colspan=3>楚雄市雄宝路小姑英二村107号</td><td rowspan=1 colspan=1>紧急联系人</td><td rowspan=1 colspan=2>字华学</td><td rowspan=1 colspan=1>父亲</td></tr><tr><td rowspan=1 colspan=1>紧急联系电话</td><td rowspan=1 colspan=3>15808834419</td></tr><tr><td rowspan=1 colspan=1>现任单位及职务</td><td rowspan=1 colspan=7>熠生置业；策划主管</td></tr><tr><td rowspan=3 colspan=1>工作经历</td><td rowspan=1 colspan=1>起止时间</td><td rowspan=1 colspan=1>在何单位工作</td><td rowspan=1 colspan=1>职务</td><td rowspan=1 colspan=1>工作职责(内容)</td><td rowspan=1 colspan=2>工作业绩</td><td rowspan=1 colspan=2>证明人及证明电话</td></tr><tr><td rowspan=1 colspan=1>2015.11—2016.7</td><td rowspan=1 colspan=1>尊园地产</td><td rowspan=1 colspan=1>高级置业顾问</td><td rowspan=1 colspan=1>一二手楼盘销售分销代理，日常房客源新增管理，房源信息发布网络宣传买卖及租赁，完成房源介绍和客户带看，辅以置业顾问促成成交</td><td rowspan=1 colspan=2>区域销冠，组内销冠均获得过</td><td rowspan=1 colspan=2>周建梅15288379402</td></tr><tr><td rowspan=1 colspan=1>2017.4—2017.10</td><td rowspan=1 colspan=1>云南地信达土地评估咨询有限公司</td><td rowspan=1 colspan=1>测绘、评估员</td><td rowspan=1 colspan=1>负责项目用地测绘清查核实，土地资源报批，房屋评估，高速路占地测绘等。</td><td rowspan=1 colspan=2>/</td><td rowspan=1 colspan=2>/</td></tr></table>"
+            },
+            {
+                "category_id": 0,
+                "poly": [
+                    642,
+                    194,
+                    1014,
+                    194,
+                    1014,
+                    281,
+                    642,
+                    281
+                ],
+                "score": 0.913
+            },
+            {
+                "category_id": 6,
+                "poly": [
+                    75,
+                    304,
+                    495,
+                    304,
+                    495,
+                    351,
+                    75,
+                    351
+                ],
+                "score": 0.837
+            },
+            {
+                "category_id": 1,
+                "poly": [
+                    75,
+                    304,
+                    495,
+                    304,
+                    495,
+                    351,
+                    75,
+                    351
+                ],
+                "score": 0.09
+            },
+            {
+                "category_id": 13,
+                "poly": [
+                    803,
+                    785,
+                    871,
+                    785,
+                    871,
+                    822,
+                    803,
+                    822
+                ],
+                "score": 0.28,
+                "latex": "7 0 \\mathrm { k g }"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    630.0,
+                    181.0,
+                    1025.0,
+                    181.0,
+                    1025.0,
+                    295.0,
+                    630.0,
+                    295.0
+                ],
+                "score": 1.0,
+                "text": ""
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    75.0,
+                    306.0,
+                    491.0,
+                    306.0,
+                    491.0,
+                    350.0,
+                    75.0,
+                    350.0
+                ],
+                "score": 1.0,
+                "text": ""
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    75.0,
+                    306.0,
+                    491.0,
+                    306.0,
+                    491.0,
+                    350.0,
+                    75.0,
+                    350.0
+                ],
+                "score": 1.0,
+                "text": ""
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1654,
+            "height": 2339
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "category_id": 5,
+                "poly": [
+                    71,
+                    127,
+                    1579,
+                    127,
+                    1579,
+                    2165,
+                    71,
+                    2165
+                ],
+                "score": 0.955,
+                "html": "<table><tr><td rowspan=5 colspan=1></td><td rowspan=1 colspan=1>2018.6.28-2021.4.16</td><td rowspan=1 colspan=1>昆明易事达房地产经纪有限公司</td><td rowspan=1 colspan=2>主策二级</td><td rowspan=1 colspan=1>驻场策划工作及前期项目接标考察等</td><td rowspan=1 colspan=1>年度优秀新人、年度优秀员工奖等</td><td rowspan=1 colspan=1>石志红13759579724</td></tr><tr><td rowspan=1 colspan=1>2021.4.19-2021.5.31</td><td rowspan=1 colspan=1>云南吉成地产分公司景隆房地产有限公司</td><td rowspan=1 colspan=2>策划主管</td><td rowspan=1 colspan=1>驻场策划工作</td><td rowspan=1 colspan=1>/</td><td rowspan=1 colspan=1>张尹杰13888161595</td></tr><tr><td rowspan=1 colspan=1>2021.6.19-2022.7</td><td rowspan=1 colspan=1>云南深联、拾重房地产经纪有限公司</td><td rowspan=1 colspan=2>策划主管</td><td rowspan=1 colspan=1>驻场策划工作</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>/</td></tr><tr><td rowspan=1 colspan=1>2023.7-2024.10</td><td rowspan=1 colspan=1>楚雄熠生置业有限公司</td><td rowspan=1 colspan=2>策划主管</td><td rowspan=1 colspan=1>驻场策划工作</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>康晶晶18987823203</td></tr><tr><td rowspan=1 colspan=1>在您过往的工作中，您最满意的成绩（至少项）</td><td rowspan=1 colspan=6>不惋惜昨日 不寄情明天；目前想要参加 2025年法考，想从事于法律行业</td></tr><tr><td rowspan=5 colspan=1>荣誉/奖励</td><td rowspan=1 colspan=1>时间</td><td rowspan=1 colspan=4>获得何种荣誉/奖励</td><td rowspan=1 colspan=1>授予单位</td><td rowspan=1 colspan=1>证明人</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=4 colspan=1>学习经历（含高中）</td><td rowspan=1 colspan=1>起止时间</td><td rowspan=1 colspan=2>在何学校学习</td><td rowspan=1 colspan=2>学历/学位</td><td rowspan=1 colspan=1>专业</td><td rowspan=1 colspan=1>证明人</td></tr><tr><td rowspan=1 colspan=1>2011.9-2014.6</td><td rowspan=1 colspan=2>临沧市凤庆县第-中学</td><td rowspan=1 colspan=2>高中</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>2014.9-2018.8</td><td rowspan=1 colspan=2>云南师范大学</td><td rowspan=1 colspan=2>大学</td><td rowspan=1 colspan=1>汉语言文学+初等教育</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=2></td><td rowspan=1 colspan=2></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=4 colspan=1>培训经历</td><td rowspan=1 colspan=1>起止时间</td><td rowspan=1 colspan=4>培训内容</td><td rowspan=1 colspan=1>培训单位</td><td rowspan=1 colspan=1>所获证书</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=2 colspan=1>家庭关</td><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>关系</td><td rowspan=1 colspan=2>年龄</td><td rowspan=1 colspan=2>工作单位</td><td rowspan=1 colspan=1>职务</td></tr><tr><td rowspan=1 colspan=1>杨光菊</td><td rowspan=1 colspan=1>母亲</td><td rowspan=1 colspan=2>55</td><td rowspan=1 colspan=2>务农</td><td rowspan=1 colspan=1>/</td></tr></table>"
+            },
+            {
+                "category_id": 13,
+                "poly": [
+                    1158,
+                    1599,
+                    1175,
+                    1599,
+                    1175,
+                    1625,
+                    1158,
+                    1625
+                ],
+                "score": 0.69,
+                "latex": "^ +"
+            }
+        ],
+        "page_info": {
+            "page_no": 1,
+            "width": 1654,
+            "height": 2339
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "category_id": 5,
+                "poly": [
+                    65,
+                    162,
+                    1583,
+                    162,
+                    1583,
+                    799,
+                    65,
+                    799
+                ],
+                "score": 0.977,
+                "html": "<table><tr><td rowspan=2 colspan=1>系</td><td rowspan=1 colspan=1>字华学</td><td rowspan=1 colspan=1>父亲</td><td rowspan=1 colspan=1>61</td><td rowspan=1 colspan=2>个体</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=2></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>个人情况说明</td><td rowspan=1 colspan=1>有无违规违纪情况</td><td rowspan=1 colspan=2>香</td><td rowspan=1 colspan=1>是否受到过处分</td><td rowspan=1 colspan=2>否</td></tr><tr><td rowspan=1 colspan=1>个人情况说明</td><td rowspan=1 colspan=1>有无经济问题</td><td rowspan=1 colspan=2>香</td><td rowspan=1 colspan=1>有无违法犯罪情况</td><td rowspan=1 colspan=2>无</td></tr><tr><td rowspan=1 colspan=1>其他</td><td rowspan=1 colspan=6>在校时成绩相对可以，小学班级前三，小升初数学全乡第一，初中长期全级第一或全班第一，数学比较擅长，高中班级前三（市级重点一中），高中毕业参加成考和自考；成考入学考试年级第一，自考有过英语挂科。</td></tr></table>"
+            }
+        ],
+        "page_info": {
+            "page_no": 2,
+            "width": 1654,
+            "height": 2339
+        }
+    }
+]

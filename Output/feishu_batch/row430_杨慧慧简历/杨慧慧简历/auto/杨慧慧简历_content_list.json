@@ -1,0 +1,219 @@
+[
+    {
+        "type": "image",
+        "img_path": "images/1820ce4c30e1d0e92b1056fd28b5a111801f18a14733adb52ffc2c2699ddb2c6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            10,
+            0,
+            299,
+            220
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人优势 ",
+        "text_level": 1,
+        "bbox": [
+            352,
+            23,
+            433,
+            41
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "擅长领域：与人沟通",
+        "bbox": [
+            351,
+            59,
+            499,
+            76
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景：本科",
+        "bbox": [
+            351,
+            103,
+            467,
+            118
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业技能：CET4 ",
+        "bbox": [
+            352,
+            144,
+            472,
+            160
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "相关经验：无",
+        "bbox": [
+            351,
+            187,
+            450,
+            203
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育经历",
+        "text_level": 1,
+        "bbox": [
+            351,
+            229,
+            433,
+            247
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "杨慧慧",
+        "text_level": 1,
+        "bbox": [
+            48,
+            277,
+            168,
+            307
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "河北工程大学 本科 机械电子工程 2019-2023",
+        "bbox": [
+            349,
+            263,
+            798,
+            280
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业排名: 前 $30 \\%$ ",
+        "bbox": [
+            352,
+            292,
+            477,
+            306
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "女 | 22岁",
+        "bbox": [
+            48,
+            323,
+            110,
+            337
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程: 机械原理、 材料力学、 机械制图、 理论力学、 机械设计",
+        "bbox": [
+            351,
+            313,
+            831,
+            327
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "联系方式",
+        "text_level": 1,
+        "bbox": [
+            48,
+            376,
+            137,
+            394
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.在校担任群音社采购部副部长  \n2.参加院团委组织的机械院歌手大赛获4-6名  \n3.加入过院篮球队  \n4.运动会瑜伽赛道院里第二名",
+        "bbox": [
+            351,
+            333,
+            668,
+            413
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "电话: 15930004841微信号: binky-vibrant邮箱: 1819067435@qq.com",
+        "bbox": [
+            47,
+            418,
+            258,
+            476
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "求职信息",
+        "text_level": 1,
+        "bbox": [
+            48,
+            514,
+            137,
+            532
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "求职意向：机械设计/制造  \n期望薪资：6-9K  \n期望城市：北京",
+        "bbox": [
+            47,
+            554,
+            235,
+            612
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "资格证书",
+        "text_level": 1,
+        "bbox": [
+            48,
+            650,
+            137,
+            669
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "• 大学英语四级",
+        "bbox": [
+            47,
+            692,
+            156,
+            706
+        ],
+        "page_idx": 0
+    }
+]

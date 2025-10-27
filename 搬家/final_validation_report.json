@@ -1,0 +1,17 @@
+{
+  "target": {
+    "app_token": "UxY8byQnGaufHusM87pcgmZ2nmb",
+    "table_id": "tbl1peqv1uGZyayI",
+    "url": "https://u6lb91ymjl.feishu.cn/base/UxY8byQnGaufHusM87pcgmZ2nmb?table=tbl1peqv1uGZyayI"
+  },
+  "total_records": 539,
+  "expected_records": 539,
+  "field_stats": {
+    "微信号": 534,
+    "简历文件": 538,
+    "意向岗位": 67,
+    "意向城市": 44
+  },
+  "file_token_count": 537,
+  "validation_passed": true
+}

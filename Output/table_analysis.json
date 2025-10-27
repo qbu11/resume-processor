@@ -1,0 +1,117 @@
+{
+  "app_token": "UxY8byQnGaufHusM87pcgmZ2nmb",
+  "table_id": "tbl1peqv1uGZyayI",
+  "fields": [
+    {
+      "field_id": "fldCOPNywH",
+      "field_name": "微信号",
+      "type": 1
+    },
+    {
+      "field_id": "fldZEnIAny",
+      "field_name": "微信号2",
+      "type": 1
+    },
+    {
+      "field_id": "fld76BgdCp",
+      "field_name": "SourceID",
+      "type": 1
+    },
+    {
+      "field_id": "fldmh0y85K",
+      "field_name": "如微信号内容为图片，放在这里",
+      "type": 17
+    },
+    {
+      "field_id": "fld6w2IJv9",
+      "field_name": "简历文件",
+      "type": 17
+    },
+    {
+      "field_id": "fldZ7dwAzU",
+      "field_name": "意向岗位",
+      "type": 1
+    },
+    {
+      "field_id": "fld2W1SpQ2",
+      "field_name": "意向城市",
+      "type": 1
+    },
+    {
+      "field_id": "fldyvapfCF",
+      "field_name": "未命名_1",
+      "type": 1
+    },
+    {
+      "field_id": "fldrBelbZF",
+      "field_name": "未命名_2",
+      "type": 1
+    },
+    {
+      "field_id": "fldg5bVyqh",
+      "field_name": "未命名_3",
+      "type": 1
+    },
+    {
+      "field_id": "fldqGDK6cI",
+      "field_name": "未命名_4",
+      "type": 1
+    },
+    {
+      "field_id": "fldGmgm28j",
+      "field_name": "未命名_5",
+      "type": 1
+    },
+    {
+      "field_id": "fldkFOL0ux",
+      "field_name": "未命名_6",
+      "type": 1
+    },
+    {
+      "field_id": "fldtL4wnmT",
+      "field_name": "未命名_7",
+      "type": 1
+    },
+    {
+      "field_id": "fld7VYYnin",
+      "field_name": "未命名_8",
+      "type": 1
+    },
+    {
+      "field_id": "fldWJdvnWR",
+      "field_name": "未命名_9",
+      "type": 1
+    },
+    {
+      "field_id": "fldioIQIcf",
+      "field_name": "未命名_10",
+      "type": 1
+    },
+    {
+      "field_id": "fldoyC8T8T",
+      "field_name": "未命名_11",
+      "type": 1
+    },
+    {
+      "field_id": "fldALoDeQe",
+      "field_name": "未命名_12",
+      "type": 1
+    },
+    {
+      "field_id": "fldO5EDOKp",
+      "field_name": "未命名_13",
+      "type": 1
+    },
+    {
+      "field_id": "fld5iRC7WG",
+      "field_name": "未命名_14",
+      "type": 1
+    },
+    {
+      "field_id": "fldnDXFWnY",
+      "field_name": "未命名_15",
+      "type": 1
+    }
+  ],
+  "total_fields": 22
+}

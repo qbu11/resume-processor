@@ -1,0 +1,610 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        231,
+                        69,
+                        365,
+                        101
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                226,
+                                65,
+                                369,
+                                106
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        226,
+                                        65,
+                                        369,
+                                        106
+                                    ],
+                                    "score": 1.0,
+                                    "content": "个 人 简历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        23,
+                        124,
+                        568,
+                        755
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_caption",
+                            "bbox": [
+                                27,
+                                109,
+                                178,
+                                126
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        27,
+                                        110,
+                                        176,
+                                        126
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                27,
+                                                110,
+                                                176,
+                                                126
+                                            ],
+                                            "score": 1.0,
+                                            "content": "联系电话：15087141262",
+                                            "type": "text"
+                                        }
+                                    ],
+                                    "index": 1
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                23,
+                                124,
+                                568,
+                                755
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        124,
+                                        568,
+                                        755
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                23,
+                                                124,
+                                                568,
+                                                755
+                                            ],
+                                            "score": 0.961,
+                                            "html": "<table><tr><td rowspan=11 colspan=1>基本信息</td><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>字永川</td><td rowspan=1 colspan=1>性别</td><td rowspan=1 colspan=1>男</td><td rowspan=1 colspan=1>民族</td><td rowspan=1 colspan=2>彝</td><td rowspan=6 colspan=1></td></tr><tr><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>团员</td><td rowspan=1 colspan=1>籍贯</td><td rowspan=1 colspan=1>云南临沧</td><td rowspan=1 colspan=1>出生年月</td><td rowspan=1 colspan=2>1993. 4.16</td></tr><tr><td rowspan=1 colspan=1>最高学历学位</td><td rowspan=1 colspan=1>本科</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>云南师范大学</td><td rowspan=1 colspan=1>专业</td><td rowspan=1 colspan=2>汉语言文学（自考）</td></tr><tr><td rowspan=1 colspan=1>第一学历</td><td rowspan=1 colspan=1>高中</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>临沧凤庆县第一中学</td><td rowspan=1 colspan=1>专业</td><td rowspan=1 colspan=2>/</td></tr><tr><td rowspan=1 colspan=1>职称/资格</td><td rowspan=1 colspan=3>/</td><td rowspan=1 colspan=1>婚姻状况</td><td rowspan=1 colspan=2>未婚</td></tr><tr><td rowspan=1 colspan=1>身高</td><td rowspan=1 colspan=1>169cm</td><td rowspan=1 colspan=1>体重</td><td rowspan=1 colspan=1>70kg</td><td rowspan=1 colspan=1>血型</td><td rowspan=1 colspan=2>B</td></tr><tr><td rowspan=1 colspan=1>户口所在地</td><td rowspan=1 colspan=1>临沧市云县爱华镇昔汉村委会下邦伍组</td><td rowspan=1 colspan=1>身份证号</td><td rowspan=1 colspan=2>533523199304162412</td><td rowspan=1 colspan=2>入党时间</td><td rowspan=1 colspan=1>/</td></tr><tr><td rowspan=1 colspan=1>家庭电话</td><td rowspan=1 colspan=1>/</td><td rowspan=1 colspan=1>手机号码</td><td rowspan=1 colspan=2>15808834419</td><td rowspan=1 colspan=2>E-mail</td><td rowspan=1 colspan=1>/</td></tr><tr><td rowspan=2 colspan=1>现居住地址及邮编</td><td rowspan=2 colspan=3>楚雄市雄宝路小姑英二村107号</td><td rowspan=1 colspan=1>紧急联系人</td><td rowspan=1 colspan=2>字华学</td><td rowspan=1 colspan=1>父亲</td></tr><tr><td rowspan=1 colspan=1>紧急联系电话</td><td rowspan=1 colspan=3>15808834419</td></tr><tr><td rowspan=1 colspan=1>现任单位及职务</td><td rowspan=1 colspan=7>熠生置业；策划主管</td></tr><tr><td rowspan=3 colspan=1>工作经历</td><td rowspan=1 colspan=1>起止时间</td><td rowspan=1 colspan=1>在何单位工作</td><td rowspan=1 colspan=1>职务</td><td rowspan=1 colspan=1>工作职责(内容)</td><td rowspan=1 colspan=2>工作业绩</td><td rowspan=1 colspan=2>证明人及证明电话</td></tr><tr><td rowspan=1 colspan=1>2015.11—2016.7</td><td rowspan=1 colspan=1>尊园地产</td><td rowspan=1 colspan=1>高级置业顾问</td><td rowspan=1 colspan=1>一二手楼盘销售分销代理，日常房客源新增管理，房源信息发布网络宣传买卖及租赁，完成房源介绍和客户带看，辅以置业顾问促成成交</td><td rowspan=1 colspan=2>区域销冠，组内销冠均获得过</td><td rowspan=1 colspan=2>周建梅15288379402</td></tr><tr><td rowspan=1 colspan=1>2017.4—2017.10</td><td rowspan=1 colspan=1>云南地信达土地评估咨询有限公司</td><td rowspan=1 colspan=1>测绘、评估员</td><td rowspan=1 colspan=1>负责项目用地测绘清查核实，土地资源报批，房屋评估，高速路占地测绘等。</td><td rowspan=1 colspan=2>/</td><td rowspan=1 colspan=2>/</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "7e62db222986b92daae961d2052eaf82a3c9bef6bb4ab23db8bb083a0492ea5d.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        124,
+                                        568,
+                                        334.33333333333337
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        334.33333333333337,
+                                        568,
+                                        544.6666666666667
+                                    ],
+                                    "spans": [],
+                                    "index": 3
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        544.6666666666667,
+                                        568,
+                                        755.0000000000001
+                                    ],
+                                    "spans": [],
+                                    "index": 4
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2.0
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        231,
+                        69,
+                        365,
+                        101
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                226,
+                                65,
+                                369,
+                                106
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        226,
+                                        65,
+                                        369,
+                                        106
+                                    ],
+                                    "score": 1.0,
+                                    "content": "个 人 简历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        23,
+                        124,
+                        568,
+                        755
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_caption",
+                            "bbox": [
+                                27,
+                                109,
+                                178,
+                                126
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        27,
+                                        110,
+                                        176,
+                                        126
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                27,
+                                                110,
+                                                176,
+                                                126
+                                            ],
+                                            "score": 1.0,
+                                            "content": "联系电话：15087141262",
+                                            "type": "text"
+                                        }
+                                    ],
+                                    "index": 1
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                23,
+                                124,
+                                568,
+                                755
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        124,
+                                        568,
+                                        755
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                23,
+                                                124,
+                                                568,
+                                                755
+                                            ],
+                                            "score": 0.961,
+                                            "html": "<table><tr><td colspan=\"1\" rowspan=\"11\">基本信息</td><td colspan=\"1\" rowspan=\"1\">姓名</td><td colspan=\"1\" rowspan=\"1\">字永川</td><td colspan=\"1\" rowspan=\"1\">性别</td><td colspan=\"1\" rowspan=\"1\">男</td><td colspan=\"1\" rowspan=\"1\">民族</td><td colspan=\"2\" rowspan=\"1\">彝</td><td colspan=\"1\" rowspan=\"6\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">政治面貌</td><td colspan=\"1\" rowspan=\"1\">团员</td><td colspan=\"1\" rowspan=\"1\">籍贯</td><td colspan=\"1\" rowspan=\"1\">云南临沧</td><td colspan=\"1\" rowspan=\"1\">出生年月</td><td colspan=\"2\" rowspan=\"1\">1993. 4.16</td></tr><tr><td colspan=\"1\" rowspan=\"1\">最高学历学位</td><td colspan=\"1\" rowspan=\"1\">本科</td><td colspan=\"1\" rowspan=\"1\">毕业院校</td><td colspan=\"1\" rowspan=\"1\">云南师范大学</td><td colspan=\"1\" rowspan=\"1\">专业</td><td colspan=\"2\" rowspan=\"1\">汉语言文学（自考）</td></tr><tr><td colspan=\"1\" rowspan=\"1\">第一学历</td><td colspan=\"1\" rowspan=\"1\">高中</td><td colspan=\"1\" rowspan=\"1\">毕业院校</td><td colspan=\"1\" rowspan=\"1\">临沧凤庆县第一中学</td><td colspan=\"1\" rowspan=\"1\">专业</td><td colspan=\"2\" rowspan=\"1\">/</td></tr><tr><td colspan=\"1\" rowspan=\"1\">职称/资格</td><td colspan=\"3\" rowspan=\"1\">/</td><td colspan=\"1\" rowspan=\"1\">婚姻状况</td><td colspan=\"2\" rowspan=\"1\">未婚</td></tr><tr><td colspan=\"1\" rowspan=\"1\">身高</td><td colspan=\"1\" rowspan=\"1\">169cm</td><td colspan=\"1\" rowspan=\"1\">体重</td><td colspan=\"1\" rowspan=\"1\">70kg</td><td colspan=\"1\" rowspan=\"1\">血型</td><td colspan=\"2\" rowspan=\"1\">B</td></tr><tr><td colspan=\"1\" rowspan=\"1\">户口所在地</td><td colspan=\"1\" rowspan=\"1\">临沧市云县爱华镇昔汉村委会下邦伍组</td><td colspan=\"1\" rowspan=\"1\">身份证号</td><td colspan=\"2\" rowspan=\"1\">533523199304162412</td><td colspan=\"2\" rowspan=\"1\">入党时间</td><td colspan=\"1\" rowspan=\"1\">/</td></tr><tr><td colspan=\"1\" rowspan=\"1\">家庭电话</td><td colspan=\"1\" rowspan=\"1\">/</td><td colspan=\"1\" rowspan=\"1\">手机号码</td><td colspan=\"2\" rowspan=\"1\">15808834419</td><td colspan=\"2\" rowspan=\"1\">E-mail</td><td colspan=\"1\" rowspan=\"1\">/</td></tr><tr><td colspan=\"1\" rowspan=\"2\">现居住地址及邮编</td><td colspan=\"3\" rowspan=\"2\">楚雄市雄宝路小姑英二村107号</td><td colspan=\"1\" rowspan=\"1\">紧急联系人</td><td colspan=\"2\" rowspan=\"1\">字华学</td><td colspan=\"1\" rowspan=\"1\">父亲</td></tr><tr><td colspan=\"1\" rowspan=\"1\">紧急联系电话</td><td colspan=\"3\" rowspan=\"1\">15808834419</td></tr><tr><td colspan=\"1\" rowspan=\"1\">现任单位及职务</td><td colspan=\"7\" rowspan=\"1\">熠生置业；策划主管</td></tr><tr><td colspan=\"1\" rowspan=\"3\">工作经历</td><td colspan=\"1\" rowspan=\"1\">起止时间</td><td colspan=\"1\" rowspan=\"1\">在何单位工作</td><td colspan=\"1\" rowspan=\"1\">职务</td><td colspan=\"1\" rowspan=\"1\">工作职责(内容)</td><td colspan=\"2\" rowspan=\"1\">工作业绩</td><td colspan=\"2\" rowspan=\"1\">证明人及证明电话</td></tr><tr><td colspan=\"1\" rowspan=\"1\">2015.11—2016.7</td><td colspan=\"1\" rowspan=\"1\">尊园地产</td><td colspan=\"1\" rowspan=\"1\">高级置业顾问</td><td colspan=\"1\" rowspan=\"1\">一二手楼盘销售分销代理，日常房客源新增管理，房源信息发布网络宣传买卖及租赁，完成房源介绍和客户带看，辅以置业顾问促成成交</td><td colspan=\"2\" rowspan=\"1\">区域销冠，组内销冠均获得过</td><td colspan=\"2\" rowspan=\"1\">周建梅15288379402</td></tr><tr><td colspan=\"1\" rowspan=\"1\">2017.4—2017.10</td><td colspan=\"1\" rowspan=\"1\">云南地信达土地评估咨询有限公司</td><td colspan=\"1\" rowspan=\"1\">测绘、评估员</td><td colspan=\"1\" rowspan=\"1\">负责项目用地测绘清查核实，土地资源报批，房屋评估，高速路占地测绘等。</td><td colspan=\"2\" rowspan=\"1\">/</td><td colspan=\"2\" rowspan=\"1\">/</td></tr><tr><td colspan=\"1\" rowspan=\"5\"></td><td colspan=\"1\" rowspan=\"1\">2018.6.28-2021.4.16</td><td colspan=\"1\" rowspan=\"1\">昆明易事达房地产经纪有限公司</td><td colspan=\"2\" rowspan=\"1\">主策二级</td><td colspan=\"1\" rowspan=\"1\">驻场策划工作及前期项目接标考察等</td><td colspan=\"1\" rowspan=\"1\">年度优秀新人、年度优秀员工奖等</td><td colspan=\"1\" rowspan=\"1\">石志红13759579724</td></tr><tr><td colspan=\"1\" rowspan=\"1\">2021.4.19-2021.5.31</td><td colspan=\"1\" rowspan=\"1\">云南吉成地产分公司景隆房地产有限公司</td><td colspan=\"2\" rowspan=\"1\">策划主管</td><td colspan=\"1\" rowspan=\"1\">驻场策划工作</td><td colspan=\"1\" rowspan=\"1\">/</td><td colspan=\"1\" rowspan=\"1\">张尹杰13888161595</td></tr><tr><td colspan=\"1\" rowspan=\"1\">2021.6.19-2022.7</td><td colspan=\"1\" rowspan=\"1\">云南深联、拾重房地产经纪有限公司</td><td colspan=\"2\" rowspan=\"1\">策划主管</td><td colspan=\"1\" rowspan=\"1\">驻场策划工作</td><td colspan=\"1\" rowspan=\"1\">1</td><td colspan=\"1\" rowspan=\"1\">/</td></tr><tr><td colspan=\"1\" rowspan=\"1\">2023.7-2024.10</td><td colspan=\"1\" rowspan=\"1\">楚雄熠生置业有限公司</td><td colspan=\"2\" rowspan=\"1\">策划主管</td><td colspan=\"1\" rowspan=\"1\">驻场策划工作</td><td colspan=\"1\" rowspan=\"1\">1</td><td colspan=\"1\" rowspan=\"1\">康晶晶18987823203</td></tr><tr><td colspan=\"1\" rowspan=\"1\">在您过往的工作中，您最满意的成绩（至少项）</td><td colspan=\"6\" rowspan=\"1\">不惋惜昨日 不寄情明天；目前想要参加 2025年法考，想从事于法律行业</td></tr><tr><td colspan=\"1\" rowspan=\"5\">荣誉/奖励</td><td colspan=\"1\" rowspan=\"1\">时间</td><td colspan=\"4\" rowspan=\"1\">获得何种荣誉/奖励</td><td colspan=\"1\" rowspan=\"1\">授予单位</td><td colspan=\"1\" rowspan=\"1\">证明人</td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"4\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"4\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"4\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"4\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"4\">学习经历（含高中）</td><td colspan=\"1\" rowspan=\"1\">起止时间</td><td colspan=\"2\" rowspan=\"1\">在何学校学习</td><td colspan=\"2\" rowspan=\"1\">学历/学位</td><td colspan=\"1\" rowspan=\"1\">专业</td><td colspan=\"1\" rowspan=\"1\">证明人</td></tr><tr><td colspan=\"1\" rowspan=\"1\">2011.9-2014.6</td><td colspan=\"2\" rowspan=\"1\">临沧市凤庆县第-中学</td><td colspan=\"2\" rowspan=\"1\">高中</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">2014.9-2018.8</td><td colspan=\"2\" rowspan=\"1\">云南师范大学</td><td colspan=\"2\" rowspan=\"1\">大学</td><td colspan=\"1\" rowspan=\"1\">汉语言文学+初等教育</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"2\" rowspan=\"1\"></td><td colspan=\"2\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"4\">培训经历</td><td colspan=\"1\" rowspan=\"1\">起止时间</td><td colspan=\"4\" rowspan=\"1\">培训内容</td><td colspan=\"1\" rowspan=\"1\">培训单位</td><td colspan=\"1\" rowspan=\"1\">所获证书</td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"4\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"4\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"4\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"2\">家庭关</td><td colspan=\"1\" rowspan=\"1\">姓名</td><td colspan=\"1\" rowspan=\"1\">关系</td><td colspan=\"2\" rowspan=\"1\">年龄</td><td colspan=\"2\" rowspan=\"1\">工作单位</td><td colspan=\"1\" rowspan=\"1\">职务</td></tr><tr><td colspan=\"1\" rowspan=\"1\">杨光菊</td><td colspan=\"1\" rowspan=\"1\">母亲</td><td colspan=\"2\" rowspan=\"1\">55</td><td colspan=\"2\" rowspan=\"1\">务农</td><td colspan=\"1\" rowspan=\"1\">/</td></tr><tr><td colspan=\"1\" rowspan=\"2\">系</td><td colspan=\"1\" rowspan=\"1\">字华学</td><td colspan=\"1\" rowspan=\"1\">父亲</td><td colspan=\"1\" rowspan=\"1\">61</td><td colspan=\"2\" rowspan=\"1\">个体</td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"2\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">个人情况说明</td><td colspan=\"1\" rowspan=\"1\">有无违规违纪情况</td><td colspan=\"2\" rowspan=\"1\">香</td><td colspan=\"1\" rowspan=\"1\">是否受到过处分</td><td colspan=\"2\" rowspan=\"1\">否</td></tr><tr><td colspan=\"1\" rowspan=\"1\">个人情况说明</td><td colspan=\"1\" rowspan=\"1\">有无经济问题</td><td colspan=\"2\" rowspan=\"1\">香</td><td colspan=\"1\" rowspan=\"1\">有无违法犯罪情况</td><td colspan=\"2\" rowspan=\"1\">无</td></tr><tr><td colspan=\"1\" rowspan=\"1\">其他</td><td colspan=\"6\" rowspan=\"1\">在校时成绩相对可以，小学班级前三，小升初数学全乡第一，初中长期全级第一或全班第一，数学比较擅长，高中班级前三（市级重点一中），高中毕业参加成考和自考；成考入学考试年级第一，自考有过英语挂科。</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "7e62db222986b92daae961d2052eaf82a3c9bef6bb4ab23db8bb083a0492ea5d.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        124,
+                                        568,
+                                        334.33333333333337
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        334.33333333333337,
+                                        568,
+                                        544.6666666666667
+                                    ],
+                                    "spans": [],
+                                    "index": 3
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        544.6666666666667,
+                                        568,
+                                        755.0000000000001
+                                    ],
+                                    "spans": [],
+                                    "index": 4
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2.0
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "type": "table",
+                    "bbox": [
+                        25,
+                        45,
+                        568,
+                        779
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                25,
+                                45,
+                                568,
+                                779
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        45,
+                                        568,
+                                        779
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                25,
+                                                45,
+                                                568,
+                                                779
+                                            ],
+                                            "score": 0.955,
+                                            "html": "<table><tr><td rowspan=5 colspan=1></td><td rowspan=1 colspan=1>2018.6.28-2021.4.16</td><td rowspan=1 colspan=1>昆明易事达房地产经纪有限公司</td><td rowspan=1 colspan=2>主策二级</td><td rowspan=1 colspan=1>驻场策划工作及前期项目接标考察等</td><td rowspan=1 colspan=1>年度优秀新人、年度优秀员工奖等</td><td rowspan=1 colspan=1>石志红13759579724</td></tr><tr><td rowspan=1 colspan=1>2021.4.19-2021.5.31</td><td rowspan=1 colspan=1>云南吉成地产分公司景隆房地产有限公司</td><td rowspan=1 colspan=2>策划主管</td><td rowspan=1 colspan=1>驻场策划工作</td><td rowspan=1 colspan=1>/</td><td rowspan=1 colspan=1>张尹杰13888161595</td></tr><tr><td rowspan=1 colspan=1>2021.6.19-2022.7</td><td rowspan=1 colspan=1>云南深联、拾重房地产经纪有限公司</td><td rowspan=1 colspan=2>策划主管</td><td rowspan=1 colspan=1>驻场策划工作</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>/</td></tr><tr><td rowspan=1 colspan=1>2023.7-2024.10</td><td rowspan=1 colspan=1>楚雄熠生置业有限公司</td><td rowspan=1 colspan=2>策划主管</td><td rowspan=1 colspan=1>驻场策划工作</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>康晶晶18987823203</td></tr><tr><td rowspan=1 colspan=1>在您过往的工作中，您最满意的成绩（至少项）</td><td rowspan=1 colspan=6>不惋惜昨日 不寄情明天；目前想要参加 2025年法考，想从事于法律行业</td></tr><tr><td rowspan=5 colspan=1>荣誉/奖励</td><td rowspan=1 colspan=1>时间</td><td rowspan=1 colspan=4>获得何种荣誉/奖励</td><td rowspan=1 colspan=1>授予单位</td><td rowspan=1 colspan=1>证明人</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=4 colspan=1>学习经历（含高中）</td><td rowspan=1 colspan=1>起止时间</td><td rowspan=1 colspan=2>在何学校学习</td><td rowspan=1 colspan=2>学历/学位</td><td rowspan=1 colspan=1>专业</td><td rowspan=1 colspan=1>证明人</td></tr><tr><td rowspan=1 colspan=1>2011.9-2014.6</td><td rowspan=1 colspan=2>临沧市凤庆县第-中学</td><td rowspan=1 colspan=2>高中</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>2014.9-2018.8</td><td rowspan=1 colspan=2>云南师范大学</td><td rowspan=1 colspan=2>大学</td><td rowspan=1 colspan=1>汉语言文学+初等教育</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=2></td><td rowspan=1 colspan=2></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=4 colspan=1>培训经历</td><td rowspan=1 colspan=1>起止时间</td><td rowspan=1 colspan=4>培训内容</td><td rowspan=1 colspan=1>培训单位</td><td rowspan=1 colspan=1>所获证书</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=4></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=2 colspan=1>家庭关</td><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>关系</td><td rowspan=1 colspan=2>年龄</td><td rowspan=1 colspan=2>工作单位</td><td rowspan=1 colspan=1>职务</td></tr><tr><td rowspan=1 colspan=1>杨光菊</td><td rowspan=1 colspan=1>母亲</td><td rowspan=1 colspan=2>55</td><td rowspan=1 colspan=2>务农</td><td rowspan=1 colspan=1>/</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "a0b1ac95308dcc6998448713ffbd2b9297b4ef9419fc2bad6e5aecdbc315bf4a.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        45,
+                                        568,
+                                        289.66666666666663
+                                    ],
+                                    "spans": [],
+                                    "index": 0
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        289.66666666666663,
+                                        568,
+                                        534.3333333333333
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        534.3333333333333,
+                                        568,
+                                        778.9999999999999
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_idx": 1,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "type": "table",
+                    "bbox": [
+                        25,
+                        45,
+                        568,
+                        779
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                25,
+                                45,
+                                568,
+                                779
+                            ],
+                            "group_id": 0,
+                            "lines": [],
+                            "index": 1,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        45,
+                                        568,
+                                        289.66666666666663
+                                    ],
+                                    "spans": [],
+                                    "index": 0
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        289.66666666666663,
+                                        568,
+                                        534.3333333333333
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        534.3333333333333,
+                                        568,
+                                        778.9999999999999
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                }
+                            ],
+                            "lines_deleted": true
+                        }
+                    ],
+                    "index": 1
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "type": "table",
+                    "bbox": [
+                        23,
+                        58,
+                        569,
+                        287
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                23,
+                                58,
+                                569,
+                                287
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        58,
+                                        569,
+                                        287
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                23,
+                                                58,
+                                                569,
+                                                287
+                                            ],
+                                            "score": 0.977,
+                                            "html": "<table><tr><td rowspan=2 colspan=1>系</td><td rowspan=1 colspan=1>字华学</td><td rowspan=1 colspan=1>父亲</td><td rowspan=1 colspan=1>61</td><td rowspan=1 colspan=2>个体</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=2></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>个人情况说明</td><td rowspan=1 colspan=1>有无违规违纪情况</td><td rowspan=1 colspan=2>香</td><td rowspan=1 colspan=1>是否受到过处分</td><td rowspan=1 colspan=2>否</td></tr><tr><td rowspan=1 colspan=1>个人情况说明</td><td rowspan=1 colspan=1>有无经济问题</td><td rowspan=1 colspan=2>香</td><td rowspan=1 colspan=1>有无违法犯罪情况</td><td rowspan=1 colspan=2>无</td></tr><tr><td rowspan=1 colspan=1>其他</td><td rowspan=1 colspan=6>在校时成绩相对可以，小学班级前三，小升初数学全乡第一，初中长期全级第一或全班第一，数学比较擅长，高中班级前三（市级重点一中），高中毕业参加成考和自考；成考入学考试年级第一，自考有过英语挂科。</td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "9abc65796cfd658b9be82d1024ffff20654bdd66b8d16fd2bbab2791432d85e6.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        58,
+                                        569,
+                                        134.33333333333331
+                                    ],
+                                    "spans": [],
+                                    "index": 0
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        134.33333333333331,
+                                        569,
+                                        210.66666666666663
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        210.66666666666663,
+                                        569,
+                                        286.99999999999994
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_idx": 2,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "type": "table",
+                    "bbox": [
+                        23,
+                        58,
+                        569,
+                        287
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                23,
+                                58,
+                                569,
+                                287
+                            ],
+                            "group_id": 0,
+                            "lines": [],
+                            "index": 1,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        58,
+                                        569,
+                                        134.33333333333331
+                                    ],
+                                    "spans": [],
+                                    "index": 0
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        134.33333333333331,
+                                        569,
+                                        210.66666666666663
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        210.66666666666663,
+                                        569,
+                                        286.99999999999994
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                }
+                            ],
+                            "lines_deleted": true
+                        }
+                    ],
+                    "index": 1
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "2.5.4"
+}

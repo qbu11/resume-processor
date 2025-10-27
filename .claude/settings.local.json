@@ -2,7 +2,12 @@
   "permissions": {
     "allow": [
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "WebSearch",
+      "Bash(echo:*)",
+      "Bash(python -c:*)",
+      "Bash(python:*)",
+      "WebFetch(domain:u6lb91ymjl.feishu.cn)"
     ],
     "deny": [],
     "ask": []

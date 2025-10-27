@@ -1,0 +1,4891 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "image",
+                    "bbox": [
+                        41,
+                        15,
+                        165,
+                        137
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                41,
+                                15,
+                                165,
+                                137
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        15,
+                                        165,
+                                        137
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                41,
+                                                15,
+                                                165,
+                                                137
+                                            ],
+                                            "score": 0.968,
+                                            "type": "image",
+                                            "image_path": "d160b9b12f9c95bd90c4e6809ff9dee826b8f2c6dba3978db69f468bffbadbd3.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0.5,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        15,
+                                        165,
+                                        76.0
+                                    ],
+                                    "spans": [],
+                                    "index": 0
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        76.0,
+                                        165,
+                                        137.0
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        34,
+                        146,
+                        105,
+                        167
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                144,
+                                108,
+                                169
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        144,
+                                        108,
+                                        169
+                                    ],
+                                    "score": 1.0,
+                                    "content": "联系方式",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        178,
+                        114,
+                        231
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                175,
+                                60,
+                                193
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        175,
+                                        60,
+                                        193
+                                    ],
+                                    "score": 1.0,
+                                    "content": "手机",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 3
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                195,
+                                105,
+                                204
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        195,
+                                        105,
+                                        204
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u0000 +41 767917911",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 4
+                        },
+                        {
+                            "bbox": [
+                                44,
+                                208,
+                                100,
+                                217
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        208,
+                                        100,
+                                        217
+                                    ],
+                                    "score": 1.0,
+                                    "content": "+65 82854301",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                222,
+                                114,
+                                231
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        223,
+                                        42,
+                                        229
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u0000",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        45,
+                                        222,
+                                        114,
+                                        231
+                                    ],
+                                    "score": 1.0,
+                                    "content": "+86 13701809355",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 6
+                        }
+                    ],
+                    "index": 4.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        234,
+                        100,
+                        259
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                231,
+                                61,
+                                250
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        231,
+                                        61,
+                                        250
+                                    ],
+                                    "score": 1.0,
+                                    "content": "邮箱",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 7
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                246,
+                                102,
+                                261
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        246,
+                                        102,
+                                        261
+                                    ],
+                                    "score": 1.0,
+                                    "content": "xinyou.hu@ehl.ch",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 8
+                        }
+                    ],
+                    "index": 7.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        264,
+                        110,
+                        290
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                261,
+                                60,
+                                278
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        261,
+                                        60,
+                                        278
+                                    ],
+                                    "score": 1.0,
+                                    "content": "领英",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        },
+                        {
+                            "bbox": [
+                                35,
+                                276,
+                                111,
+                                290
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        276,
+                                        111,
+                                        290
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Michelle Xinyou Hu",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 9.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        35,
+                        331,
+                        70,
+                        351
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                328,
+                                73,
+                                355
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        328,
+                                        73,
+                                        355
+                                    ],
+                                    "score": 1.0,
+                                    "content": "语言",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        35,
+                        365,
+                        143,
+                        457
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                365,
+                                125,
+                                378
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        365,
+                                        125,
+                                        378
+                                    ],
+                                    "score": 1.0,
+                                    "content": "中文（普通话）-母语",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                381,
+                                82,
+                                393
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        381,
+                                        82,
+                                        393
+                                    ],
+                                    "score": 1.0,
+                                    "content": "英语-双语",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        },
+                        {
+                            "bbox": [
+                                35,
+                                396,
+                                126,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        396,
+                                        126,
+                                        410
+                                    ],
+                                    "score": 1.0,
+                                    "content": "中文（上海话）-流利",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                413,
+                                142,
+                                425
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        413,
+                                        142,
+                                        425
+                                    ],
+                                    "score": 1.0,
+                                    "content": "法语 - 商务会话 (DELF B2)",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                429,
+                                82,
+                                441
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        429,
+                                        82,
+                                        441
+                                    ],
+                                    "score": 1.0,
+                                    "content": "德语-基础",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                445,
+                                100,
+                                456
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        445,
+                                        100,
+                                        456
+                                    ],
+                                    "score": 1.0,
+                                    "content": "西班牙语-基础",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17
+                        }
+                    ],
+                    "index": 14.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        34,
+                        465,
+                        70,
+                        486
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                462,
+                                74,
+                                489
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        462,
+                                        74,
+                                        489
+                                    ],
+                                    "score": 1.0,
+                                    "content": "技能",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        35,
+                        501,
+                        90,
+                        604
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                50,
+                                501,
+                                75,
+                                513
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        501,
+                                        75,
+                                        513
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Excel",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                524,
+                                78,
+                                536
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        524,
+                                        78,
+                                        536
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Canva",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                546,
+                                89,
+                                558
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        546,
+                                        89,
+                                        558
+                                    ],
+                                    "score": 1.0,
+                                    "content": "视频剪辑",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                567,
+                                90,
+                                580
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        567,
+                                        90,
+                                        580
+                                    ],
+                                    "score": 1.0,
+                                    "content": "提案制作",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                590,
+                                83,
+                                604
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        590,
+                                        83,
+                                        604
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Python",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23
+                        }
+                    ],
+                    "index": 21
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        34,
+                        632,
+                        70,
+                        652
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                630,
+                                73,
+                                655
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        630,
+                                        73,
+                                        655
+                                    ],
+                                    "score": 1.0,
+                                    "content": "证书",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 24
+                        }
+                    ],
+                    "index": 24
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        670,
+                        169,
+                        785
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                669,
+                                171,
+                                683
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        675,
+                                        41,
+                                        679
+                                    ],
+                                    "score": 0.516,
+                                    "content": ".",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        50,
+                                        669,
+                                        171,
+                                        683
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Certification in Hotel Industry",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 25
+                        },
+                        {
+                            "bbox": [
+                                49,
+                                682,
+                                90,
+                                696
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        49,
+                                        682,
+                                        90,
+                                        696
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Analytics",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 26
+                        },
+                        {
+                            "bbox": [
+                                48,
+                                708,
+                                161,
+                                722
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        48,
+                                        708,
+                                        161,
+                                        722
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Diplôme d'études en langue",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 27
+                        },
+                        {
+                            "bbox": [
+                                48,
+                                721,
+                                101,
+                                733
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        48,
+                                        721,
+                                        101,
+                                        733
+                                    ],
+                                    "score": 1.0,
+                                    "content": "française B2",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 28
+                        },
+                        {
+                            "bbox": [
+                                48,
+                                746,
+                                152,
+                                758
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        48,
+                                        746,
+                                        152,
+                                        758
+                                    ],
+                                    "score": 1.0,
+                                    "content": "INSIDE LVMH Certificate",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 29
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                771,
+                                133,
+                                785
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        771,
+                                        133,
+                                        785
+                                    ],
+                                    "score": 1.0,
+                                    "content": "IB & IGCSE Diploma",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 30
+                        }
+                    ],
+                    "index": 27.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        214,
+                        34,
+                        457,
+                        68
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                212,
+                                30,
+                                461,
+                                74
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        212,
+                                        30,
+                                        461,
+                                        74
+                                    ],
+                                    "score": 1.0,
+                                    "content": "胡馨优Michelle",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 32,
+                    "virtual_lines": [
+                        {
+                            "bbox": [
+                                214,
+                                34,
+                                457,
+                                45.333333333333336
+                            ],
+                            "spans": [],
+                            "index": 31
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                45.333333333333336,
+                                457,
+                                56.66666666666667
+                            ],
+                            "spans": [],
+                            "index": 32
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                56.66666666666667,
+                                457,
+                                68.0
+                            ],
+                            "spans": [],
+                            "index": 33
+                        }
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        214,
+                        78,
+                        284,
+                        97
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                212,
+                                76,
+                                285,
+                                99
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        212,
+                                        76,
+                                        285,
+                                        99
+                                    ],
+                                    "score": 1.0,
+                                    "content": "教育经历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 34
+                        }
+                    ],
+                    "index": 34
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        213,
+                        105,
+                        331,
+                        145
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                214,
+                                106,
+                                303,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        106,
+                                        303,
+                                        117
+                                    ],
+                                    "score": 1.0,
+                                    "content": "09. 2020 - 07. 2024",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 35
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                117,
+                                331,
+                                132
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        117,
+                                        331,
+                                        132
+                                    ],
+                                    "score": 1.0,
+                                    "content": "瑞士洛桑酒店管理学院",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 36
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                133,
+                                331,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        133,
+                                        331,
+                                        144
+                                    ],
+                                    "score": 1.0,
+                                    "content": "本科专业：国际酒店管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 37
+                        }
+                    ],
+                    "index": 36
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        214,
+                        149,
+                        563,
+                        196
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                214,
+                                151,
+                                512,
+                                160
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        151,
+                                        512,
+                                        160
+                                    ],
+                                    "score": 1.0,
+                                    "content": "酒店管理相关课程: 食品与饮料成本控制 服务质量与设计 客房部管理 服务运营管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 38
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                163,
+                                563,
+                                172
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        163,
+                                        563,
+                                        172
+                                    ],
+                                    "score": 1.0,
+                                    "content": "金融与数字相关课程: 酒店房地产规划与开发，房地产金融，财务与管理会计，收益管理，酒店资",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 39
+                        },
+                        {
+                            "bbox": [
+                                213,
+                                173,
+                                484,
+                                184
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        213,
+                                        173,
+                                        484,
+                                        184
+                                    ],
+                                    "score": 1.0,
+                                    "content": "产管理 ，财务分析，公司金融，统计学，酒店经济学，微观与宏观经济学。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 40
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                186,
+                                563,
+                                195
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        186,
+                                        563,
+                                        195
+                                    ],
+                                    "score": 1.0,
+                                    "content": "市场营销相关: 酒店营销，酒店与奢侈品牌管理，国际服务营销，企业战略，市场调研，项目管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 41
+                        }
+                    ],
+                    "index": 39.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        215,
+                        209,
+                        283,
+                        228
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                213,
+                                207,
+                                285,
+                                230
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        213,
+                                        207,
+                                        285,
+                                        230
+                                    ],
+                                    "score": 1.0,
+                                    "content": "工作经历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 42
+                        }
+                    ],
+                    "index": 42
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        217,
+                        237,
+                        306,
+                        247
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                236,
+                                307,
+                                249
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        236,
+                                        307,
+                                        249
+                                    ],
+                                    "score": 1.0,
+                                    "content": "04. 2024 - 06. 2024",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 43
+                        }
+                    ],
+                    "index": 43
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        249,
+                        299,
+                        262
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                248,
+                                300,
+                                263
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        248,
+                                        300,
+                                        263
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•学生商业项目",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 44
+                        }
+                    ],
+                    "index": 44
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        218,
+                        266,
+                        319,
+                        277
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                265,
+                                320,
+                                277
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        265,
+                                        320,
+                                        277
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Swisscom | 苏黎世，瑞士",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 45
+                        }
+                    ],
+                    "index": 45
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        220,
+                        279,
+                        561,
+                        331
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                221,
+                                279,
+                                560,
+                                289
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        221,
+                                        279,
+                                        560,
+                                        289
+                                    ],
+                                    "score": 1.0,
+                                    "content": "负责Blue TV业务的市场细分和定位，为多样化的瑞士酒店行业量身定制娱乐解决",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 46
+                        },
+                        {
+                            "bbox": [
+                                231,
+                                293,
+                                257,
+                                304
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        231,
+                                        293,
+                                        257,
+                                        304
+                                    ],
+                                    "score": 1.0,
+                                    "content": "方案。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 47
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                306,
+                                532,
+                                317
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        306,
+                                        532,
+                                        317
+                                    ],
+                                    "score": 1.0,
+                                    "content": "设计营销和传播策略，结合数字化升级、定向宣传册和多渠道的发布活动。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 48
+                        },
+                        {
+                            "bbox": [
+                                220,
+                                319,
+                                374,
+                                331
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        319,
+                                        374,
+                                        331
+                                    ],
+                                    "score": 1.0,
+                                    "content": "制定Swisscom的blue TV定价策略。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 49
+                        }
+                    ],
+                    "index": 47.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        217,
+                        336,
+                        306,
+                        346
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                335,
+                                306,
+                                348
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        335,
+                                        306,
+                                        348
+                                    ],
+                                    "score": 1.0,
+                                    "content": "02. 2023 - 08. 2023",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 50
+                        }
+                    ],
+                    "index": 50
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        348,
+                        324,
+                        362
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                348,
+                                325,
+                                363
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        348,
+                                        325,
+                                        363
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•商业发展部实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 51
+                        }
+                    ],
+                    "index": 51
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        365,
+                        392,
+                        376
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                218,
+                                365,
+                                392,
+                                376
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        218,
+                                        365,
+                                        392,
+                                        376
+                                    ],
+                                    "score": 1.0,
+                                    "content": "The Ascott Limited（雅诗阁总部） | 新加坡",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 52
+                        }
+                    ],
+                    "index": 52
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        220,
+                        377,
+                        547,
+                        456
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                221,
+                                377,
+                                546,
+                                387
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        221,
+                                        377,
+                                        546,
+                                        387
+                                    ],
+                                    "score": 1.0,
+                                    "content": "协助雅诗阁物业的财务预测与建模，支持创建详细的财务预测和投资模型，评",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 53
+                        },
+                        {
+                            "bbox": [
+                                232,
+                                391,
+                                330,
+                                401
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        232,
+                                        391,
+                                        330,
+                                        401
+                                    ],
+                                    "score": 1.0,
+                                    "content": "估物业表现及潜在收益。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 54
+                        },
+                        {
+                            "bbox": [
+                                222,
+                                405,
+                                505,
+                                414
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        222,
+                                        405,
+                                        505,
+                                        414
+                                    ],
+                                    "score": 1.0,
+                                    "content": "支持准备提交内部文件所需的关键信息，确保所有数据准确、全面。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 55
+                        },
+                        {
+                            "bbox": [
+                                222,
+                                417,
+                                547,
+                                428
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        222,
+                                        417,
+                                        547,
+                                        428
+                                    ],
+                                    "score": 1.0,
+                                    "content": "参与数据收集和市场研究，进行微观和宏观层面的分析，为当前市场趋势、竞",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 56
+                        },
+                        {
+                            "bbox": [
+                                232,
+                                431,
+                                367,
+                                441
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        232,
+                                        431,
+                                        367,
+                                        441
+                                    ],
+                                    "score": 1.0,
+                                    "content": "争定位及未来增长机会提供洞察。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 57
+                        },
+                        {
+                            "bbox": [
+                                222,
+                                445,
+                                532,
+                                455
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        222,
+                                        445,
+                                        532,
+                                        455
+                                    ],
+                                    "score": 1.0,
+                                    "content": "协助制作提案演示文稿，创建基于数据的具有说服力的内部及投资方提案。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 58
+                        }
+                    ],
+                    "index": 55.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        218,
+                        461,
+                        306,
+                        471
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                459,
+                                307,
+                                473
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        459,
+                                        307,
+                                        473
+                                    ],
+                                    "score": 1.0,
+                                    "content": "03. 2022 - 02. 2023",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 59
+                        }
+                    ],
+                    "index": 59
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        217,
+                        473,
+                        277,
+                        486
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                470,
+                                278,
+                                488
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        470,
+                                        278,
+                                        488
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•财务管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 60
+                        }
+                    ],
+                    "index": 60
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        217,
+                        488,
+                        368,
+                        499
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                487,
+                                368,
+                                499
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        487,
+                                        368,
+                                        499
+                                    ],
+                                    "score": 1.0,
+                                    "content": "EHL Career Club（社团） | 洛桑, 瑞士",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 61
+                        }
+                    ],
+                    "index": 61
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        220,
+                        501,
+                        376,
+                        525
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                220,
+                                500,
+                                330,
+                                512
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        500,
+                                        330,
+                                        512
+                                    ],
+                                    "score": 1.0,
+                                    "content": "协助管理社团财务文件。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 62
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                513,
+                                375,
+                                525
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        513,
+                                        375,
+                                        525
+                                    ],
+                                    "score": 1.0,
+                                    "content": "预估并管理社团的财务支出和收入。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 63
+                        }
+                    ],
+                    "index": 62.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        217,
+                        531,
+                        306,
+                        541
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                530,
+                                306,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        530,
+                                        306,
+                                        542
+                                    ],
+                                    "score": 1.0,
+                                    "content": "03. 2021 - 05. 2021",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 64
+                        }
+                    ],
+                    "index": 64
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        542,
+                        386,
+                        556
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                542,
+                                387,
+                                556
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        542,
+                                        387,
+                                        556
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•文化探索中心&精品店实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 65
+                        }
+                    ],
+                    "index": 65
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        218,
+                        559,
+                        307,
+                        570
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                559,
+                                306,
+                                570
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        559,
+                                        306,
+                                        570
+                                    ],
+                                    "score": 1.0,
+                                    "content": "养云安缦 | 上海, 中国",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 66
+                        }
+                    ],
+                    "index": 66
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        220,
+                        572,
+                        546,
+                        624
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                220,
+                                572,
+                                403,
+                                582
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        572,
+                                        403,
+                                        582
+                                    ],
+                                    "score": 1.0,
+                                    "content": "为住店客人设计体验中华文化相关的活动。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 67
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                586,
+                                546,
+                                596
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        586,
+                                        546,
+                                        596
+                                    ],
+                                    "score": 1.0,
+                                    "content": "进行酒店精品店的日常销售管理，每月向经理汇报统计月度销售额以及其他支",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 68
+                        },
+                        {
+                            "bbox": [
+                                231,
+                                597,
+                                250,
+                                612
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        231,
+                                        597,
+                                        250,
+                                        612
+                                    ],
+                                    "score": 1.0,
+                                    "content": "出。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 69
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                612,
+                                376,
+                                624
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        612,
+                                        352,
+                                        624
+                                    ],
+                                    "score": 1.0,
+                                    "content": "精品店在岗期间超过业绩目标",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        353,
+                                        612,
+                                        371,
+                                        623
+                                    ],
+                                    "score": 0.7,
+                                    "content": "10 \\%",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        372,
+                                        612,
+                                        376,
+                                        624
+                                    ],
+                                    "score": 1.0,
+                                    "content": "。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 70
+                        }
+                    ],
+                    "index": 68.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        218,
+                        629,
+                        306,
+                        639
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                627,
+                                307,
+                                641
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        627,
+                                        307,
+                                        641
+                                    ],
+                                    "score": 1.0,
+                                    "content": "08. 2019 - 01. 2020",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 71
+                        }
+                    ],
+                    "index": 71
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        642,
+                        336,
+                        655
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                640,
+                                337,
+                                657
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        640,
+                                        337,
+                                        657
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•宾客服务中心实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 72
+                        }
+                    ],
+                    "index": 72
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        218,
+                        659,
+                        359,
+                        670
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                218,
+                                658,
+                                358,
+                                670
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        218,
+                                        658,
+                                        358,
+                                        670
+                                    ],
+                                    "score": 1.0,
+                                    "content": "上海外滩悦榕庄酒店 | 上海，中国",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 73
+                        }
+                    ],
+                    "index": 73
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        219,
+                        672,
+                        421,
+                        711
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                220,
+                                671,
+                                370,
+                                683
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        671,
+                                        370,
+                                        683
+                                    ],
+                                    "score": 1.0,
+                                    "content": "获得2019年第三季度优秀实习生。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 74
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                685,
+                                422,
+                                697
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        685,
+                                        422,
+                                        697
+                                    ],
+                                    "score": 1.0,
+                                    "content": "接听客人的电话，了解他们的需求并处理投诉。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 75
+                        },
+                        {
+                            "bbox": [
+                                220,
+                                699,
+                                412,
+                                710
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        699,
+                                        412,
+                                        710
+                                    ],
+                                    "score": 1.0,
+                                    "content": "准备客人的生日，纪念日贺卡以及房间装饰。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 76
+                        }
+                    ],
+                    "index": 75
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        217,
+                        716,
+                        306,
+                        726
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                715,
+                                306,
+                                727
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        715,
+                                        306,
+                                        727
+                                    ],
+                                    "score": 1.0,
+                                    "content": "07. 2018 - 08. 2018",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 77
+                        }
+                    ],
+                    "index": 77
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        218,
+                        727,
+                        313,
+                        741
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                727,
+                                313,
+                                742
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        727,
+                                        313,
+                                        742
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•大堂接待实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 78
+                        }
+                    ],
+                    "index": 78
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        218,
+                        744,
+                        316,
+                        756
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                218,
+                                744,
+                                316,
+                                755
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        218,
+                                        744,
+                                        316,
+                                        755
+                                    ],
+                                    "score": 1.0,
+                                    "content": "宝格丽酒店 | 上海, 中国",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 79
+                        }
+                    ],
+                    "index": 79
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        219,
+                        758,
+                        547,
+                        796
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                219,
+                                757,
+                                376,
+                                769
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        757,
+                                        376,
+                                        769
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在酒店大堂引导住店以及外部客人。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 80
+                        },
+                        {
+                            "bbox": [
+                                218,
+                                770,
+                                547,
+                                782
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        218,
+                                        770,
+                                        547,
+                                        782
+                                    ],
+                                    "score": 1.0,
+                                    "content": "带领客人进入房间并介绍房间内部和酒店提供的服务，确保他们有舒适的入住",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 81
+                        },
+                        {
+                            "bbox": [
+                                231,
+                                783,
+                                258,
+                                797
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        231,
+                                        783,
+                                        258,
+                                        797
+                                    ],
+                                    "score": 1.0,
+                                    "content": "体验。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 82
+                        }
+                    ],
+                    "index": 81
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                595,
+                842
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "type": "image",
+                    "bbox": [
+                        41,
+                        15,
+                        165,
+                        137
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                41,
+                                15,
+                                165,
+                                137
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        15,
+                                        165,
+                                        137
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                41,
+                                                15,
+                                                165,
+                                                137
+                                            ],
+                                            "score": 0.968,
+                                            "type": "image",
+                                            "image_path": "d160b9b12f9c95bd90c4e6809ff9dee826b8f2c6dba3978db69f468bffbadbd3.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0.5,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        15,
+                                        165,
+                                        76.0
+                                    ],
+                                    "spans": [],
+                                    "index": 0
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        76.0,
+                                        165,
+                                        137.0
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        34,
+                        146,
+                        105,
+                        167
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                144,
+                                108,
+                                169
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        144,
+                                        108,
+                                        169
+                                    ],
+                                    "score": 1.0,
+                                    "content": "联系方式",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        178,
+                        114,
+                        231
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                175,
+                                60,
+                                193
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        175,
+                                        60,
+                                        193
+                                    ],
+                                    "score": 1.0,
+                                    "content": "手机",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 3
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                195,
+                                105,
+                                204
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        195,
+                                        105,
+                                        204
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u0000 +41 767917911",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 4
+                        },
+                        {
+                            "bbox": [
+                                44,
+                                208,
+                                100,
+                                217
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        208,
+                                        100,
+                                        217
+                                    ],
+                                    "score": 1.0,
+                                    "content": "+65 82854301",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                222,
+                                114,
+                                231
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        223,
+                                        42,
+                                        229
+                                    ],
+                                    "score": 1.0,
+                                    "content": "\u0000",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        45,
+                                        222,
+                                        114,
+                                        231
+                                    ],
+                                    "score": 1.0,
+                                    "content": "+86 13701809355",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 6
+                        },
+                        {
+                            "bbox": [
+                                33,
+                                231,
+                                61,
+                                250
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        231,
+                                        61,
+                                        250
+                                    ],
+                                    "score": 1.0,
+                                    "content": "邮箱",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 7
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                246,
+                                102,
+                                261
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        246,
+                                        102,
+                                        261
+                                    ],
+                                    "score": 1.0,
+                                    "content": "xinyou.hu@ehl.ch",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 8
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                261,
+                                60,
+                                278
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        261,
+                                        60,
+                                        278
+                                    ],
+                                    "score": 1.0,
+                                    "content": "领英",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        },
+                        {
+                            "bbox": [
+                                35,
+                                276,
+                                111,
+                                290
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        276,
+                                        111,
+                                        290
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Michelle Xinyou Hu",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 4.5,
+                    "bbox_fs": [
+                        33,
+                        175,
+                        114,
+                        231
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        234,
+                        100,
+                        259
+                    ],
+                    "lines": [],
+                    "index": 7.5,
+                    "bbox_fs": [
+                        33,
+                        231,
+                        102,
+                        261
+                    ],
+                    "lines_deleted": true
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        264,
+                        110,
+                        290
+                    ],
+                    "lines": [],
+                    "index": 9.5,
+                    "bbox_fs": [
+                        34,
+                        261,
+                        111,
+                        290
+                    ],
+                    "lines_deleted": true
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        35,
+                        331,
+                        70,
+                        351
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                328,
+                                73,
+                                355
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        328,
+                                        73,
+                                        355
+                                    ],
+                                    "score": 1.0,
+                                    "content": "语言",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        35,
+                        365,
+                        143,
+                        457
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                365,
+                                125,
+                                378
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        365,
+                                        125,
+                                        378
+                                    ],
+                                    "score": 1.0,
+                                    "content": "中文（普通话）-母语",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                381,
+                                82,
+                                393
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        381,
+                                        82,
+                                        393
+                                    ],
+                                    "score": 1.0,
+                                    "content": "英语-双语",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                35,
+                                396,
+                                126,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        396,
+                                        126,
+                                        410
+                                    ],
+                                    "score": 1.0,
+                                    "content": "中文（上海话）-流利",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                413,
+                                142,
+                                425
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        413,
+                                        142,
+                                        425
+                                    ],
+                                    "score": 1.0,
+                                    "content": "法语 - 商务会话 (DELF B2)",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                429,
+                                82,
+                                441
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        429,
+                                        82,
+                                        441
+                                    ],
+                                    "score": 1.0,
+                                    "content": "德语-基础",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                445,
+                                100,
+                                456
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        445,
+                                        100,
+                                        456
+                                    ],
+                                    "score": 1.0,
+                                    "content": "西班牙语-基础",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17,
+                            "is_list_start_line": true
+                        }
+                    ],
+                    "index": 14.5,
+                    "bbox_fs": [
+                        35,
+                        365,
+                        142,
+                        456
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        34,
+                        465,
+                        70,
+                        486
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                462,
+                                74,
+                                489
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        462,
+                                        74,
+                                        489
+                                    ],
+                                    "score": 1.0,
+                                    "content": "技能",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        35,
+                        501,
+                        90,
+                        604
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                50,
+                                501,
+                                75,
+                                513
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        501,
+                                        75,
+                                        513
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Excel",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                524,
+                                78,
+                                536
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        524,
+                                        78,
+                                        536
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Canva",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                546,
+                                89,
+                                558
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        546,
+                                        89,
+                                        558
+                                    ],
+                                    "score": 1.0,
+                                    "content": "视频剪辑",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                567,
+                                90,
+                                580
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        567,
+                                        90,
+                                        580
+                                    ],
+                                    "score": 1.0,
+                                    "content": "提案制作",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                590,
+                                83,
+                                604
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        590,
+                                        83,
+                                        604
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Python",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 21,
+                    "bbox_fs": [
+                        50,
+                        501,
+                        90,
+                        604
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        34,
+                        632,
+                        70,
+                        652
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                630,
+                                73,
+                                655
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        630,
+                                        73,
+                                        655
+                                    ],
+                                    "score": 1.0,
+                                    "content": "证书",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 24
+                        }
+                    ],
+                    "index": 24
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        670,
+                        169,
+                        785
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                669,
+                                171,
+                                683
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        675,
+                                        41,
+                                        679
+                                    ],
+                                    "score": 0.516,
+                                    "content": ".",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        50,
+                                        669,
+                                        171,
+                                        683
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Certification in Hotel Industry",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 25
+                        },
+                        {
+                            "bbox": [
+                                49,
+                                682,
+                                90,
+                                696
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        49,
+                                        682,
+                                        90,
+                                        696
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Analytics",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 26
+                        },
+                        {
+                            "bbox": [
+                                48,
+                                708,
+                                161,
+                                722
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        48,
+                                        708,
+                                        161,
+                                        722
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Diplôme d'études en langue",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 27
+                        },
+                        {
+                            "bbox": [
+                                48,
+                                721,
+                                101,
+                                733
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        48,
+                                        721,
+                                        101,
+                                        733
+                                    ],
+                                    "score": 1.0,
+                                    "content": "française B2",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 28
+                        },
+                        {
+                            "bbox": [
+                                48,
+                                746,
+                                152,
+                                758
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        48,
+                                        746,
+                                        152,
+                                        758
+                                    ],
+                                    "score": 1.0,
+                                    "content": "INSIDE LVMH Certificate",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 29
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                771,
+                                133,
+                                785
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        771,
+                                        133,
+                                        785
+                                    ],
+                                    "score": 1.0,
+                                    "content": "IB & IGCSE Diploma",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 30
+                        }
+                    ],
+                    "index": 27.5,
+                    "bbox_fs": [
+                        37,
+                        669,
+                        171,
+                        785
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        214,
+                        34,
+                        457,
+                        68
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                212,
+                                30,
+                                461,
+                                74
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        212,
+                                        30,
+                                        461,
+                                        74
+                                    ],
+                                    "score": 1.0,
+                                    "content": "胡馨优Michelle",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 32,
+                    "virtual_lines": [
+                        {
+                            "bbox": [
+                                214,
+                                34,
+                                457,
+                                45.333333333333336
+                            ],
+                            "spans": [],
+                            "index": 31
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                45.333333333333336,
+                                457,
+                                56.66666666666667
+                            ],
+                            "spans": [],
+                            "index": 32
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                56.66666666666667,
+                                457,
+                                68.0
+                            ],
+                            "spans": [],
+                            "index": 33
+                        }
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        214,
+                        78,
+                        284,
+                        97
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                212,
+                                76,
+                                285,
+                                99
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        212,
+                                        76,
+                                        285,
+                                        99
+                                    ],
+                                    "score": 1.0,
+                                    "content": "教育经历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 34
+                        }
+                    ],
+                    "index": 34
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        213,
+                        105,
+                        331,
+                        145
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                214,
+                                106,
+                                303,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        106,
+                                        303,
+                                        117
+                                    ],
+                                    "score": 1.0,
+                                    "content": "09. 2020 - 07. 2024",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 35
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                117,
+                                331,
+                                132
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        117,
+                                        331,
+                                        132
+                                    ],
+                                    "score": 1.0,
+                                    "content": "瑞士洛桑酒店管理学院",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 36
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                133,
+                                331,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        133,
+                                        331,
+                                        144
+                                    ],
+                                    "score": 1.0,
+                                    "content": "本科专业：国际酒店管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 37
+                        }
+                    ],
+                    "index": 36,
+                    "bbox_fs": [
+                        214,
+                        106,
+                        331,
+                        144
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        214,
+                        149,
+                        563,
+                        196
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                214,
+                                151,
+                                512,
+                                160
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        151,
+                                        512,
+                                        160
+                                    ],
+                                    "score": 1.0,
+                                    "content": "酒店管理相关课程: 食品与饮料成本控制 服务质量与设计 客房部管理 服务运营管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 38
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                163,
+                                563,
+                                172
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        163,
+                                        563,
+                                        172
+                                    ],
+                                    "score": 1.0,
+                                    "content": "金融与数字相关课程: 酒店房地产规划与开发，房地产金融，财务与管理会计，收益管理，酒店资",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 39
+                        },
+                        {
+                            "bbox": [
+                                213,
+                                173,
+                                484,
+                                184
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        213,
+                                        173,
+                                        484,
+                                        184
+                                    ],
+                                    "score": 1.0,
+                                    "content": "产管理 ，财务分析，公司金融，统计学，酒店经济学，微观与宏观经济学。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 40
+                        },
+                        {
+                            "bbox": [
+                                214,
+                                186,
+                                563,
+                                195
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        186,
+                                        563,
+                                        195
+                                    ],
+                                    "score": 1.0,
+                                    "content": "市场营销相关: 酒店营销，酒店与奢侈品牌管理，国际服务营销，企业战略，市场调研，项目管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 41
+                        }
+                    ],
+                    "index": 39.5,
+                    "bbox_fs": [
+                        213,
+                        151,
+                        563,
+                        195
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        215,
+                        209,
+                        283,
+                        228
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                213,
+                                207,
+                                285,
+                                230
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        213,
+                                        207,
+                                        285,
+                                        230
+                                    ],
+                                    "score": 1.0,
+                                    "content": "工作经历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 42
+                        }
+                    ],
+                    "index": 42
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        217,
+                        237,
+                        306,
+                        247
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                236,
+                                307,
+                                249
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        236,
+                                        307,
+                                        249
+                                    ],
+                                    "score": 1.0,
+                                    "content": "04. 2024 - 06. 2024",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 43
+                        }
+                    ],
+                    "index": 43,
+                    "bbox_fs": [
+                        217,
+                        236,
+                        307,
+                        249
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        249,
+                        299,
+                        262
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                248,
+                                300,
+                                263
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        248,
+                                        300,
+                                        263
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•学生商业项目",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 44
+                        }
+                    ],
+                    "index": 44
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        218,
+                        266,
+                        319,
+                        277
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                265,
+                                320,
+                                277
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        265,
+                                        320,
+                                        277
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Swisscom | 苏黎世，瑞士",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 45
+                        }
+                    ],
+                    "index": 45
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        220,
+                        279,
+                        561,
+                        331
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                221,
+                                279,
+                                560,
+                                289
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        221,
+                                        279,
+                                        560,
+                                        289
+                                    ],
+                                    "score": 1.0,
+                                    "content": "负责Blue TV业务的市场细分和定位，为多样化的瑞士酒店行业量身定制娱乐解决",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 46,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                231,
+                                293,
+                                257,
+                                304
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        231,
+                                        293,
+                                        257,
+                                        304
+                                    ],
+                                    "score": 1.0,
+                                    "content": "方案。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 47,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                306,
+                                532,
+                                317
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        306,
+                                        532,
+                                        317
+                                    ],
+                                    "score": 1.0,
+                                    "content": "设计营销和传播策略，结合数字化升级、定向宣传册和多渠道的发布活动。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 48,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                220,
+                                319,
+                                374,
+                                331
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        319,
+                                        374,
+                                        331
+                                    ],
+                                    "score": 1.0,
+                                    "content": "制定Swisscom的blue TV定价策略。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 49,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 47.5,
+                    "bbox_fs": [
+                        219,
+                        279,
+                        560,
+                        331
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        217,
+                        336,
+                        306,
+                        346
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                335,
+                                306,
+                                348
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        335,
+                                        306,
+                                        348
+                                    ],
+                                    "score": 1.0,
+                                    "content": "02. 2023 - 08. 2023",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 50
+                        }
+                    ],
+                    "index": 50,
+                    "bbox_fs": [
+                        217,
+                        335,
+                        306,
+                        348
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        348,
+                        324,
+                        362
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                348,
+                                325,
+                                363
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        348,
+                                        325,
+                                        363
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•商业发展部实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 51
+                        }
+                    ],
+                    "index": 51
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        365,
+                        392,
+                        376
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                218,
+                                365,
+                                392,
+                                376
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        218,
+                                        365,
+                                        392,
+                                        376
+                                    ],
+                                    "score": 1.0,
+                                    "content": "The Ascott Limited（雅诗阁总部） | 新加坡",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 52
+                        }
+                    ],
+                    "index": 52
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        220,
+                        377,
+                        547,
+                        456
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                221,
+                                377,
+                                546,
+                                387
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        221,
+                                        377,
+                                        546,
+                                        387
+                                    ],
+                                    "score": 1.0,
+                                    "content": "协助雅诗阁物业的财务预测与建模，支持创建详细的财务预测和投资模型，评",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 53,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                232,
+                                391,
+                                330,
+                                401
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        232,
+                                        391,
+                                        330,
+                                        401
+                                    ],
+                                    "score": 1.0,
+                                    "content": "估物业表现及潜在收益。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 54,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                222,
+                                405,
+                                505,
+                                414
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        222,
+                                        405,
+                                        505,
+                                        414
+                                    ],
+                                    "score": 1.0,
+                                    "content": "支持准备提交内部文件所需的关键信息，确保所有数据准确、全面。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 55,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                222,
+                                417,
+                                547,
+                                428
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        222,
+                                        417,
+                                        547,
+                                        428
+                                    ],
+                                    "score": 1.0,
+                                    "content": "参与数据收集和市场研究，进行微观和宏观层面的分析，为当前市场趋势、竞",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 56,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                232,
+                                431,
+                                367,
+                                441
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        232,
+                                        431,
+                                        367,
+                                        441
+                                    ],
+                                    "score": 1.0,
+                                    "content": "争定位及未来增长机会提供洞察。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 57,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                222,
+                                445,
+                                532,
+                                455
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        222,
+                                        445,
+                                        532,
+                                        455
+                                    ],
+                                    "score": 1.0,
+                                    "content": "协助制作提案演示文稿，创建基于数据的具有说服力的内部及投资方提案。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 58,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 55.5,
+                    "bbox_fs": [
+                        221,
+                        377,
+                        547,
+                        455
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        218,
+                        461,
+                        306,
+                        471
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                459,
+                                307,
+                                473
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        459,
+                                        307,
+                                        473
+                                    ],
+                                    "score": 1.0,
+                                    "content": "03. 2022 - 02. 2023",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 59
+                        }
+                    ],
+                    "index": 59,
+                    "bbox_fs": [
+                        216,
+                        459,
+                        307,
+                        473
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        217,
+                        473,
+                        277,
+                        486
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                470,
+                                278,
+                                488
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        470,
+                                        278,
+                                        488
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•财务管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 60
+                        }
+                    ],
+                    "index": 60
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        217,
+                        488,
+                        368,
+                        499
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                487,
+                                368,
+                                499
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        487,
+                                        368,
+                                        499
+                                    ],
+                                    "score": 1.0,
+                                    "content": "EHL Career Club（社团） | 洛桑, 瑞士",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 61
+                        }
+                    ],
+                    "index": 61
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        220,
+                        501,
+                        376,
+                        525
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                220,
+                                500,
+                                330,
+                                512
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        500,
+                                        330,
+                                        512
+                                    ],
+                                    "score": 1.0,
+                                    "content": "协助管理社团财务文件。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 62,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                513,
+                                375,
+                                525
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        513,
+                                        375,
+                                        525
+                                    ],
+                                    "score": 1.0,
+                                    "content": "预估并管理社团的财务支出和收入。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 63,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 62.5,
+                    "bbox_fs": [
+                        219,
+                        500,
+                        375,
+                        525
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        217,
+                        531,
+                        306,
+                        541
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                530,
+                                306,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        530,
+                                        306,
+                                        542
+                                    ],
+                                    "score": 1.0,
+                                    "content": "03. 2021 - 05. 2021",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 64
+                        }
+                    ],
+                    "index": 64,
+                    "bbox_fs": [
+                        217,
+                        530,
+                        306,
+                        542
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        542,
+                        386,
+                        556
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                542,
+                                387,
+                                556
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        542,
+                                        387,
+                                        556
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•文化探索中心&精品店实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 65
+                        }
+                    ],
+                    "index": 65
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        218,
+                        559,
+                        307,
+                        570
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                559,
+                                306,
+                                570
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        559,
+                                        306,
+                                        570
+                                    ],
+                                    "score": 1.0,
+                                    "content": "养云安缦 | 上海, 中国",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 66
+                        }
+                    ],
+                    "index": 66,
+                    "bbox_fs": [
+                        217,
+                        559,
+                        306,
+                        570
+                    ]
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        220,
+                        572,
+                        546,
+                        624
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                220,
+                                572,
+                                403,
+                                582
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        572,
+                                        403,
+                                        582
+                                    ],
+                                    "score": 1.0,
+                                    "content": "为住店客人设计体验中华文化相关的活动。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 67,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                586,
+                                546,
+                                596
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        586,
+                                        546,
+                                        596
+                                    ],
+                                    "score": 1.0,
+                                    "content": "进行酒店精品店的日常销售管理，每月向经理汇报统计月度销售额以及其他支",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 68,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                231,
+                                597,
+                                250,
+                                612
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        231,
+                                        597,
+                                        250,
+                                        612
+                                    ],
+                                    "score": 1.0,
+                                    "content": "出。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 69,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                612,
+                                376,
+                                624
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        612,
+                                        352,
+                                        624
+                                    ],
+                                    "score": 1.0,
+                                    "content": "精品店在岗期间超过业绩目标",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        353,
+                                        612,
+                                        371,
+                                        623
+                                    ],
+                                    "score": 0.7,
+                                    "content": "10 \\%",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        372,
+                                        612,
+                                        376,
+                                        624
+                                    ],
+                                    "score": 1.0,
+                                    "content": "。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 70,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 68.5,
+                    "bbox_fs": [
+                        219,
+                        572,
+                        546,
+                        624
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        218,
+                        629,
+                        306,
+                        639
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                627,
+                                307,
+                                641
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        627,
+                                        307,
+                                        641
+                                    ],
+                                    "score": 1.0,
+                                    "content": "08. 2019 - 01. 2020",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 71
+                        }
+                    ],
+                    "index": 71,
+                    "bbox_fs": [
+                        216,
+                        627,
+                        307,
+                        641
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        219,
+                        642,
+                        336,
+                        655
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                216,
+                                640,
+                                337,
+                                657
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        640,
+                                        337,
+                                        657
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•宾客服务中心实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 72
+                        }
+                    ],
+                    "index": 72
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        218,
+                        659,
+                        359,
+                        670
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                218,
+                                658,
+                                358,
+                                670
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        218,
+                                        658,
+                                        358,
+                                        670
+                                    ],
+                                    "score": 1.0,
+                                    "content": "上海外滩悦榕庄酒店 | 上海，中国",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 73
+                        }
+                    ],
+                    "index": 73
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        219,
+                        672,
+                        421,
+                        711
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                220,
+                                671,
+                                370,
+                                683
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        671,
+                                        370,
+                                        683
+                                    ],
+                                    "score": 1.0,
+                                    "content": "获得2019年第三季度优秀实习生。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 74,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                219,
+                                685,
+                                422,
+                                697
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        685,
+                                        422,
+                                        697
+                                    ],
+                                    "score": 1.0,
+                                    "content": "接听客人的电话，了解他们的需求并处理投诉。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 75,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                220,
+                                699,
+                                412,
+                                710
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        699,
+                                        412,
+                                        710
+                                    ],
+                                    "score": 1.0,
+                                    "content": "准备客人的生日，纪念日贺卡以及房间装饰。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 76,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 75,
+                    "bbox_fs": [
+                        219,
+                        671,
+                        422,
+                        710
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        217,
+                        716,
+                        306,
+                        726
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                715,
+                                306,
+                                727
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        715,
+                                        306,
+                                        727
+                                    ],
+                                    "score": 1.0,
+                                    "content": "07. 2018 - 08. 2018",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 77
+                        }
+                    ],
+                    "index": 77,
+                    "bbox_fs": [
+                        217,
+                        715,
+                        306,
+                        727
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        218,
+                        727,
+                        313,
+                        741
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                217,
+                                727,
+                                313,
+                                742
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        217,
+                                        727,
+                                        313,
+                                        742
+                                    ],
+                                    "score": 1.0,
+                                    "content": "•大堂接待实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 78
+                        }
+                    ],
+                    "index": 78
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        218,
+                        744,
+                        316,
+                        756
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                218,
+                                744,
+                                316,
+                                755
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        218,
+                                        744,
+                                        316,
+                                        755
+                                    ],
+                                    "score": 1.0,
+                                    "content": "宝格丽酒店 | 上海, 中国",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 79
+                        }
+                    ],
+                    "index": 79,
+                    "bbox_fs": [
+                        218,
+                        744,
+                        316,
+                        755
+                    ]
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        219,
+                        758,
+                        547,
+                        796
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                219,
+                                757,
+                                376,
+                                769
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        757,
+                                        376,
+                                        769
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在酒店大堂引导住店以及外部客人。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 80,
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                218,
+                                770,
+                                547,
+                                782
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        218,
+                                        770,
+                                        547,
+                                        782
+                                    ],
+                                    "score": 1.0,
+                                    "content": "带领客人进入房间并介绍房间内部和酒店提供的服务，确保他们有舒适的入住",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 81,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                231,
+                                783,
+                                258,
+                                797
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        231,
+                                        783,
+                                        258,
+                                        797
+                                    ],
+                                    "score": 1.0,
+                                    "content": "体验。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 82,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 81,
+                    "bbox_fs": [
+                        218,
+                        757,
+                        547,
+                        797
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "2.5.4"
+}

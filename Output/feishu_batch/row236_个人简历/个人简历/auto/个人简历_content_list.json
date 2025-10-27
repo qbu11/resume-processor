@@ -1,0 +1,119 @@
+[
+    {
+        "type": "text",
+        "text": "个人简历",
+        "text_level": 1,
+        "bbox": [
+            416,
+            29,
+            584,
+            65
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "求职意向：运营、编辑",
+        "bbox": [
+            57,
+            77,
+            299,
+            99
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "基本信息",
+        "text_level": 1,
+        "bbox": [
+            92,
+            133,
+            193,
+            153
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/6203cd67167a0ec6b24f0869cce310f9f823b1488b8e3f34c79456fd577f068d.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=2>姓名</td><td rowspan=1 colspan=2>李璐瑶</td><td rowspan=1 colspan=1>年龄</td><td rowspan=1 colspan=1>25</td><td rowspan=4 colspan=1></td></tr><tr><td rowspan=1 colspan=2>民  族</td><td rowspan=1 colspan=2>汉族</td><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>团员</td></tr><tr><td rowspan=1 colspan=2>电   话</td><td rowspan=1 colspan=2>15030570915</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>唐山师范学院，本科英语</td></tr><tr><td rowspan=1 colspan=2>邮箱</td><td rowspan=1 colspan=2>Unnupolly@qq.com</td><td rowspan=1 colspan=1>住址</td><td rowspan=1 colspan=1>河北省唐山市</td></tr><tr><td rowspan=1 colspan=7>实习经历</td></tr><tr><td rowspan=1 colspan=7>2022-2023年底                           中钢国际集团有限公司                        文案策划工作内容：策划、组织、协调各类工作事件、外联活动，2，做好公司同当地政府、关系单位、社会团体等利益相关者的联系与沟通；3.撰写企业对外的各类公关稿件：4.负责领导人的日常事务以及工作日程的重大事项的时间安排工作：5.负费各部门文件的收集、检查、整理待总经理审批以及保密工作。</td></tr><tr><td rowspan=2 colspan=7>工作经历</td></tr><tr><td rowspan=1 colspan=2>工作经历</td></tr><tr><td rowspan=1 colspan=7>2024-                                         利安人寿保险公司                            保险推销员·工作内容：主要负责给保单老客户做售后服务·2、联系客户更新保单信息·3、协助客户办理理赔服务·4、通知客户参加公司的各种活动·5、为客户整理保单，分析保单详情，根据客户需求做出合理化建议</td></tr><tr><td rowspan=1 colspan=7>项目经历项目名称：保险推销方案                                                                              组员·项目描述：利安公益性保险活动·项目内容:作为其中一员，通过市场调研、网络媒体等方式代表公司与客户进行沟通、协调，完成所负责的销售指标。</td></tr></table>",
+        "bbox": [
+            57,
+            172,
+            939,
+            959
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "·项目成果：基于公益性销售活动，团队成功针对不同用户群体给予合适的保险保单。",
+        "bbox": [
+            70,
+            35,
+            736,
+            53
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "技能证书",
+        "text_level": 1,
+        "bbox": [
+            92,
+            115,
+            193,
+            135
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "·技能证书：CET-4，普通话二级。",
+        "bbox": [
+            68,
+            165,
+            347,
+            181
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "·职业技能：熟练使用Office办公软件。",
+        "bbox": [
+            68,
+            197,
+            389,
+            215
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "自我评价",
+        "text_level": 1,
+        "bbox": [
+            94,
+            272,
+            191,
+            292
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "具备良好的思维发散和创造能力，迅速适应团队的工作环境和业务流程，在实习期间能够第一时间给予团队最佳的合作方案，熟练掌握办公软件，不断提升自己的工作效率和工作质量。",
+        "bbox": [
+            65,
+            322,
+            927,
+            367
+        ],
+        "page_idx": 1
+    }
+]

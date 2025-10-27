@@ -1,0 +1,1795 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        221,
+                        36,
+                        374,
+                        65
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                219,
+                                34,
+                                375,
+                                68
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        34,
+                                        375,
+                                        68
+                                    ],
+                                    "score": 1.0,
+                                    "content": "个人求职简历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        53,
+                        75,
+                        114,
+                        92
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                74,
+                                115,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        74,
+                                        115,
+                                        94
+                                    ],
+                                    "score": 1.0,
+                                    "content": "基本信息",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 1
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        29,
+                        95,
+                        563,
+                        253
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                29,
+                                95,
+                                563,
+                                253
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        95,
+                                        563,
+                                        253
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                29,
+                                                95,
+                                                563,
+                                                253
+                                            ],
+                                            "score": 0.711,
+                                            "html": "<table><tr><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>刘健玮</td><td rowspan=1 colspan=1>出生年月</td><td rowspan=1 colspan=1>2001.05.26</td></tr><tr><td rowspan=1 colspan=1>民   族</td><td rowspan=1 colspan=1>汉</td><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>团员</td></tr><tr><td rowspan=1 colspan=1>电   话</td><td rowspan=1 colspan=1>17731589946</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>华北理工大学轻工学院</td></tr><tr><td rowspan=1 colspan=1>邮  箱</td><td rowspan=1 colspan=1>17731589946@163.com</td><td rowspan=1 colspan=1>学历</td><td rowspan=1 colspan=1>本科</td></tr><tr><td rowspan=1 colspan=1>址</td><td></td><td></td><td></td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "5d4c4381418ec2793603fbf13dbb18b287d1f3b0074d58213f9f31e00da20f47.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        95,
+                                        563,
+                                        147.66666666666666
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                },
+                                {
+                                    "bbox": [
+                                        29,
+                                        147.66666666666666,
+                                        563,
+                                        200.33333333333331
+                                    ],
+                                    "spans": [],
+                                    "index": 3
+                                },
+                                {
+                                    "bbox": [
+                                        29,
+                                        200.33333333333331,
+                                        563,
+                                        252.99999999999997
+                                    ],
+                                    "spans": [],
+                                    "index": 4
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        53,
+                        257,
+                        114,
+                        273
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                256,
+                                115,
+                                275
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        256,
+                                        115,
+                                        275
+                                    ],
+                                    "score": 1.0,
+                                    "content": "教育背景",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        279,
+                        444,
+                        293
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                279,
+                                445,
+                                294
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        279,
+                                        136,
+                                        294
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2019/09 - 2022/06",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        180,
+                                        279,
+                                        288,
+                                        294
+                                    ],
+                                    "score": 1.0,
+                                    "content": "河北工业职业技术大学",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        322,
+                                        279,
+                                        445,
+                                        294
+                                    ],
+                                    "score": 1.0,
+                                    "content": "大专 - 电子信息工程技术",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 6
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        298,
+                        83,
+                        311
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                297,
+                                85,
+                                312
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        297,
+                                        85,
+                                        312
+                                    ],
+                                    "score": 1.0,
+                                    "content": "主修课程：",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 7
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        35,
+                        315,
+                        405,
+                        330
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                316,
+                                403,
+                                329
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        316,
+                                        403,
+                                        329
+                                    ],
+                                    "score": 1.0,
+                                    "content": "单片机原理、电路分析与应用、电工技术、传感器技术、电子信息、cad 制图等",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 8
+                        }
+                    ],
+                    "index": 8
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        350,
+                        440,
+                        366
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                349,
+                                440,
+                                367
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        349,
+                                        115,
+                                        367
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022/09 - 至今",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        175,
+                                        351,
+                                        283,
+                                        366
+                                    ],
+                                    "score": 1.0,
+                                    "content": "华北理工大学轻工学院",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        317,
+                                        351,
+                                        440,
+                                        366
+                                    ],
+                                    "score": 1.0,
+                                    "content": "本科 - 计算机科学与技术",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        369,
+                        83,
+                        383
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                369,
+                                85,
+                                384
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        369,
+                                        85,
+                                        384
+                                    ],
+                                    "score": 1.0,
+                                    "content": "主修课程：",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        387,
+                        286,
+                        402
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                387,
+                                287,
+                                402
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        387,
+                                        287,
+                                        402
+                                    ],
+                                    "score": 1.0,
+                                    "content": "C 语言、java 语言、python 语言、MySQL 数据库等。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        36,
+                        407,
+                        114,
+                        424
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                407,
+                                115,
+                                426
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        407,
+                                        115,
+                                        426
+                                    ],
+                                    "score": 1.0,
+                                    "content": "工作经历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        31,
+                        447,
+                        408,
+                        554
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                449,
+                                302,
+                                462
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        449,
+                                        110,
+                                        461
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2016.9-2019.6",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        119,
+                                        449,
+                                        302,
+                                        462
+                                    ],
+                                    "score": 1.0,
+                                    "content": "高中担任学生会长，组织多场集体活动",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                467,
+                                271,
+                                480
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        467,
+                                        109,
+                                        479
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2019.9-2021.6",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        121,
+                                        467,
+                                        271,
+                                        480
+                                    ],
+                                    "score": 1.0,
+                                    "content": "河北工业职业技术大学带过军训",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                485,
+                                292,
+                                498
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        485,
+                                        109,
+                                        498
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2019.9-2021.6",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        121,
+                                        485,
+                                        292,
+                                        498
+                                    ],
+                                    "score": 1.0,
+                                    "content": "参加北京达内教育的培训，取得证书",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                502,
+                                218,
+                                516
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        502,
+                                        109,
+                                        516
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2020.6-2020.9",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        121,
+                                        503,
+                                        218,
+                                        515
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在天津担任后勤管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                521,
+                                408,
+                                534
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        521,
+                                        108,
+                                        534
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2021.6-2022.1",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        121,
+                                        521,
+                                        408,
+                                        534
+                                    ],
+                                    "score": 1.0,
+                                    "content": "石家庄柏研电子科技有限责任公司，细菌检测器的项目负责人",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                538,
+                                280,
+                                552
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        538,
+                                        97,
+                                        552
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2024.2-至今",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        119,
+                                        539,
+                                        280,
+                                        552
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在明阳职业技术学院担任物理老师",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        }
+                    ],
+                    "index": 15.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        53,
+                        576,
+                        114,
+                        593
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                575,
+                                115,
+                                595
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        575,
+                                        115,
+                                        595
+                                    ],
+                                    "score": 1.0,
+                                    "content": "自我评价",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19
+                        }
+                    ],
+                    "index": 19
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        615,
+                        562,
+                        668
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                617,
+                                560,
+                                630
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        617,
+                                        560,
+                                        630
+                                    ],
+                                    "score": 1.0,
+                                    "content": "活动经验丰富，学校保卫队期间成功组织多次活动，有较强的协调和管理能力。熟练应用计算机办公，理论基",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                636,
+                                555,
+                                648
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        636,
+                                        555,
+                                        648
+                                    ],
+                                    "score": 1.0,
+                                    "content": "础扎实并且实际动手能力强。能够快速接受新知识，并且短时间内上手，能迅速适应环境。爱好广泛，性格开朗，",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                653,
+                                208,
+                                666
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        653,
+                                        208,
+                                        666
+                                    ],
+                                    "score": 1.0,
+                                    "content": "待人真诚热情，热爱国家，心细祖国。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        }
+                    ],
+                    "index": 21
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        55,
+                        690,
+                        114,
+                        708
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                690,
+                                114,
+                                708
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        690,
+                                        114,
+                                        708
+                                    ],
+                                    "score": 1.0,
+                                    "content": "所获证书",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23
+                        }
+                    ],
+                    "index": 23
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        730,
+                        487,
+                        747
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                731,
+                                486,
+                                744
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        731,
+                                        486,
+                                        744
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Ui设计师、PS 平面设计师、数据库管理证、云计算技术证、机动车C1驾驶证、普通话考试证书。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 24
+                        }
+                    ],
+                    "index": 24
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        35,
+                        258,
+                        49,
+                        272
+                    ],
+                    "lines": []
+                }
+            ],
+            "para_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        221,
+                        36,
+                        374,
+                        65
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                219,
+                                34,
+                                375,
+                                68
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        219,
+                                        34,
+                                        375,
+                                        68
+                                    ],
+                                    "score": 1.0,
+                                    "content": "个人求职简历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        53,
+                        75,
+                        114,
+                        92
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                74,
+                                115,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        74,
+                                        115,
+                                        94
+                                    ],
+                                    "score": 1.0,
+                                    "content": "基本信息",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 1
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        29,
+                        95,
+                        563,
+                        253
+                    ],
+                    "blocks": [
+                        {
+                            "type": "table_body",
+                            "bbox": [
+                                29,
+                                95,
+                                563,
+                                253
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        95,
+                                        563,
+                                        253
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                29,
+                                                95,
+                                                563,
+                                                253
+                                            ],
+                                            "score": 0.711,
+                                            "html": "<table><tr><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>刘健玮</td><td rowspan=1 colspan=1>出生年月</td><td rowspan=1 colspan=1>2001.05.26</td></tr><tr><td rowspan=1 colspan=1>民   族</td><td rowspan=1 colspan=1>汉</td><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>团员</td></tr><tr><td rowspan=1 colspan=1>电   话</td><td rowspan=1 colspan=1>17731589946</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>华北理工大学轻工学院</td></tr><tr><td rowspan=1 colspan=1>邮  箱</td><td rowspan=1 colspan=1>17731589946@163.com</td><td rowspan=1 colspan=1>学历</td><td rowspan=1 colspan=1>本科</td></tr><tr><td rowspan=1 colspan=1>址</td><td></td><td></td><td></td></tr></table>",
+                                            "type": "table",
+                                            "image_path": "5d4c4381418ec2793603fbf13dbb18b287d1f3b0074d58213f9f31e00da20f47.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        95,
+                                        563,
+                                        147.66666666666666
+                                    ],
+                                    "spans": [],
+                                    "index": 2
+                                },
+                                {
+                                    "bbox": [
+                                        29,
+                                        147.66666666666666,
+                                        563,
+                                        200.33333333333331
+                                    ],
+                                    "spans": [],
+                                    "index": 3
+                                },
+                                {
+                                    "bbox": [
+                                        29,
+                                        200.33333333333331,
+                                        563,
+                                        252.99999999999997
+                                    ],
+                                    "spans": [],
+                                    "index": 4
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        53,
+                        257,
+                        114,
+                        273
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                256,
+                                115,
+                                275
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        256,
+                                        115,
+                                        275
+                                    ],
+                                    "score": 1.0,
+                                    "content": "教育背景",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        279,
+                        444,
+                        293
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                279,
+                                445,
+                                294
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        279,
+                                        136,
+                                        294
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2019/09 - 2022/06",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        180,
+                                        279,
+                                        288,
+                                        294
+                                    ],
+                                    "score": 1.0,
+                                    "content": "河北工业职业技术大学",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        322,
+                                        279,
+                                        445,
+                                        294
+                                    ],
+                                    "score": 1.0,
+                                    "content": "大专 - 电子信息工程技术",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 6
+                        }
+                    ],
+                    "index": 6,
+                    "bbox_fs": [
+                        35,
+                        279,
+                        445,
+                        294
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        298,
+                        83,
+                        311
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                297,
+                                85,
+                                312
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        297,
+                                        85,
+                                        312
+                                    ],
+                                    "score": 1.0,
+                                    "content": "主修课程：",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 7
+                        }
+                    ],
+                    "index": 7,
+                    "bbox_fs": [
+                        34,
+                        297,
+                        85,
+                        312
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        35,
+                        315,
+                        405,
+                        330
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                316,
+                                403,
+                                329
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        316,
+                                        403,
+                                        329
+                                    ],
+                                    "score": 1.0,
+                                    "content": "单片机原理、电路分析与应用、电工技术、传感器技术、电子信息、cad 制图等",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 8
+                        }
+                    ],
+                    "index": 8,
+                    "bbox_fs": [
+                        35,
+                        316,
+                        403,
+                        329
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        350,
+                        440,
+                        366
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                349,
+                                440,
+                                367
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        349,
+                                        115,
+                                        367
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022/09 - 至今",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        175,
+                                        351,
+                                        283,
+                                        366
+                                    ],
+                                    "score": 1.0,
+                                    "content": "华北理工大学轻工学院",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        317,
+                                        351,
+                                        440,
+                                        366
+                                    ],
+                                    "score": 1.0,
+                                    "content": "本科 - 计算机科学与技术",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9,
+                    "bbox_fs": [
+                        34,
+                        349,
+                        440,
+                        367
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        369,
+                        83,
+                        383
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                369,
+                                85,
+                                384
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        369,
+                                        85,
+                                        384
+                                    ],
+                                    "score": 1.0,
+                                    "content": "主修课程：",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 10,
+                    "bbox_fs": [
+                        34,
+                        369,
+                        85,
+                        384
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        387,
+                        286,
+                        402
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                387,
+                                287,
+                                402
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        387,
+                                        287,
+                                        402
+                                    ],
+                                    "score": 1.0,
+                                    "content": "C 语言、java 语言、python 语言、MySQL 数据库等。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11,
+                    "bbox_fs": [
+                        34,
+                        387,
+                        287,
+                        402
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        36,
+                        407,
+                        114,
+                        424
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                407,
+                                115,
+                                426
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        407,
+                                        115,
+                                        426
+                                    ],
+                                    "score": 1.0,
+                                    "content": "工作经历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "type": "index",
+                    "bbox": [
+                        31,
+                        447,
+                        408,
+                        554
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                449,
+                                302,
+                                462
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        449,
+                                        110,
+                                        461
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2016.9-2019.6",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        119,
+                                        449,
+                                        302,
+                                        462
+                                    ],
+                                    "score": 1.0,
+                                    "content": "高中担任学生会长，组织多场集体活动",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                467,
+                                271,
+                                480
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        467,
+                                        109,
+                                        479
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2019.9-2021.6",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        121,
+                                        467,
+                                        271,
+                                        480
+                                    ],
+                                    "score": 1.0,
+                                    "content": "河北工业职业技术大学带过军训",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                485,
+                                292,
+                                498
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        485,
+                                        109,
+                                        498
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2019.9-2021.6",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        121,
+                                        485,
+                                        292,
+                                        498
+                                    ],
+                                    "score": 1.0,
+                                    "content": "参加北京达内教育的培训，取得证书",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                502,
+                                218,
+                                516
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        502,
+                                        109,
+                                        516
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2020.6-2020.9",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        121,
+                                        503,
+                                        218,
+                                        515
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在天津担任后勤管理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                521,
+                                408,
+                                534
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        521,
+                                        108,
+                                        534
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2021.6-2022.1",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        121,
+                                        521,
+                                        408,
+                                        534
+                                    ],
+                                    "score": 1.0,
+                                    "content": "石家庄柏研电子科技有限责任公司，细菌检测器的项目负责人",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                538,
+                                280,
+                                552
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        538,
+                                        97,
+                                        552
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2024.2-至今",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        119,
+                                        539,
+                                        280,
+                                        552
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在明阳职业技术学院担任物理老师",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18,
+                            "is_list_start_line": true
+                        }
+                    ],
+                    "index": 15.5,
+                    "bbox_fs": [
+                        34,
+                        449,
+                        408,
+                        552
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        53,
+                        576,
+                        114,
+                        593
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                575,
+                                115,
+                                595
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        575,
+                                        115,
+                                        595
+                                    ],
+                                    "score": 1.0,
+                                    "content": "自我评价",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19
+                        }
+                    ],
+                    "index": 19
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        615,
+                        562,
+                        668
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                617,
+                                560,
+                                630
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        617,
+                                        560,
+                                        630
+                                    ],
+                                    "score": 1.0,
+                                    "content": "活动经验丰富，学校保卫队期间成功组织多次活动，有较强的协调和管理能力。熟练应用计算机办公，理论基",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                636,
+                                555,
+                                648
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        636,
+                                        555,
+                                        648
+                                    ],
+                                    "score": 1.0,
+                                    "content": "础扎实并且实际动手能力强。能够快速接受新知识，并且短时间内上手，能迅速适应环境。爱好广泛，性格开朗，",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                653,
+                                208,
+                                666
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        653,
+                                        208,
+                                        666
+                                    ],
+                                    "score": 1.0,
+                                    "content": "待人真诚热情，热爱国家，心细祖国。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        }
+                    ],
+                    "index": 21,
+                    "bbox_fs": [
+                        34,
+                        617,
+                        560,
+                        666
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        55,
+                        690,
+                        114,
+                        708
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                690,
+                                114,
+                                708
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        690,
+                                        114,
+                                        708
+                                    ],
+                                    "score": 1.0,
+                                    "content": "所获证书",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23
+                        }
+                    ],
+                    "index": 23
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        730,
+                        487,
+                        747
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                731,
+                                486,
+                                744
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        731,
+                                        486,
+                                        744
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Ui设计师、PS 平面设计师、数据库管理证、云计算技术证、机动车C1驾驶证、普通话考试证书。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 24
+                        }
+                    ],
+                    "index": 24,
+                    "bbox_fs": [
+                        34,
+                        731,
+                        486,
+                        744
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "2.5.4"
+}

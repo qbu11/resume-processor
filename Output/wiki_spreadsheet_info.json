@@ -1,0 +1,29 @@
+{
+  "wiki_url": "https://u6lb91ymjl.feishu.cn/wiki/IrCrwHYkpioSSOkhCvpcVvt6n0f",
+  "wiki_token": "IrCrwHYkpioSSOkhCvpcVvt6n0f",
+  "spreadsheet_token": "ZvYissq5khBkkStwMzrcBrj3nde",
+  "meta_info": {
+    "code": 0,
+    "data": {
+      "properties": {
+        "ownerUser": 7055916815280701444,
+        "revision": 4,
+        "sheetCount": 1,
+        "title": "内推 副本"
+      },
+      "sheets": [
+        {
+          "columnCount": 20,
+          "frozenColCount": 0,
+          "frozenRowCount": 1,
+          "index": 0,
+          "rowCount": 632,
+          "sheetId": "ppyDFs",
+          "title": "Sheet3"
+        }
+      ],
+      "spreadsheetToken": "ZvYissq5khBkkStwMzrcBrj3nde"
+    },
+    "msg": "success"
+  }
+}

@@ -1,0 +1,312 @@
+[
+    {
+        "type": "text",
+        "text": "黄 凯宏",
+        "text_level": 1,
+        "bbox": [
+            198,
+            47,
+            295,
+            71
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/e6e052f46ec14b92a53fb7366abbf1d957e564b1937c9d5aa37cfc227f7256fb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            77,
+            47,
+            164,
+            121
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            107,
+            130,
+            206,
+            151
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Ġ 2022.09–2025.07 | 汕头大学工学院 | 机电系 | 机械工程",
+        "bbox": [
+            85,
+            161,
+            326,
+            196
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Ġ 2018.09–2022.07 | 汕头大学",
+        "text_level": 1,
+        "bbox": [
+            515,
+            161,
+            756,
+            177
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工学院|机电系|智能制造工程",
+        "bbox": [
+            532,
+            179,
+            763,
+            195
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业技能",
+        "text_level": 1,
+        "bbox": [
+            109,
+            218,
+            208,
+            239
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\blacktriangleright$ 熟悉 $\\mathrm { C } / \\mathrm { C } + +$ ，熟练使用C的指针应用及内存管理， $\\mathrm { C } { + + }$ 的封装继承多态，STL常用容器， $\\mathrm { C } { + } { + } 1 1$ 常用特性$\\blacktriangleright$ 熟悉 Linux 开发环境，了解网络编程，IO 多路复用，epoll 等等$\\blacktriangleright$ 了解计算机基础常见知识，比如进程、线程、死锁等，了解计算网络常见协议，如TCP/UDP、IP等$\\blacktriangleright$ 熟悉常用的数据结构(链表、栈、队列、二叉树等)，熟练使用排序，贪心，动态规划等算法$\\blacktriangleright$ 了解软件测试基础理论，如黑盒和白盒测试方法: 了解Linux环境下的常用命令及vim编辑器的使用",
+        "bbox": [
+            84,
+            247,
+            890,
+            335
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Ĳ 个人项目",
+        "text_level": 1,
+        "bbox": [
+            70,
+            347,
+            205,
+            367
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "基于 RISC-V 指令集架构的操作系统内核 (https://github.com/kevin346-sc/xv6-2021)",
+        "text_level": 1,
+        "bbox": [
+            267,
+            375,
+            927,
+            392
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目描述：本项目以基于RISC-V指令集架构的xv6操作系统为基础，对其系统调用、内存管理、进程管理、文件系统、中断等模块进行扩展与优化",
+        "bbox": [
+            68,
+            400,
+            926,
+            435
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "： Ġ 理解xv6系统调用过程，增加新的系统调用;$\\gtrdot$ 理解xv6虚拟内存机制，探索页表机制并修改，简化用户空间和内核空间之间传递数据的流程；$\\gtrdot$ 理解xv6内中断处理流程，基于内中断机制实现alarm系统调用;$\\gtrdot$ 利用缺页故障，在xv6上实现内存页面的懒分配和写时复制;$\\gtrdot$ 理解xv6进程调度和上下文切换过程，以此为参照在用户态实现协程;$\\gtrdot$ 更改数据结构和锁策略，降低内存空闲页分配与释放、磁盘块缓存块的使用过程中的锁争用:$\\gtrdot$ 理解并修改xv6的文件系统，使单个文件的大小限制由268KB改进为65803KB;实现软链接;$\\gtrdot$ 在xv6上实现内存映射文件，将文件映射到内存中，减少访问磁盘的次数",
+        "bbox": [
+            144,
+            438,
+            887,
+            579
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人收获：对于操作系统的整体封装和功能实现有了深入的了解",
+        "bbox": [
+            68,
+            583,
+            546,
+            599
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "基于连续数字病理切片的三维重建",
+        "text_level": 1,
+        "bbox": [
+            675,
+            633,
+            931,
+            649
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目描述：本项目通过300张数十亿像素的WSI，经由配准、分割、插值等步骤，重建出肝脏的微血管网络，对疾病的辅助诊断有重要帮助",
+        "bbox": [
+            65,
+            657,
+            929,
+            690
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主要工作： $\\gtrdot$ 配准：将切片统一对齐并堆叠，寻找出具有普遍性的ROI进行三维重建；$\\gtrdot$ 分割：通过基于数学形态学的分割算法单独分割出完整的血管结构，并对血管非闭合结构进行补偿；$\\gtrdot$ 插值：通过基于光流的切片插值算法以及cyclegan模型，使得Z向分辨率从 $7 \\mu \\mathrm { m } /$ 像素增加到 $1 \\mu \\mathrm { m } /$ 像素；$\\gtrdot$ 三维重建：通过3D Slicer对切片进行最终模型的重建和优化",
+        "bbox": [
+            75,
+            695,
+            932,
+            782
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人收获：对于图像分割和插值等处理有更深刻的理解，对于三维重建的流程有完整的认识",
+        "bbox": [
+            63,
+            785,
+            744,
+            802
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "手写 TCP 协议 (https://github.com/kevin346-sc/TCPimplement) ",
+        "text_level": 1,
+        "bbox": [
+            410,
+            835,
+            931,
+            852
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "项目描述：本项目从0实现了一个TCP协议，实现多个可靠性传输模块，保证数据完整可靠传输（斯坦福大学计算机网络大作业 CS144）",
+        "bbox": [
+            65,
+            859,
+            931,
+            894
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主要工作： Ġ 字节流（byteStream）：实现对传说数据的读写功能，并实现流量控制功能；$\\gtrdot$ 流重组器（StreamReassembler）：在数据传输故此很重对各类错误状态进行回正，如数据段乱序、丢失、交叉重叠等，最终使其恢复至正确顺序；Ġ TCP接收器（TCPReceiver）：将接收到的数据送入流重组器中进行处理之后再传入字节流中，同时给发送方返回确认号（ack）和窗口大小（window size）实现对流量的控制；Ġ TCP发送器（TCPSender）：针对TCP的超时重传机制实现了重传定时器，对传输信息进行加工合成TCP段用于发送；$\\gtrdot$ TCP连接器（TCPConnection）：将接收器和发送器进一步封装以实现完整的数据收发功能",
+        "bbox": [
+            72,
+            48,
+            932,
+            190
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "个人收获：对于TCP为了实现可靠性传输的而实现的各个功能有了更加清晰深刻的认识",
+        "bbox": [
+            63,
+            193,
+            717,
+            210
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "ˣ 荣誉奖项 ",
+        "text_level": 1,
+        "bbox": [
+            75,
+            247,
+            208,
+            267
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$\\blacktriangleright$ 研究生学业奖学金二等奖 2024  \n$\\blacktriangleright$ 第15届蓝桥杯大赛软件类研究生组省级三等奖 2024  \n$\\blacktriangleright$ 研究生学业奖学金一等奖 2023  \n$\\blacktriangleright$ 研究生学业奖学金二等奖 2022  \n$\\blacktriangleright$ 省级大学生创新创业训练计划项目 2021",
+        "bbox": [
+            84,
+            274,
+            931,
+            363
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Ð 个人评价 ",
+        "text_level": 1,
+        "bbox": [
+            70,
+            375,
+            206,
+            395
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$\\blacktriangleright$ 基础知识扎实，能够将理论知识应用在实际应用中，不断追求新的知识，热爱学习新知识$\\blacktriangleright$ 有较强的信息检索能力，擅长坚决疑难杂症，通过Github/StackOverflow等国外论坛/文档解决技术问题$\\blacktriangleright$ 对待问题具有认真求索的精神，能够在短时间内理解并解决问题，同时严格要求自己规范性的书写代码",
+        "bbox": [
+            85,
+            404,
+            882,
+            456
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "校园经历",
+        "text_level": 1,
+        "bbox": [
+            105,
+            468,
+            206,
+            488
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$\\blacktriangleright$ 多次参加公益、志愿活动，如“光明行动”眼科知识科普与传播、学生代表大会志愿活动、校园参观志愿服务、“扫楼除尘”清洁活动等，具有奉献精神 2018-2024$\\blacktriangleright$ 获得校运动会男子 $4 \\mathbf { x } 4 0 0$ 米接力第六名 2019$\\blacktriangleright$ 担任排球协会副会长，组织策划院际杯、新生杯等比赛，以及编写对比赛总结的推文宣传工作，负责日常带队训练，多次获得团体赛第一名 2019-2021$\\blacktriangleright$ 担任研究生学生会副部长，策划文献综述大赛，不定期举办学术讲座等活动 2022-2023",
+        "bbox": [
+            84,
+            497,
+            932,
+            602
+        ],
+        "page_idx": 1
+    }
+]

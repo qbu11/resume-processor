@@ -1,0 +1,19 @@
+{
+  "migration_time": "2025-10-24 17:16:07",
+  "source": {
+    "spreadsheet_token": "ZvYissq5khBkkStwMzrcBrj3nde",
+    "sheet_id": "ppyDFs",
+    "total_rows": 539
+  },
+  "target": {
+    "app_token": "UxY8byQnGaufHusM87pcgmZ2nmb",
+    "table_id": "tbl1peqv1uGZyayI",
+    "url": "https://u6lb91ymjl.feishu.cn/base/UxY8byQnGaufHusM87pcgmZ2nmb?table=tbl1peqv1uGZyayI"
+  },
+  "result": {
+    "success_count": 539,
+    "error_count": 0,
+    "success_rate": "100.00%"
+  },
+  "errors": []
+}

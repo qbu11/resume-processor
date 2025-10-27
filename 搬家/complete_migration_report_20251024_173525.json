@@ -1,0 +1,9 @@
+{
+  "migration_time": "2025-10-24 17:35:25",
+  "statistics": {
+    "total_rows": 539,
+    "success_count": 539,
+    "error_count": 0,
+    "success_rate": "100.0%"
+  }
+}

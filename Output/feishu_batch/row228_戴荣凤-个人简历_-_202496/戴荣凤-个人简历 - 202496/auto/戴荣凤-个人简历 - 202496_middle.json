@@ -1,0 +1,4957 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        43,
+                        103,
+                        94,
+                        119
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                41,
+                                101,
+                                96,
+                                121
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        101,
+                                        96,
+                                        121
+                                    ],
+                                    "score": 1.0,
+                                    "content": "基本信息",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        55,
+                        128,
+                        237,
+                        208
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                129,
+                                140,
+                                147
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        129,
+                                        71,
+                                        147
+                                    ],
+                                    "score": 1.0,
+                                    "content": "姓",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        85,
+                                        130,
+                                        140,
+                                        145
+                                    ],
+                                    "score": 1.0,
+                                    "content": "名：戴荣凤",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "bbox": [
+                                56,
+                                151,
+                                150,
+                                168
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        151,
+                                        70,
+                                        168
+                                    ],
+                                    "score": 1.0,
+                                    "content": "籍",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        86,
+                                        151,
+                                        150,
+                                        167
+                                    ],
+                                    "score": 1.0,
+                                    "content": "贯：山东济南",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 3
+                        },
+                        {
+                            "bbox": [
+                                56,
+                                173,
+                                175,
+                                189
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        173,
+                                        70,
+                                        189
+                                    ],
+                                    "score": 1.0,
+                                    "content": "电",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        85,
+                                        173,
+                                        175,
+                                        187
+                                    ],
+                                    "score": 1.0,
+                                    "content": "话：17865818022",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        },
+                        {
+                            "bbox": [
+                                56,
+                                194,
+                                237,
+                                210
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        194,
+                                        70,
+                                        209
+                                    ],
+                                    "score": 1.0,
+                                    "content": "邮",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        85,
+                                        194,
+                                        237,
+                                        210
+                                    ],
+                                    "score": 1.0,
+                                    "content": "箱：rongfengdai123@163.com",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 8
+                        }
+                    ],
+                    "index": 4.0
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        281,
+                        129,
+                        426,
+                        209
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                282,
+                                132,
+                                391,
+                                146
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        282,
+                                        132,
+                                        391,
+                                        146
+                                    ],
+                                    "score": 1.0,
+                                    "content": "出生年月：1998 年 1 月",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        },
+                        {
+                            "bbox": [
+                                281,
+                                153,
+                                374,
+                                168
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        281,
+                                        153,
+                                        374,
+                                        168
+                                    ],
+                                    "score": 1.0,
+                                    "content": "政治面貌：共青团员",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 4
+                        },
+                        {
+                            "bbox": [
+                                281,
+                                174,
+                                356,
+                                191
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        281,
+                                        174,
+                                        295,
+                                        191
+                                    ],
+                                    "score": 1.0,
+                                    "content": "专",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        311,
+                                        174,
+                                        356,
+                                        190
+                                    ],
+                                    "score": 1.0,
+                                    "content": "业：畜牧",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 6
+                        },
+                        {
+                            "bbox": [
+                                282,
+                                196,
+                                425,
+                                210
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        282,
+                                        196,
+                                        295,
+                                        210
+                                    ],
+                                    "score": 1.0,
+                                    "content": "方",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        311,
+                                        196,
+                                        425,
+                                        209
+                                    ],
+                                    "score": 1.0,
+                                    "content": "向：动物遗传育种与繁殖",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 5.0
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        463,
+                        126,
+                        538,
+                        222
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                463,
+                                126,
+                                538,
+                                222
+                            ],
+                            "group_id": 3,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        463,
+                                        126,
+                                        538,
+                                        222
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                463,
+                                                126,
+                                                538,
+                                                222
+                                            ],
+                                            "score": 0.943,
+                                            "type": "image",
+                                            "image_path": "04ec4691561ad31049b1821390a6423eb0765d1f60506b8520a68f66fa094f5d.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        463,
+                                        126,
+                                        538,
+                                        222
+                                    ],
+                                    "spans": [],
+                                    "index": 7
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        43,
+                        222,
+                        94,
+                        237
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                220,
+                                96,
+                                238
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        220,
+                                        96,
+                                        238
+                                    ],
+                                    "score": 1.0,
+                                    "content": "教育背景",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        56,
+                        252,
+                        131,
+                        264
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                252,
+                                131,
+                                264
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        252,
+                                        131,
+                                        264
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2020.9-2023.6",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        52,
+                        257,
+                        437,
+                        339
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                272,
+                                436,
+                                289
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        273,
+                                        130,
+                                        288
+                                    ],
+                                    "score": 1.0,
+                                    "content": "中国农业科学院",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        152,
+                                        273,
+                                        254,
+                                        287
+                                    ],
+                                    "score": 1.0,
+                                    "content": "兰州畜牧与兽药研究所",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        322,
+                                        273,
+                                        365,
+                                        287
+                                    ],
+                                    "score": 1.0,
+                                    "content": "畜牧专业",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        410,
+                                        272,
+                                        436,
+                                        289
+                                    ],
+                                    "score": 1.0,
+                                    "content": "硕士",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                302,
+                                132,
+                                316
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        302,
+                                        132,
+                                        316
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2015.9-2019.6",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        },
+                        {
+                            "bbox": [
+                                56,
+                                322,
+                                436,
+                                340
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        323,
+                                        100,
+                                        339
+                                    ],
+                                    "score": 1.0,
+                                    "content": "聊城大学",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        152,
+                                        324,
+                                        298,
+                                        338
+                                    ],
+                                    "score": 1.0,
+                                    "content": "农学与农业工程学院（原农学院）",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        321,
+                                        323,
+                                        384,
+                                        337
+                                    ],
+                                    "score": 1.0,
+                                    "content": "动物科学专业",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        410,
+                                        322,
+                                        436,
+                                        340
+                                    ],
+                                    "score": 1.0,
+                                    "content": "学士",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14
+                        }
+                    ],
+                    "index": 13
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        44,
+                        348,
+                        94,
+                        363
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                345,
+                                97,
+                                365
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        345,
+                                        97,
+                                        365
+                                    ],
+                                    "score": 1.0,
+                                    "content": "发表论文",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        }
+                    ],
+                    "index": 15
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        48,
+                        377,
+                        554,
+                        766
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                379,
+                                550,
+                                392
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        379,
+                                        550,
+                                        392
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1. 戴荣凤，黄纯，扎老，路建卫，唐月琴，梁春年. 牦牛 FABP3 基因克隆及组织表达谱分析[J]. 西北农林科技大学学报(自",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16
+                        },
+                        {
+                            "bbox": [
+                                76,
+                                398,
+                                179,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        398,
+                                        179,
+                                        410
+                                    ],
+                                    "score": 1.0,
+                                    "content": "然科学版),2024,(01):1-8.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                416,
+                                550,
+                                430
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        416,
+                                        66,
+                                        429
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        416,
+                                        172,
+                                        430
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Dai R, Huang C, Wu",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        172,
+                                        416,
+                                        183,
+                                        428
+                                    ],
+                                    "score": 0.6,
+                                    "content": "\\mathsf { X } ,",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        183,
+                                        416,
+                                        550,
+                                        430
+                                    ],
+                                    "score": 1.0,
+                                    "content": "et al. Copy number variation (CNV) of the AHR gene in the Ashidan yak and its",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        },
+                        {
+                            "bbox": [
+                                76,
+                                434,
+                                432,
+                                448
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        435,
+                                        385,
+                                        448
+                                    ],
+                                    "score": 1.0,
+                                    "content": "association with growth traits [J]. Gene. 2022, 826:146454. (中科院三区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        385,
+                                        434,
+                                        426,
+                                        446
+                                    ],
+                                    "score": 0.75,
+                                    "content": "\\vert \\mathsf { F } { = } 3 . 9 1 3",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        427,
+                                        435,
+                                        432,
+                                        448
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                451,
+                                551,
+                                469
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        453,
+                                        66,
+                                        466
+                                    ],
+                                    "score": 1.0,
+                                    "content": "3.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        74,
+                                        451,
+                                        551,
+                                        469
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Dai R, Ma X, Dingkao R, et al. Effects of dietary crude protein levels in the concentrate supplement after grazing",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                472,
+                                551,
+                                485
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        472,
+                                        551,
+                                        485
+                                    ],
+                                    "score": 1.0,
+                                    "content": "on rumen microbiota and metabolites by using metagenomics and metabolomics in Jersey-yak [J]. Frontiers",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                490,
+                                321,
+                                504
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        490,
+                                        286,
+                                        504
+                                    ],
+                                    "score": 1.0,
+                                    "content": "in Microbiology. 2023, 14:1124917. (中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        286,
+                                        491,
+                                        316,
+                                        502
+                                    ],
+                                    "score": 0.79,
+                                    "content": "1 5 { = } 5 . 2",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        317,
+                                        490,
+                                        321,
+                                        504
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                511,
+                                551,
+                                524
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        511,
+                                        66,
+                                        523
+                                    ],
+                                    "score": 1.0,
+                                    "content": "4.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        511,
+                                        174,
+                                        524
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Dai R, Huang C, Ma",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        174,
+                                        511,
+                                        185,
+                                        522
+                                    ],
+                                    "score": 0.61,
+                                    "content": "\\mathsf { X } ,",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        186,
+                                        511,
+                                        551,
+                                        524
+                                    ],
+                                    "score": 1.0,
+                                    "content": "et al. Metagenomics and Metabolome Reveal the Effects of Varieties and Host",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                528,
+                                479,
+                                543
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        528,
+                                        479,
+                                        543
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Inheritance on Microbial Community Composition and Metabolism. (Preparing to contribute)",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 24
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                547,
+                                551,
+                                562
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        548,
+                                        66,
+                                        560
+                                    ],
+                                    "score": 1.0,
+                                    "content": "5.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        74,
+                                        547,
+                                        169,
+                                        562
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Huang C, Feng F, Dai",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        170,
+                                        548,
+                                        180,
+                                        560
+                                    ],
+                                    "score": 0.54,
+                                    "content": "\\scriptstyle \\mathsf { R } _ { \\prime }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        180,
+                                        547,
+                                        551,
+                                        562
+                                    ],
+                                    "score": 1.0,
+                                    "content": "et al. Whole-transcriptome analysis of longissimus dorsi muscle in cattle-yaks reveals",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 25
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                566,
+                                551,
+                                581
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        566,
+                                        551,
+                                        581
+                                    ],
+                                    "score": 1.0,
+                                    "content": "the regulatory functions of ADAMTS6 gene in myoblasts [J]. International journal of biological macromolecules.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 26
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                584,
+                                320,
+                                599
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        584,
+                                        285,
+                                        599
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Published online February 9, 2024. (中科院一区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        285,
+                                        586,
+                                        315,
+                                        597
+                                    ],
+                                    "score": 0.79,
+                                    "content": "1 5 { = } 8 . 2",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        316,
+                                        584,
+                                        320,
+                                        599
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 27
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                602,
+                                551,
+                                617
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        603,
+                                        66,
+                                        615
+                                    ],
+                                    "score": 1.0,
+                                    "content": "6.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        602,
+                                        140,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Huang C, Dai",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        140,
+                                        603,
+                                        150,
+                                        614
+                                    ],
+                                    "score": 0.49,
+                                    "content": "\\scriptstyle \\mathsf { R } _ { \\prime }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        151,
+                                        602,
+                                        181,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Meng",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        181,
+                                        603,
+                                        192,
+                                        614
+                                    ],
+                                    "score": 0.6,
+                                    "content": "\\mathsf { G } ,",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        192,
+                                        602,
+                                        506,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "et al. Transcriptome-Wide Study of mRNAs and lncRNAs Modified by",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        506,
+                                        603,
+                                        527,
+                                        614
+                                    ],
+                                    "score": 0.79,
+                                    "content": "\\mathsf { m } ^ { 6 } \\mathsf { A }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        527,
+                                        602,
+                                        551,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "RNA",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 28
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                620,
+                                509,
+                                635
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        620,
+                                        509,
+                                        635
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Methylation in the Longissimus Dorsi Muscle Development of Cattle-Yak [J]. Cells. 2022;11(22):3654.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 29
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                639,
+                                169,
+                                652
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        639,
+                                        133,
+                                        652
+                                    ],
+                                    "score": 1.0,
+                                    "content": "(中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        133,
+                                        640,
+                                        164,
+                                        651
+                                    ],
+                                    "score": 0.8,
+                                    "content": "1 F { = } 6 . 0",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        164,
+                                        640,
+                                        169,
+                                        652
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 30
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                656,
+                                552,
+                                673
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        658,
+                                        66,
+                                        671
+                                    ],
+                                    "score": 1.0,
+                                    "content": "7.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        74,
+                                        656,
+                                        552,
+                                        673
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Yang G, Zhang J, Dai R, et al. Comparative Study on Nutritional Characteristics and Volatile Flavor Substances",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 31
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                675,
+                                478,
+                                690
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        675,
+                                        442,
+                                        690
+                                    ],
+                                    "score": 1.0,
+                                    "content": "of Yak Milk in Different Regions of Gannan [J]. Foods. 2023;12(11):2172. (中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        443,
+                                        677,
+                                        473,
+                                        688
+                                    ],
+                                    "score": 0.79,
+                                    "content": "1 5 { = } 5 . 2",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        473,
+                                        675,
+                                        478,
+                                        690
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 32
+                        },
+                        {
+                            "bbox": [
+                                53,
+                                696,
+                                551,
+                                708
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        696,
+                                        66,
+                                        708
+                                    ],
+                                    "score": 1.0,
+                                    "content": "8.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        696,
+                                        551,
+                                        708
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Liu M, Huang C, Dai R, et al. Copy Number Variations in the MICALL2 and MOGAT2 Genes Are Associated with",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 33
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                713,
+                                446,
+                                726
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        714,
+                                        411,
+                                        726
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Ashidan Yak Growth Traits [J]. Animals (Basel). 2022;12(20):2779. (中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        411,
+                                        713,
+                                        441,
+                                        725
+                                    ],
+                                    "score": 0.81,
+                                    "content": "1 F = 3 . 0",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        442,
+                                        714,
+                                        446,
+                                        726
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 34
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                733,
+                                551,
+                                745
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        733,
+                                        66,
+                                        745
+                                    ],
+                                    "score": 1.0,
+                                    "content": "9.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        733,
+                                        551,
+                                        745
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Yang G, Dai R, Ma X, et al. Proteomic Analysis Reveals the Effects of Different Dietary Protein Levels on Growth",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 35
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                750,
+                                460,
+                                764
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        750,
+                                        424,
+                                        764
+                                    ],
+                                    "score": 1.0,
+                                    "content": "and Development of Jersey-Yak [J]. Animals (Basel). 2024;14(3):406. (中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        424,
+                                        750,
+                                        455,
+                                        762
+                                    ],
+                                    "score": 0.77,
+                                    "content": "1 F = 3 . 0",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        455,
+                                        750,
+                                        460,
+                                        764
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 36
+                        }
+                    ],
+                    "index": 26
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        452,
+                        29,
+                        549,
+                        56
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                455,
+                                32,
+                                545,
+                                55
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        455,
+                                        33,
+                                        491,
+                                        55
+                                    ],
+                                    "score": 0.0,
+                                    "content": "",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        487,
+                                        33,
+                                        512,
+                                        53
+                                    ],
+                                    "score": 0.0,
+                                    "content": "",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        523,
+                                        32,
+                                        545,
+                                        55
+                                    ],
+                                    "score": 0.0,
+                                    "content": "",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        288,
+                        790,
+                        312,
+                        801
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                286,
+                                788,
+                                314,
+                                803
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        286,
+                                        788,
+                                        314,
+                                        803
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1 / 2",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        43,
+                        35,
+                        267,
+                        66
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                41,
+                                33,
+                                268,
+                                69
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        33,
+                                        154,
+                                        69
+                                    ],
+                                    "score": 1.0,
+                                    "content": "个人简历",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        159,
+                                        37,
+                                        268,
+                                        66
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Resume",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        99,
+                        219,
+                        127,
+                        238
+                    ],
+                    "lines": []
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        100,
+                        345,
+                        127,
+                        363
+                    ],
+                    "lines": []
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        100,
+                        101,
+                        127,
+                        119
+                    ],
+                    "lines": []
+                }
+            ],
+            "para_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        43,
+                        103,
+                        94,
+                        119
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                41,
+                                101,
+                                96,
+                                121
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        101,
+                                        96,
+                                        121
+                                    ],
+                                    "score": 1.0,
+                                    "content": "基本信息",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        55,
+                        128,
+                        237,
+                        208
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                129,
+                                140,
+                                147
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        129,
+                                        71,
+                                        147
+                                    ],
+                                    "score": 1.0,
+                                    "content": "姓",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        85,
+                                        130,
+                                        140,
+                                        145
+                                    ],
+                                    "score": 1.0,
+                                    "content": "名：戴荣凤",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 1,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                56,
+                                151,
+                                150,
+                                168
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        151,
+                                        70,
+                                        168
+                                    ],
+                                    "score": 1.0,
+                                    "content": "籍",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        86,
+                                        151,
+                                        150,
+                                        167
+                                    ],
+                                    "score": 1.0,
+                                    "content": "贯：山东济南",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 3,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                56,
+                                173,
+                                175,
+                                189
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        173,
+                                        70,
+                                        189
+                                    ],
+                                    "score": 1.0,
+                                    "content": "电",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        85,
+                                        173,
+                                        175,
+                                        187
+                                    ],
+                                    "score": 1.0,
+                                    "content": "话：17865818022",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                56,
+                                194,
+                                237,
+                                210
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        194,
+                                        70,
+                                        209
+                                    ],
+                                    "score": 1.0,
+                                    "content": "邮",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        85,
+                                        194,
+                                        237,
+                                        210
+                                    ],
+                                    "score": 1.0,
+                                    "content": "箱：rongfengdai123@163.com",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 8,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                282,
+                                132,
+                                391,
+                                146
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        282,
+                                        132,
+                                        391,
+                                        146
+                                    ],
+                                    "score": 1.0,
+                                    "content": "出生年月：1998 年 1 月",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                281,
+                                153,
+                                374,
+                                168
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        281,
+                                        153,
+                                        374,
+                                        168
+                                    ],
+                                    "score": 1.0,
+                                    "content": "政治面貌：共青团员",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 4,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                281,
+                                174,
+                                356,
+                                191
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        281,
+                                        174,
+                                        295,
+                                        191
+                                    ],
+                                    "score": 1.0,
+                                    "content": "专",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        311,
+                                        174,
+                                        356,
+                                        190
+                                    ],
+                                    "score": 1.0,
+                                    "content": "业：畜牧",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 6,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                282,
+                                196,
+                                425,
+                                210
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        282,
+                                        196,
+                                        295,
+                                        210
+                                    ],
+                                    "score": 1.0,
+                                    "content": "方",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        311,
+                                        196,
+                                        425,
+                                        209
+                                    ],
+                                    "score": 1.0,
+                                    "content": "向：动物遗传育种与繁殖",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9,
+                            "is_list_start_line": true
+                        }
+                    ],
+                    "index": 4.0,
+                    "bbox_fs": [
+                        55,
+                        129,
+                        237,
+                        210
+                    ]
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        281,
+                        129,
+                        426,
+                        209
+                    ],
+                    "lines": [],
+                    "index": 5.0,
+                    "bbox_fs": [
+                        281,
+                        132,
+                        425,
+                        210
+                    ],
+                    "lines_deleted": true
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        463,
+                        126,
+                        538,
+                        222
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                463,
+                                126,
+                                538,
+                                222
+                            ],
+                            "group_id": 3,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        463,
+                                        126,
+                                        538,
+                                        222
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                463,
+                                                126,
+                                                538,
+                                                222
+                                            ],
+                                            "score": 0.943,
+                                            "type": "image",
+                                            "image_path": "04ec4691561ad31049b1821390a6423eb0765d1f60506b8520a68f66fa094f5d.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        463,
+                                        126,
+                                        538,
+                                        222
+                                    ],
+                                    "spans": [],
+                                    "index": 7
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        43,
+                        222,
+                        94,
+                        237
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                220,
+                                96,
+                                238
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        220,
+                                        96,
+                                        238
+                                    ],
+                                    "score": 1.0,
+                                    "content": "教育背景",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        56,
+                        252,
+                        131,
+                        264
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                252,
+                                131,
+                                264
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        252,
+                                        131,
+                                        264
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2020.9-2023.6",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11,
+                    "bbox_fs": [
+                        57,
+                        252,
+                        131,
+                        264
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        52,
+                        257,
+                        437,
+                        339
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                272,
+                                436,
+                                289
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        273,
+                                        130,
+                                        288
+                                    ],
+                                    "score": 1.0,
+                                    "content": "中国农业科学院",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        152,
+                                        273,
+                                        254,
+                                        287
+                                    ],
+                                    "score": 1.0,
+                                    "content": "兰州畜牧与兽药研究所",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        322,
+                                        273,
+                                        365,
+                                        287
+                                    ],
+                                    "score": 1.0,
+                                    "content": "畜牧专业",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        410,
+                                        272,
+                                        436,
+                                        289
+                                    ],
+                                    "score": 1.0,
+                                    "content": "硕士",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                302,
+                                132,
+                                316
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        302,
+                                        132,
+                                        316
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2015.9-2019.6",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        },
+                        {
+                            "bbox": [
+                                56,
+                                322,
+                                436,
+                                340
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        323,
+                                        100,
+                                        339
+                                    ],
+                                    "score": 1.0,
+                                    "content": "聊城大学",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        152,
+                                        324,
+                                        298,
+                                        338
+                                    ],
+                                    "score": 1.0,
+                                    "content": "农学与农业工程学院（原农学院）",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        321,
+                                        323,
+                                        384,
+                                        337
+                                    ],
+                                    "score": 1.0,
+                                    "content": "动物科学专业",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        410,
+                                        322,
+                                        436,
+                                        340
+                                    ],
+                                    "score": 1.0,
+                                    "content": "学士",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14
+                        }
+                    ],
+                    "index": 13,
+                    "bbox_fs": [
+                        55,
+                        272,
+                        436,
+                        340
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        44,
+                        348,
+                        94,
+                        363
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                345,
+                                97,
+                                365
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        345,
+                                        97,
+                                        365
+                                    ],
+                                    "score": 1.0,
+                                    "content": "发表论文",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        }
+                    ],
+                    "index": 15
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        48,
+                        377,
+                        554,
+                        766
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                379,
+                                550,
+                                392
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        379,
+                                        550,
+                                        392
+                                    ],
+                                    "score": 1.0,
+                                    "content": "1. 戴荣凤，黄纯，扎老，路建卫，唐月琴，梁春年. 牦牛 FABP3 基因克隆及组织表达谱分析[J]. 西北农林科技大学学报(自",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                76,
+                                398,
+                                179,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        398,
+                                        179,
+                                        410
+                                    ],
+                                    "score": 1.0,
+                                    "content": "然科学版),2024,(01):1-8.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                416,
+                                550,
+                                430
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        416,
+                                        66,
+                                        429
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        416,
+                                        172,
+                                        430
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Dai R, Huang C, Wu",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        172,
+                                        416,
+                                        183,
+                                        428
+                                    ],
+                                    "score": 0.6,
+                                    "content": "\\mathsf { X } ,",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        183,
+                                        416,
+                                        550,
+                                        430
+                                    ],
+                                    "score": 1.0,
+                                    "content": "et al. Copy number variation (CNV) of the AHR gene in the Ashidan yak and its",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                76,
+                                434,
+                                432,
+                                448
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        435,
+                                        385,
+                                        448
+                                    ],
+                                    "score": 1.0,
+                                    "content": "association with growth traits [J]. Gene. 2022, 826:146454. (中科院三区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        385,
+                                        434,
+                                        426,
+                                        446
+                                    ],
+                                    "score": 0.75,
+                                    "content": "\\vert \\mathsf { F } { = } 3 . 9 1 3",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        427,
+                                        435,
+                                        432,
+                                        448
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                451,
+                                551,
+                                469
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        453,
+                                        66,
+                                        466
+                                    ],
+                                    "score": 1.0,
+                                    "content": "3.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        74,
+                                        451,
+                                        551,
+                                        469
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Dai R, Ma X, Dingkao R, et al. Effects of dietary crude protein levels in the concentrate supplement after grazing",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                472,
+                                551,
+                                485
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        472,
+                                        551,
+                                        485
+                                    ],
+                                    "score": 1.0,
+                                    "content": "on rumen microbiota and metabolites by using metagenomics and metabolomics in Jersey-yak [J]. Frontiers",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                490,
+                                321,
+                                504
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        490,
+                                        286,
+                                        504
+                                    ],
+                                    "score": 1.0,
+                                    "content": "in Microbiology. 2023, 14:1124917. (中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        286,
+                                        491,
+                                        316,
+                                        502
+                                    ],
+                                    "score": 0.79,
+                                    "content": "1 5 { = } 5 . 2",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        317,
+                                        490,
+                                        321,
+                                        504
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                511,
+                                551,
+                                524
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        511,
+                                        66,
+                                        523
+                                    ],
+                                    "score": 1.0,
+                                    "content": "4.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        511,
+                                        174,
+                                        524
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Dai R, Huang C, Ma",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        174,
+                                        511,
+                                        185,
+                                        522
+                                    ],
+                                    "score": 0.61,
+                                    "content": "\\mathsf { X } ,",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        186,
+                                        511,
+                                        551,
+                                        524
+                                    ],
+                                    "score": 1.0,
+                                    "content": "et al. Metagenomics and Metabolome Reveal the Effects of Varieties and Host",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                528,
+                                479,
+                                543
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        528,
+                                        479,
+                                        543
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Inheritance on Microbial Community Composition and Metabolism. (Preparing to contribute)",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 24,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                547,
+                                551,
+                                562
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        548,
+                                        66,
+                                        560
+                                    ],
+                                    "score": 1.0,
+                                    "content": "5.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        74,
+                                        547,
+                                        169,
+                                        562
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Huang C, Feng F, Dai",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        170,
+                                        548,
+                                        180,
+                                        560
+                                    ],
+                                    "score": 0.54,
+                                    "content": "\\scriptstyle \\mathsf { R } _ { \\prime }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        180,
+                                        547,
+                                        551,
+                                        562
+                                    ],
+                                    "score": 1.0,
+                                    "content": "et al. Whole-transcriptome analysis of longissimus dorsi muscle in cattle-yaks reveals",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 25,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                566,
+                                551,
+                                581
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        566,
+                                        551,
+                                        581
+                                    ],
+                                    "score": 1.0,
+                                    "content": "the regulatory functions of ADAMTS6 gene in myoblasts [J]. International journal of biological macromolecules.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 26
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                584,
+                                320,
+                                599
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        584,
+                                        285,
+                                        599
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Published online February 9, 2024. (中科院一区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        285,
+                                        586,
+                                        315,
+                                        597
+                                    ],
+                                    "score": 0.79,
+                                    "content": "1 5 { = } 8 . 2",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        316,
+                                        584,
+                                        320,
+                                        599
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 27,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                602,
+                                551,
+                                617
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        603,
+                                        66,
+                                        615
+                                    ],
+                                    "score": 1.0,
+                                    "content": "6.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        602,
+                                        140,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Huang C, Dai",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        140,
+                                        603,
+                                        150,
+                                        614
+                                    ],
+                                    "score": 0.49,
+                                    "content": "\\scriptstyle \\mathsf { R } _ { \\prime }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        151,
+                                        602,
+                                        181,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Meng",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        181,
+                                        603,
+                                        192,
+                                        614
+                                    ],
+                                    "score": 0.6,
+                                    "content": "\\mathsf { G } ,",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        192,
+                                        602,
+                                        506,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "et al. Transcriptome-Wide Study of mRNAs and lncRNAs Modified by",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        506,
+                                        603,
+                                        527,
+                                        614
+                                    ],
+                                    "score": 0.79,
+                                    "content": "\\mathsf { m } ^ { 6 } \\mathsf { A }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        527,
+                                        602,
+                                        551,
+                                        617
+                                    ],
+                                    "score": 1.0,
+                                    "content": "RNA",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 28,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                620,
+                                509,
+                                635
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        620,
+                                        509,
+                                        635
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Methylation in the Longissimus Dorsi Muscle Development of Cattle-Yak [J]. Cells. 2022;11(22):3654.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 29,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                639,
+                                169,
+                                652
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        639,
+                                        133,
+                                        652
+                                    ],
+                                    "score": 1.0,
+                                    "content": "(中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        133,
+                                        640,
+                                        164,
+                                        651
+                                    ],
+                                    "score": 0.8,
+                                    "content": "1 F { = } 6 . 0",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        164,
+                                        640,
+                                        169,
+                                        652
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 30,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                656,
+                                552,
+                                673
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        658,
+                                        66,
+                                        671
+                                    ],
+                                    "score": 1.0,
+                                    "content": "7.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        74,
+                                        656,
+                                        552,
+                                        673
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Yang G, Zhang J, Dai R, et al. Comparative Study on Nutritional Characteristics and Volatile Flavor Substances",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 31,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                675,
+                                478,
+                                690
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        675,
+                                        442,
+                                        690
+                                    ],
+                                    "score": 1.0,
+                                    "content": "of Yak Milk in Different Regions of Gannan [J]. Foods. 2023;12(11):2172. (中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        443,
+                                        677,
+                                        473,
+                                        688
+                                    ],
+                                    "score": 0.79,
+                                    "content": "1 5 { = } 5 . 2",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        473,
+                                        675,
+                                        478,
+                                        690
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 32,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                53,
+                                696,
+                                551,
+                                708
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        696,
+                                        66,
+                                        708
+                                    ],
+                                    "score": 1.0,
+                                    "content": "8.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        696,
+                                        551,
+                                        708
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Liu M, Huang C, Dai R, et al. Copy Number Variations in the MICALL2 and MOGAT2 Genes Are Associated with",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 33,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                713,
+                                446,
+                                726
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        714,
+                                        411,
+                                        726
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Ashidan Yak Growth Traits [J]. Animals (Basel). 2022;12(20):2779. (中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        411,
+                                        713,
+                                        441,
+                                        725
+                                    ],
+                                    "score": 0.81,
+                                    "content": "1 F = 3 . 0",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        442,
+                                        714,
+                                        446,
+                                        726
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 34,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                54,
+                                733,
+                                551,
+                                745
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        733,
+                                        66,
+                                        745
+                                    ],
+                                    "score": 1.0,
+                                    "content": "9.",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        733,
+                                        551,
+                                        745
+                                    ],
+                                    "score": 1.0,
+                                    "content": "Yang G, Dai R, Ma X, et al. Proteomic Analysis Reveals the Effects of Different Dietary Protein Levels on Growth",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 35,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                75,
+                                750,
+                                460,
+                                764
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        750,
+                                        424,
+                                        764
+                                    ],
+                                    "score": 1.0,
+                                    "content": "and Development of Jersey-Yak [J]. Animals (Basel). 2024;14(3):406. (中科院二区，",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        424,
+                                        750,
+                                        455,
+                                        762
+                                    ],
+                                    "score": 0.77,
+                                    "content": "1 F = 3 . 0",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        455,
+                                        750,
+                                        460,
+                                        764
+                                    ],
+                                    "score": 1.0,
+                                    "content": ")",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 36,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 26,
+                    "bbox_fs": [
+                        53,
+                        379,
+                        552,
+                        764
+                    ]
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        45,
+                        48,
+                        96,
+                        63
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                47,
+                                98,
+                                64
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        47,
+                                        98,
+                                        64
+                                    ],
+                                    "score": 1.0,
+                                    "content": "主修课程",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        100,
+                        46,
+                        128,
+                        64
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                100,
+                                46,
+                                128,
+                                64
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        100,
+                                        46,
+                                        128,
+                                        64
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                100,
+                                                46,
+                                                128,
+                                                64
+                                            ],
+                                            "score": 0.217,
+                                            "type": "image",
+                                            "image_path": "de99a396511ed57a92a0771af93fed9e8845ec20a004647c165756b3c1bc6a38.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        100,
+                                        46,
+                                        128,
+                                        64
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        131,
+                        47,
+                        178,
+                        60
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                131,
+                                47,
+                                178,
+                                60
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        131,
+                                        47,
+                                        178,
+                                        60
+                                    ],
+                                    "score": 1.0,
+                                    "content": "（硕士期间）",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        56,
+                        81,
+                        550,
+                        148
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                83,
+                                548,
+                                96
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        83,
+                                        548,
+                                        96
+                                    ],
+                                    "score": 1.0,
+                                    "content": "统计分析与 SAS 软件、R 语言数据分析、高级试验设计与统计、分子生物学实验理论与操作技术、实用生物信息",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 3
+                        },
+                        {
+                            "bbox": [
+                                57,
+                                108,
+                                549,
+                                121
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        108,
+                                        549,
+                                        121
+                                    ],
+                                    "score": 1.0,
+                                    "content": "学、分子遗传学、数量遗传学、高级动物营养学、高级动物育种学、动物遗传原理与育种方法、动物繁殖理论与",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 4
+                        },
+                        {
+                            "bbox": [
+                                57,
+                                133,
+                                101,
+                                149
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        133,
+                                        101,
+                                        149
+                                    ],
+                                    "score": 1.0,
+                                    "content": "生物技术",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        45,
+                        170,
+                        94,
+                        185
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                168,
+                                96,
+                                186
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        168,
+                                        96,
+                                        186
+                                    ],
+                                    "score": 1.0,
+                                    "content": "参与项目",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 6
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        79,
+                        200,
+                        547,
+                        237
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                82,
+                                201,
+                                546,
+                                215
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        82,
+                                        201,
+                                        546,
+                                        215
+                                    ],
+                                    "score": 1.0,
+                                    "content": "国家现代农业产业技术体系专项：国家肉牛牦牛产业技术体系牦牛品种改良岗位（CARS-37，2009.1-",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 7
+                        },
+                        {
+                            "bbox": [
+                                81,
+                                222,
+                                166,
+                                238
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        81,
+                                        222,
+                                        166,
+                                        238
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022.12）（参与）；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 8
+                        }
+                    ],
+                    "index": 7.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        80,
+                        243,
+                        497,
+                        259
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                81,
+                                242,
+                                500,
+                                259
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        81,
+                                        242,
+                                        500,
+                                        259
+                                    ],
+                                    "score": 1.0,
+                                    "content": "中国农业科学院科技创新工程：牦牛资源与育种（25-LZIHPS-01，2014.1-2022.12）（参与）；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        81,
+                        265,
+                        236,
+                        280
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                82,
+                                266,
+                                235,
+                                279
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        82,
+                                        266,
+                                        235,
+                                        279
+                                    ],
+                                    "score": 1.0,
+                                    "content": "书籍—《大通牦牛》的参编者之一",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        45,
+                        299,
+                        95,
+                        315
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                297,
+                                97,
+                                317
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        297,
+                                        97,
+                                        317
+                                    ],
+                                    "score": 1.0,
+                                    "content": "自我评价",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        78,
+                        333,
+                        511,
+                        348
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                333,
+                                512,
+                                348
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        333,
+                                        512,
+                                        348
+                                    ],
+                                    "score": 1.0,
+                                    "content": "熟练操作 SAS、SPSS、Graphpad Prism 和 R 等分析绘图软件，能够进行统计分析和数据可视化；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        78,
+                        354,
+                        251,
+                        368
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                355,
+                                251,
+                                368
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        355,
+                                        251,
+                                        368
+                                    ],
+                                    "score": 1.0,
+                                    "content": "熟练运用 R 和 SAS 进行多种试验设计；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        }
+                    ],
+                    "index": 13
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        78,
+                        376,
+                        319,
+                        390
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                376,
+                                318,
+                                389
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        376,
+                                        318,
+                                        389
+                                    ],
+                                    "score": 1.0,
+                                    "content": "较熟悉 R 语言，能够初步进行生物信息学分析与作图；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14
+                        }
+                    ],
+                    "index": 14
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        79,
+                        397,
+                        418,
+                        411
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                396,
+                                417,
+                                412
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        396,
+                                        417,
+                                        412
+                                    ],
+                                    "score": 1.0,
+                                    "content": "熟练掌握分子生物学实验技能，如引物设计、基因克隆、荧光定量 qPCR 等；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        }
+                    ],
+                    "index": 15
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        78,
+                        419,
+                        437,
+                        433
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                80,
+                                420,
+                                436,
+                                432
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        80,
+                                        420,
+                                        436,
+                                        432
+                                    ],
+                                    "score": 1.0,
+                                    "content": "跟随导师多次出差采样，熟悉动物生产性能测定、瘤胃液采集、血液采集等工作；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16
+                        }
+                    ],
+                    "index": 16
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        75,
+                        440,
+                        545,
+                        455
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                80,
+                                441,
+                                544,
+                                453
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        80,
+                                        441,
+                                        544,
+                                        453
+                                    ],
+                                    "score": 1.0,
+                                    "content": "具备良好的网络和英语运用能力，能够流畅地阅读和撰写英文文献，并熟练使用英文搜索引擎和数据库等。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17
+                        }
+                    ],
+                    "index": 17
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        46,
+                        471,
+                        95,
+                        487
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                469,
+                                98,
+                                490
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        469,
+                                        98,
+                                        490
+                                    ],
+                                    "score": 1.0,
+                                    "content": "自我评价",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        55,
+                        497,
+                        222,
+                        511
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                498,
+                                221,
+                                511
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        498,
+                                        221,
+                                        511
+                                    ],
+                                    "score": 1.0,
+                                    "content": "兴趣爱好：摄影，烹饪，练字，阅读。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19
+                        }
+                    ],
+                    "index": 19
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        55,
+                        519,
+                        220,
+                        533
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                519,
+                                218,
+                                532
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        519,
+                                        218,
+                                        532
+                                    ],
+                                    "score": 1.0,
+                                    "content": "获得证书：CET-4、普通话二级甲等。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20
+                        }
+                    ],
+                    "index": 20
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        52,
+                        540,
+                        462,
+                        555
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                541,
+                                461,
+                                554
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        541,
+                                        461,
+                                        554
+                                    ],
+                                    "score": 1.0,
+                                    "content": "所获荣誉：研究生期间获得中国农业科学院一等学业奖学金；本科期间获得一等国家助学金。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        }
+                    ],
+                    "index": 21
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        54,
+                        561,
+                        542,
+                        598
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                564,
+                                540,
+                                574
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        564,
+                                        540,
+                                        574
+                                    ],
+                                    "score": 1.0,
+                                    "content": "其他方面：具有较强的学习能力，能够快速理解并掌握新知识；耐力和毅力比较好，可以坚持完成一件事情，抗",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        },
+                        {
+                            "bbox": [
+                                106,
+                                585,
+                                490,
+                                596
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        106,
+                                        585,
+                                        490,
+                                        596
+                                    ],
+                                    "score": 1.0,
+                                    "content": "压能力好，并且适应能力良好；有较强的团队精神，能够合理的统筹安排生活中的事务。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23
+                        }
+                    ],
+                    "index": 22.5
+                }
+            ],
+            "page_idx": 1,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        287,
+                        790,
+                        312,
+                        801
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                285,
+                                788,
+                                314,
+                                803
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        285,
+                                        788,
+                                        314,
+                                        803
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2 / 2",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        100,
+                        167,
+                        128,
+                        186
+                    ],
+                    "lines": []
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        101,
+                        297,
+                        128,
+                        315
+                    ],
+                    "lines": []
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        57,
+                        333,
+                        70,
+                        452
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                335,
+                                68,
+                                354
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        335,
+                                        68,
+                                        354
+                                    ],
+                                    "score": 1.0,
+                                    "content": "✓",
+                                    "type": "text"
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                57,
+                                353,
+                                69,
+                                376
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        353,
+                                        69,
+                                        376
+                                    ],
+                                    "score": 1.0,
+                                    "content": "✓",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        102,
+                        469,
+                        128,
+                        487
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                110,
+                                475,
+                                116,
+                                480
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        110,
+                                        475,
+                                        116,
+                                        480
+                                    ],
+                                    "score": 0.0,
+                                    "content": "",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        45,
+                        48,
+                        96,
+                        63
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                47,
+                                98,
+                                64
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        47,
+                                        98,
+                                        64
+                                    ],
+                                    "score": 1.0,
+                                    "content": "主修课程",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        100,
+                        46,
+                        128,
+                        64
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                100,
+                                46,
+                                128,
+                                64
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        100,
+                                        46,
+                                        128,
+                                        64
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                100,
+                                                46,
+                                                128,
+                                                64
+                                            ],
+                                            "score": 0.217,
+                                            "type": "image",
+                                            "image_path": "de99a396511ed57a92a0771af93fed9e8845ec20a004647c165756b3c1bc6a38.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        100,
+                                        46,
+                                        128,
+                                        64
+                                    ],
+                                    "spans": [],
+                                    "index": 1
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        131,
+                        47,
+                        178,
+                        60
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                131,
+                                47,
+                                178,
+                                60
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        131,
+                                        47,
+                                        178,
+                                        60
+                                    ],
+                                    "score": 1.0,
+                                    "content": "（硕士期间）",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        56,
+                        81,
+                        550,
+                        148
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                83,
+                                548,
+                                96
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        83,
+                                        548,
+                                        96
+                                    ],
+                                    "score": 1.0,
+                                    "content": "统计分析与 SAS 软件、R 语言数据分析、高级试验设计与统计、分子生物学实验理论与操作技术、实用生物信息",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 3
+                        },
+                        {
+                            "bbox": [
+                                57,
+                                108,
+                                549,
+                                121
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        108,
+                                        549,
+                                        121
+                                    ],
+                                    "score": 1.0,
+                                    "content": "学、分子遗传学、数量遗传学、高级动物营养学、高级动物育种学、动物遗传原理与育种方法、动物繁殖理论与",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 4
+                        },
+                        {
+                            "bbox": [
+                                57,
+                                133,
+                                101,
+                                149
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        133,
+                                        101,
+                                        149
+                                    ],
+                                    "score": 1.0,
+                                    "content": "生物技术",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 4,
+                    "bbox_fs": [
+                        57,
+                        83,
+                        549,
+                        149
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        45,
+                        170,
+                        94,
+                        185
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                168,
+                                96,
+                                186
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        168,
+                                        96,
+                                        186
+                                    ],
+                                    "score": 1.0,
+                                    "content": "参与项目",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 6
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        79,
+                        200,
+                        547,
+                        237
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                82,
+                                201,
+                                546,
+                                215
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        82,
+                                        201,
+                                        546,
+                                        215
+                                    ],
+                                    "score": 1.0,
+                                    "content": "国家现代农业产业技术体系专项：国家肉牛牦牛产业技术体系牦牛品种改良岗位（CARS-37，2009.1-",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 7
+                        },
+                        {
+                            "bbox": [
+                                81,
+                                222,
+                                166,
+                                238
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        81,
+                                        222,
+                                        166,
+                                        238
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022.12）（参与）；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 8
+                        }
+                    ],
+                    "index": 7.5,
+                    "bbox_fs": [
+                        81,
+                        201,
+                        546,
+                        238
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        80,
+                        243,
+                        497,
+                        259
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                81,
+                                242,
+                                500,
+                                259
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        81,
+                                        242,
+                                        500,
+                                        259
+                                    ],
+                                    "score": 1.0,
+                                    "content": "中国农业科学院科技创新工程：牦牛资源与育种（25-LZIHPS-01，2014.1-2022.12）（参与）；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9,
+                    "bbox_fs": [
+                        81,
+                        242,
+                        500,
+                        259
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        81,
+                        265,
+                        236,
+                        280
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                82,
+                                266,
+                                235,
+                                279
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        82,
+                                        266,
+                                        235,
+                                        279
+                                    ],
+                                    "score": 1.0,
+                                    "content": "书籍—《大通牦牛》的参编者之一",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 10,
+                    "bbox_fs": [
+                        82,
+                        266,
+                        235,
+                        279
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        45,
+                        299,
+                        95,
+                        315
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                297,
+                                97,
+                                317
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        297,
+                                        97,
+                                        317
+                                    ],
+                                    "score": 1.0,
+                                    "content": "自我评价",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        78,
+                        333,
+                        511,
+                        348
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                333,
+                                512,
+                                348
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        333,
+                                        512,
+                                        348
+                                    ],
+                                    "score": 1.0,
+                                    "content": "熟练操作 SAS、SPSS、Graphpad Prism 和 R 等分析绘图软件，能够进行统计分析和数据可视化；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        }
+                    ],
+                    "index": 12,
+                    "bbox_fs": [
+                        79,
+                        333,
+                        512,
+                        348
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        78,
+                        354,
+                        251,
+                        368
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                355,
+                                251,
+                                368
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        355,
+                                        251,
+                                        368
+                                    ],
+                                    "score": 1.0,
+                                    "content": "熟练运用 R 和 SAS 进行多种试验设计；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        }
+                    ],
+                    "index": 13,
+                    "bbox_fs": [
+                        79,
+                        355,
+                        251,
+                        368
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        78,
+                        376,
+                        319,
+                        390
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                376,
+                                318,
+                                389
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        376,
+                                        318,
+                                        389
+                                    ],
+                                    "score": 1.0,
+                                    "content": "较熟悉 R 语言，能够初步进行生物信息学分析与作图；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14
+                        }
+                    ],
+                    "index": 14,
+                    "bbox_fs": [
+                        79,
+                        376,
+                        318,
+                        389
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        79,
+                        397,
+                        418,
+                        411
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                396,
+                                417,
+                                412
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        396,
+                                        417,
+                                        412
+                                    ],
+                                    "score": 1.0,
+                                    "content": "熟练掌握分子生物学实验技能，如引物设计、基因克隆、荧光定量 qPCR 等；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        }
+                    ],
+                    "index": 15,
+                    "bbox_fs": [
+                        79,
+                        396,
+                        417,
+                        412
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        78,
+                        419,
+                        437,
+                        433
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                80,
+                                420,
+                                436,
+                                432
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        80,
+                                        420,
+                                        436,
+                                        432
+                                    ],
+                                    "score": 1.0,
+                                    "content": "跟随导师多次出差采样，熟悉动物生产性能测定、瘤胃液采集、血液采集等工作；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16
+                        }
+                    ],
+                    "index": 16,
+                    "bbox_fs": [
+                        80,
+                        420,
+                        436,
+                        432
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        75,
+                        440,
+                        545,
+                        455
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                80,
+                                441,
+                                544,
+                                453
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        80,
+                                        441,
+                                        544,
+                                        453
+                                    ],
+                                    "score": 1.0,
+                                    "content": "具备良好的网络和英语运用能力，能够流畅地阅读和撰写英文文献，并熟练使用英文搜索引擎和数据库等。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17
+                        }
+                    ],
+                    "index": 17,
+                    "bbox_fs": [
+                        80,
+                        441,
+                        544,
+                        453
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        46,
+                        471,
+                        95,
+                        487
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                469,
+                                98,
+                                490
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        469,
+                                        98,
+                                        490
+                                    ],
+                                    "score": 1.0,
+                                    "content": "自我评价",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        55,
+                        497,
+                        222,
+                        511
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                498,
+                                221,
+                                511
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        498,
+                                        221,
+                                        511
+                                    ],
+                                    "score": 1.0,
+                                    "content": "兴趣爱好：摄影，烹饪，练字，阅读。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19
+                        }
+                    ],
+                    "index": 19,
+                    "bbox_fs": [
+                        55,
+                        498,
+                        221,
+                        511
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        55,
+                        519,
+                        220,
+                        533
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                519,
+                                218,
+                                532
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        519,
+                                        218,
+                                        532
+                                    ],
+                                    "score": 1.0,
+                                    "content": "获得证书：CET-4、普通话二级甲等。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20
+                        }
+                    ],
+                    "index": 20,
+                    "bbox_fs": [
+                        55,
+                        519,
+                        218,
+                        532
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        52,
+                        540,
+                        462,
+                        555
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                541,
+                                461,
+                                554
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        541,
+                                        461,
+                                        554
+                                    ],
+                                    "score": 1.0,
+                                    "content": "所获荣誉：研究生期间获得中国农业科学院一等学业奖学金；本科期间获得一等国家助学金。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        }
+                    ],
+                    "index": 21,
+                    "bbox_fs": [
+                        55,
+                        541,
+                        461,
+                        554
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        54,
+                        561,
+                        542,
+                        598
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                564,
+                                540,
+                                574
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        564,
+                                        540,
+                                        574
+                                    ],
+                                    "score": 1.0,
+                                    "content": "其他方面：具有较强的学习能力，能够快速理解并掌握新知识；耐力和毅力比较好，可以坚持完成一件事情，抗",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        },
+                        {
+                            "bbox": [
+                                106,
+                                585,
+                                490,
+                                596
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        106,
+                                        585,
+                                        490,
+                                        596
+                                    ],
+                                    "score": 1.0,
+                                    "content": "压能力好，并且适应能力良好；有较强的团队精神，能够合理的统筹安排生活中的事务。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23
+                        }
+                    ],
+                    "index": 22.5,
+                    "bbox_fs": [
+                        56,
+                        564,
+                        540,
+                        596
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "2.5.4"
+}

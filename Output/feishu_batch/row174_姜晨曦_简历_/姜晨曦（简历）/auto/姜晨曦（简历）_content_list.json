@@ -1,0 +1,540 @@
+[
+    {
+        "type": "text",
+        "text": "个\r\n人\r\n简\r\n历",
+        "text_level": 1,
+        "bbox": [
+            1,
+            4,
+            67,
+            173
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "姜晨曦 ",
+        "text_level": 1,
+        "bbox": [
+            146,
+            45,
+            319,
+            89
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主要技能：文案 运营 后期 创意",
+        "bbox": [
+            329,
+            54,
+            672,
+            76
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/e837a4b69c7552ad8d54bb2fbb6d8f5813313d06fa460b51f6775044c00341d4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            139,
+            105,
+            694,
+            174
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/4552e4cd17584cd4728b5fd9d5fb8e22cf2095ef85cd5dd86900465c591740de.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            741,
+            45,
+            949,
+            193
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            50,
+            198,
+            189,
+            220
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "EDUCATIONAL BACKGROUND ",
+        "text_level": 1,
+        "bbox": [
+            238,
+            224,
+            489,
+            238
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "邮箱：17823979235@163.com",
+        "bbox": [
+            707,
+            207,
+            971,
+            224
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021.09-2025.06 ",
+        "bbox": [
+            57,
+            248,
+            213,
+            263
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "重庆对外经贸学院",
+        "text_level": 1,
+        "bbox": [
+            389,
+            247,
+            568,
+            267
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "年级排名前 $6 \\%$ ",
+        "bbox": [
+            55,
+            263,
+            193,
+            277
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "网络与新媒体",
+        "text_level": 1,
+        "bbox": [
+            727,
+            247,
+            863,
+            266
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程：传播学、广告设计、营销策划、新闻学概论、新媒体运营、媒介营销管理、电⼦商务  \nGPA：3.98  \n综合测评：优秀",
+        "bbox": [
+            55,
+            277,
+            823,
+            334
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "校园经历",
+        "text_level": 1,
+        "bbox": [
+            84,
+            345,
+            189,
+            365
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "CAMPUS EXPERIENCE ",
+        "bbox": [
+            242,
+            369,
+            431,
+            383
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021.09-2025.06 班级学习委员",
+        "bbox": [
+            55,
+            390,
+            393,
+            408
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 负责班级学习⼯作、传达通知等⼯作",
+        "bbox": [
+            57,
+            414,
+            391,
+            431
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2022.09-2023.06 校融媒体中心干事",
+        "bbox": [
+            55,
+            435,
+            438,
+            452
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 负责撰写新闻及摄影等⼯作",
+        "bbox": [
+            57,
+            456,
+            315,
+            472
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 负责会议记录以及相关宣传⼯作",
+        "bbox": [
+            55,
+            477,
+            354,
+            494
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021.09-2024.06 校青年志愿者协会干事",
+        "bbox": [
+            504,
+            390,
+            890,
+            408
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 组织并参与爱心公益志愿活动",
+        "bbox": [
+            507,
+            414,
+            784,
+            429
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2023.09-2024.06 学院助理",
+        "bbox": [
+            504,
+            433,
+            781,
+            448
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 负责学院部分接待、筹备⼯作",
+        "bbox": [
+            505,
+            454,
+            784,
+            471
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 撰写公⽂、简报、会议记录",
+        "bbox": [
+            507,
+            475,
+            768,
+            491
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "实习经历",
+        "text_level": 1,
+        "bbox": [
+            84,
+            508,
+            196,
+            529
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "INTERNSHIP EXPERIENCE ",
+        "bbox": [
+            242,
+            533,
+            462,
+            547
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2024.7-2024.12 ",
+        "bbox": [
+            55,
+            553,
+            189,
+            568
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "重庆广播电视台",
+        "text_level": 1,
+        "bbox": [
+            302,
+            551,
+            457,
+            570
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "新媒体部实习生",
+        "text_level": 1,
+        "bbox": [
+            534,
+            551,
+            690,
+            568
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 挖掘热点新闻事件，寻找、整合、剪辑美化素材 ",
+        "bbox": [
+            53,
+            573,
+            487,
+            591
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 共创造累积 $3 0 0 0 \\mathsf { w }$ 流量，其中单条最高播放量 $8 9 0 w _ { \\mathrm { c } }$ 。用户关注度提升 $3 0 \\%$ ",
+        "bbox": [
+            58,
+            595,
+            719,
+            611
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2024.3-2024.5 盛⽂世纪⽂化传媒有限公司",
+        "bbox": [
+            52,
+            616,
+            549,
+            633
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 协助资深策划调研、设计、文案，收集行业动态",
+        "bbox": [
+            53,
+            635,
+            477,
+            650
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 参与作品《我在祖国送外卖》获得国家级广告奖项",
+        "bbox": [
+            53,
+            654,
+            494,
+            671
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\bullet$ 长城奖作品征集类创新奖、优秀奖",
+        "bbox": [
+            55,
+            674,
+            363,
+            691
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "所获荣誉",
+        "text_level": 1,
+        "bbox": [
+            45,
+            697,
+            189,
+            718
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "HONORS RECEIVED ",
+        "text_level": 1,
+        "bbox": [
+            238,
+            717,
+            406,
+            730
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业技能",
+        "text_level": 1,
+        "bbox": [
+            613,
+            698,
+            724,
+            720
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "PROFESSIONAL SKILLS ",
+        "text_level": 1,
+        "bbox": [
+            774,
+            718,
+            971,
+            732
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2024年4月作品“区块链+AI”获第十四届“挑战杯” 校内优秀奖2023年12⽉获第30届中国国际⼴告节⻓城奖作品征集优秀、创新奖2023年12月获第十六届全国大学生艺术广告赛文案类优秀奖2023年8⽉⼗五届全国⼤学⽣艺术⼴告⼤赛视频类优秀奖2023年5⽉获校级“三好学⽣”2022年10⽉获国家励志奖学⾦2022年10⽉获校级奖学⾦2021年11⽉获院级“优秀学⽣⼲部”“优秀先进个人”",
+        "bbox": [
+            50,
+            739,
+            557,
+            869
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业技能：",
+        "text_level": 1,
+        "bbox": [
+            569,
+            742,
+            658,
+            758
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "普通话国家⼆级甲等证书英语CET 4熟练掌握AI、Excel、Ps、Ae、剪映、pr专业：策划宣传学院艺术展览、大广赛文案：创30余篇文稿在国家、校级媒体发表特长爱好：摄影、写作、吉他、文学",
+        "bbox": [
+            578,
+            762,
+            983,
+            857
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            569,
+            859,
+            889,
+            877
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自我评价",
+        "text_level": 1,
+        "bbox": [
+            84,
+            890,
+            193,
+            914
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "SELF EVALUATION ",
+        "text_level": 1,
+        "bbox": [
+            238,
+            912,
+            396,
+            926
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业技能：具备扎实的运营和策划技能，包括项目管理，能够独立完成并取得良好绩效。  \n$\\bullet$ 综合素质：性格外向，抗压能力强，乐于接触新事物。擅长团队合作，能有效沟通。  \n个人特点：具有较强的创新思维和创造力，具备良好的市场开拓能力。",
+        "bbox": [
+            48,
+            931,
+            825,
+            990
+        ],
+        "page_idx": 0
+    }
+]

@@ -279,10 +279,10 @@ class ResumeExtractor:
         """提取所有文本内容"""
         texts = []
         for item in content_list:
-            if isinstance(item, dict) and 'content' in item:
-                content = item['content']
-                if isinstance(content, str):
-                    texts.append(content.strip())
+            if isinstance(item, dict) and 'text' in item:
+                text = item['text']
+                if isinstance(text, str):
+                    texts.append(text.strip())
         return '\n'.join(texts)
 
     def _extract_name(self, text: str, content_list: List[Dict]) -> Optional[str]:

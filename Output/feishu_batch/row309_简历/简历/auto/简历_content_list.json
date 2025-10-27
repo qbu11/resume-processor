@@ -1,0 +1,187 @@
+[
+    {
+        "type": "text",
+        "text": "个人求职简历",
+        "text_level": 1,
+        "bbox": [
+            371,
+            42,
+            628,
+            77
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "基本信息",
+        "text_level": 1,
+        "bbox": [
+            89,
+            89,
+            191,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/5d4c4381418ec2793603fbf13dbb18b287d1f3b0074d58213f9f31e00da20f47.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>刘健玮</td><td rowspan=1 colspan=1>出生年月</td><td rowspan=1 colspan=1>2001.05.26</td></tr><tr><td rowspan=1 colspan=1>民   族</td><td rowspan=1 colspan=1>汉</td><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>团员</td></tr><tr><td rowspan=1 colspan=1>电   话</td><td rowspan=1 colspan=1>17731589946</td><td rowspan=1 colspan=1>毕业院校</td><td rowspan=1 colspan=1>华北理工大学轻工学院</td></tr><tr><td rowspan=1 colspan=1>邮  箱</td><td rowspan=1 colspan=1>17731589946@163.com</td><td rowspan=1 colspan=1>学历</td><td rowspan=1 colspan=1>本科</td></tr><tr><td rowspan=1 colspan=1>址</td><td></td><td></td><td></td></tr></table>",
+        "bbox": [
+            48,
+            112,
+            946,
+            300
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育背景",
+        "text_level": 1,
+        "bbox": [
+            89,
+            305,
+            191,
+            324
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2019/09 - 2022/06 河北工业职业技术大学 大专 - 电子信息工程技术",
+        "bbox": [
+            62,
+            331,
+            746,
+            348
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程：",
+        "bbox": [
+            57,
+            354,
+            139,
+            369
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "单片机原理、电路分析与应用、电工技术、传感器技术、电子信息、cad 制图等",
+        "bbox": [
+            58,
+            374,
+            680,
+            392
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2022/09 - 至今 华北理工大学轻工学院 本科 - 计算机科学与技术",
+        "bbox": [
+            55,
+            416,
+            739,
+            435
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程：",
+        "bbox": [
+            57,
+            438,
+            139,
+            455
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "C 语言、java 语言、python 语言、MySQL 数据库等。",
+        "bbox": [
+            57,
+            460,
+            480,
+            478
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工作经历",
+        "text_level": 1,
+        "bbox": [
+            60,
+            483,
+            191,
+            504
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2016.9-2019.6 高中担任学生会长，组织多场集体活动  \n2019.9-2021.6 河北工业职业技术大学带过军训  \n2019.9-2021.6 参加北京达内教育的培训，取得证书  \n2020.6-2020.9 在天津担任后勤管理  \n2021.6-2022.1 石家庄柏研电子科技有限责任公司，细菌检测器的项目负责人  \n2024.2-至今 在明阳职业技术学院担任物理老师",
+        "bbox": [
+            52,
+            531,
+            685,
+            658
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "自我评价",
+        "text_level": 1,
+        "bbox": [
+            89,
+            684,
+            191,
+            705
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "活动经验丰富，学校保卫队期间成功组织多次活动，有较强的协调和管理能力。熟练应用计算机办公，理论基础扎实并且实际动手能力强。能够快速接受新知识，并且短时间内上手，能迅速适应环境。爱好广泛，性格开朗，待人真诚热情，热爱国家，心细祖国。",
+        "bbox": [
+            55,
+            731,
+            944,
+            794
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "所获证书",
+        "text_level": 1,
+        "bbox": [
+            92,
+            820,
+            191,
+            841
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Ui设计师、PS 平面设计师、数据库管理证、云计算技术证、机动车C1驾驶证、普通话考试证书。",
+        "bbox": [
+            57,
+            868,
+            818,
+            888
+        ],
+        "page_idx": 0
+    }
+]

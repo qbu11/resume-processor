@@ -1,0 +1,324 @@
+[
+    {
+        "type": "text",
+        "text": "姚 欣 怡",
+        "text_level": 1,
+        "bbox": [
+            68,
+            79,
+            230,
+            108
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "应 聘 岗 位：新 媒 体 岗",
+        "bbox": [
+            33,
+            141,
+            295,
+            165
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "生日：2003.11.21",
+        "bbox": [
+            374,
+            60,
+            564,
+            79
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/85b1f80b05677ddad0bb5b434dfbdda6ca122baaa9a3918a9c1489e21c0d5a2f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            374,
+            91,
+            400,
+            110
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "现居地址：福建厦门集美区",
+        "bbox": [
+            388,
+            93,
+            633,
+            111
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/09efeb741780d4fcd9f1cfab2f8e0fe1308255ba0d23954864adcbbf59b552ca.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            373,
+            128,
+            400,
+            147
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "电话：15805074627",
+        "bbox": [
+            393,
+            130,
+            586,
+            149
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/315eef0d090e4d9f4acae90894b99c7a614ce02b4b3d79cb4c5d684dfbd48a97.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            712,
+            38,
+            934,
+            256
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "邮箱：yaoxinyiripley@163.com ",
+        "bbox": [
+            383,
+            167,
+            680,
+            187
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "教育 背景",
+        "text_level": 1,
+        "bbox": [
+            122,
+            250,
+            226,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "厦 门 理 工 学 院",
+        "text_level": 1,
+        "bbox": [
+            107,
+            286,
+            295,
+            310
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "英 语",
+        "text_level": 1,
+        "bbox": [
+            431,
+            286,
+            495,
+            310
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2021 –- 2025 ",
+        "bbox": [
+            789,
+            287,
+            936,
+            309
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "主修课程：综合英语、英语阅读、语言学、英语翻译、西方文化翻译与文化、英语语法、口语交际、跨文化交际、英语写作、英语演讲与辩论等。",
+        "bbox": [
+            67,
+            318,
+            942,
+            359
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "专业 技能",
+        "text_level": 1,
+        "bbox": [
+            85,
+            376,
+            230,
+            397
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "语言证书 英语四六级证书（CET6）与英语专四证书（TEM4） 普通话二甲证书",
+        "bbox": [
+            102,
+            417,
+            621,
+            476
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "软件技能",
+        "bbox": [
+            105,
+            481,
+            183,
+            498
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "计算机二级证书（MS Office 高级应用与设计）",
+        "bbox": [
+            178,
+            502,
+            583,
+            520
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "熟悉剪映、ps 等软件",
+        "bbox": [
+            178,
+            524,
+            383,
+            541
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 机动车驾驶证 ",
+        "bbox": [
+            178,
+            546,
+            324,
+            562
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "个人 亮点",
+        "text_level": 1,
+        "bbox": [
+            117,
+            577,
+            223,
+            599
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 创造能力：具有良好文案编辑能力和图片审美能力，擅长从感受出发进行审美创作。  \n 熟悉新媒体平台：熟悉抖音、小红书等主流短视频内容形式，是重度的互联网冲浪选手。  \n 出色的沟通技巧：我具备良好的沟通和社交能力，性格开朗，语言表达能力较强，能够清晰、准确地传达信息，。  \n 灵活应变和快速学习的能力：学习能力强，我能够在新的环境中迅速适应并学习，思维敏捷，能够有效应对各种挑战并找到解决方案。",
+        "bbox": [
+            63,
+            613,
+            932,
+            743
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "实践 经历",
+        "text_level": 1,
+        "bbox": [
+            80,
+            758,
+            225,
+            778
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": " 班级实践：作为组织委员，在学院举办的活动中参与策划、拍摄与后续公众号运营的工作。",
+        "bbox": [
+            78,
+            797,
+            805,
+            816
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "学校活动：个人积极参与学校辩论社团比赛，增长口才与思维能力。",
+        "bbox": [
+            65,
+            820,
+            626,
+            837
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "社会活动：在自媒体平台发布个人生活作品，虽然粉丝不多，但是培养了我的“网感“。",
+        "bbox": [
+            80,
+            841,
+            783,
+            860
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "工作 经历",
+        "text_level": 1,
+        "bbox": [
+            80,
+            903,
+            228,
+            923
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "暂无 ",
+        "bbox": [
+            67,
+            945,
+            107,
+            960
+        ],
+        "page_idx": 0
+    }
+]

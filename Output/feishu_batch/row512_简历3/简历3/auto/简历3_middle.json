@@ -1,0 +1,4827 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        33,
+                        28,
+                        117,
+                        55
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                26,
+                                120,
+                                58
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        28,
+                                        61,
+                                        56
+                                    ],
+                                    "score": 1.0,
+                                    "content": "王",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        88,
+                                        26,
+                                        120,
+                                        58
+                                    ],
+                                    "score": 1.0,
+                                    "content": "棉",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0.5,
+                    "virtual_lines": [
+                        {
+                            "bbox": [
+                                33,
+                                28,
+                                117,
+                                41.5
+                            ],
+                            "spans": [],
+                            "index": 0
+                        },
+                        {
+                            "bbox": [
+                                33,
+                                41.5,
+                                117,
+                                55.0
+                            ],
+                            "spans": [],
+                            "index": 1
+                        }
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        149,
+                        38,
+                        257,
+                        52
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                149,
+                                38,
+                                257,
+                                52
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        149,
+                                        38,
+                                        257,
+                                        52
+                                    ],
+                                    "score": 1.0,
+                                    "content": "求职意向：运营、财务",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        419,
+                        21,
+                        501,
+                        135
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                419,
+                                21,
+                                501,
+                                135
+                            ],
+                            "group_id": 8,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        419,
+                                        21,
+                                        501,
+                                        135
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                419,
+                                                21,
+                                                501,
+                                                135
+                                            ],
+                                            "score": 0.959,
+                                            "type": "image",
+                                            "image_path": "d14399d47eb3d9a7344350b89344513e738e4b85a1160849bac00f99d76adeb5.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        419,
+                                        21,
+                                        501,
+                                        135
+                                    ],
+                                    "spans": [],
+                                    "index": 3
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        34,
+                        66,
+                        50,
+                        82
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                34,
+                                66,
+                                50,
+                                82
+                            ],
+                            "group_id": 0,
+                            "lines": [],
+                            "index": 4,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        66,
+                                        50,
+                                        82
+                                    ],
+                                    "spans": [],
+                                    "index": 4
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        67,
+                        132,
+                        80
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                65,
+                                131,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        65,
+                                        52,
+                                        83
+                                    ],
+                                    "score": 0.0,
+                                    "content": "",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        51,
+                                        68,
+                                        131,
+                                        80
+                                    ],
+                                    "score": 1.0,
+                                    "content": "生日：2003-01-13",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        174,
+                        66,
+                        190,
+                        81
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                174,
+                                66,
+                                190,
+                                81
+                            ],
+                            "group_id": 4,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        66,
+                                        190,
+                                        81
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                174,
+                                                66,
+                                                190,
+                                                81
+                                            ],
+                                            "score": 0.153,
+                                            "type": "image",
+                                            "image_path": "a6f8820b49f43a51e7989fd55cfccb978f43dee4f1c2ae006d0c81a87d701fef.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 6,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        66,
+                                        190,
+                                        81
+                                    ],
+                                    "spans": [],
+                                    "index": 6
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        194,
+                        67,
+                        234,
+                        80
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                194,
+                                66,
+                                235,
+                                81
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        194,
+                                        66,
+                                        235,
+                                        81
+                                    ],
+                                    "score": 1.0,
+                                    "content": "性别：女",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 7
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        34,
+                        88,
+                        50,
+                        103
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                34,
+                                88,
+                                50,
+                                103
+                            ],
+                            "group_id": 1,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        88,
+                                        50,
+                                        103
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                34,
+                                                88,
+                                                50,
+                                                103
+                                            ],
+                                            "score": 0.712,
+                                            "type": "image",
+                                            "image_path": "faddfa7a2fdd91603758dc07071505e0500356bf7b389ceb8969a097d7b1041b.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        88,
+                                        50,
+                                        103
+                                    ],
+                                    "spans": [],
+                                    "index": 8
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        52,
+                        89,
+                        99,
+                        102
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                88,
+                                100,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        88,
+                                        100,
+                                        102
+                                    ],
+                                    "score": 1.0,
+                                    "content": "学历：本科",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        174,
+                        88,
+                        190,
+                        103
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                174,
+                                88,
+                                190,
+                                103
+                            ],
+                            "group_id": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        88,
+                                        190,
+                                        103
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                174,
+                                                88,
+                                                190,
+                                                103
+                                            ],
+                                            "score": 0.12,
+                                            "type": "image",
+                                            "image_path": "668040289b828fcb79574921d01ceacf2d9bba633b995d3d20bb1fed080b7d75.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 10,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        88,
+                                        190,
+                                        103
+                                    ],
+                                    "spans": [],
+                                    "index": 10
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        193,
+                        89,
+                        289,
+                        102
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                196,
+                                90,
+                                287,
+                                100
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        196,
+                                        90,
+                                        287,
+                                        100
+                                    ],
+                                    "score": 1.0,
+                                    "content": "意向城市：广州、深圳",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        34,
+                        112,
+                        50,
+                        127
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                34,
+                                112,
+                                50,
+                                127
+                            ],
+                            "group_id": 2,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        112,
+                                        50,
+                                        127
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                34,
+                                                112,
+                                                50,
+                                                127
+                                            ],
+                                            "score": 0.695,
+                                            "type": "image",
+                                            "image_path": "95545ca56324c26ecff2daaed20f8b5f7ca3ddd9610e790988e60e4e92de7463.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 12,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        112,
+                                        50,
+                                        127
+                                    ],
+                                    "spans": [],
+                                    "index": 12
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        51,
+                        112,
+                        138,
+                        124
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                113,
+                                139,
+                                123
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        113,
+                                        139,
+                                        123
+                                    ],
+                                    "score": 1.0,
+                                    "content": "电话：13430410898",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        }
+                    ],
+                    "index": 13
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        174,
+                        112,
+                        190,
+                        127
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                174,
+                                112,
+                                190,
+                                127
+                            ],
+                            "group_id": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        112,
+                                        190,
+                                        127
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                174,
+                                                112,
+                                                190,
+                                                127
+                                            ],
+                                            "score": 0.099,
+                                            "type": "image",
+                                            "image_path": "f62ba0218f8bbe5fb5846fe1254ef8a2868c295cbafcbc6d27e80ac71797f1c7.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 14,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        112,
+                                        190,
+                                        127
+                                    ],
+                                    "spans": [],
+                                    "index": 14
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        192,
+                        113,
+                        319,
+                        126
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                194,
+                                113,
+                                319,
+                                126
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        194,
+                                        113,
+                                        319,
+                                        126
+                                    ],
+                                    "score": 1.0,
+                                    "content": "邮箱：wmian0113@163.com",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        }
+                    ],
+                    "index": 15
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        61,
+                        138,
+                        123,
+                        154
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                137,
+                                125,
+                                156
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        137,
+                                        125,
+                                        156
+                                    ],
+                                    "score": 1.0,
+                                    "content": "教育背景",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16
+                        }
+                    ],
+                    "index": 16
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        158,
+                        99,
+                        168
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                156,
+                                100,
+                                170
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        156,
+                                        100,
+                                        170
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2021.9-2025.6",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17
+                        }
+                    ],
+                    "index": 17
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        33,
+                        172,
+                        86,
+                        184
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                173,
+                                86,
+                                184
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        173,
+                                        86,
+                                        184
+                                    ],
+                                    "score": 1.0,
+                                    "content": "财务管理专业",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        189,
+                        557,
+                        217
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                191,
+                                558,
+                                201
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        191,
+                                        558,
+                                        201
+                                    ],
+                                    "score": 1.0,
+                                    "content": "主修课程：商务统计学（python）、会计学原理、初级财务会计、中级财务会计、财务管理、金融市场学、金融市场学、成本会计、税法、经",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19
+                        },
+                        {
+                            "bbox": [
+                                33,
+                                205,
+                                259,
+                                216
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        205,
+                                        259,
+                                        216
+                                    ],
+                                    "score": 1.0,
+                                    "content": "济法、会计电算化（用友 ERP 软件）、Excel 财务职场实训等",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20
+                        }
+                    ],
+                    "index": 19.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        65,
+                        224,
+                        126,
+                        240
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                63,
+                                222,
+                                128,
+                                242
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        63,
+                                        222,
+                                        128,
+                                        242
+                                    ],
+                                    "score": 1.0,
+                                    "content": "校 外 经 历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        }
+                    ],
+                    "index": 21
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        244,
+                        105,
+                        254
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                243,
+                                105,
+                                255
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        243,
+                                        105,
+                                        255
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2024.1-2024-3",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        }
+                    ],
+                    "index": 22
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        463,
+                        243,
+                        564,
+                        255
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                463,
+                                243,
+                                564,
+                                255
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        463,
+                                        243,
+                                        564,
+                                        255
+                                    ],
+                                    "score": 1.0,
+                                    "content": "毕马威华振会计师事务所",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23
+                        }
+                    ],
+                    "index": 23
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        37,
+                        259,
+                        76,
+                        271
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                258,
+                                76,
+                                271
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        258,
+                                        76,
+                                        271
+                                    ],
+                                    "score": 1.0,
+                                    "content": "审计助理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 24
+                        }
+                    ],
+                    "index": 24
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        274,
+                        519,
+                        286
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                275,
+                                518,
+                                285
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        275,
+                                        518,
+                                        285
+                                    ],
+                                    "score": 1.0,
+                                    "content": "审计项目：审核客户方的规章制度、财务报表及其他凭证资料，负责业务数据复核就异常的科目变动原因做好分析并撰写备忘录。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 25
+                        }
+                    ],
+                    "index": 25
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        38,
+                        290,
+                        563,
+                        317
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                290,
+                                560,
+                                301
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        290,
+                                        560,
+                                        301
+                                    ],
+                                    "score": 1.0,
+                                    "content": "审计底稿：与被审计单位财务、销售等部门沟通，负责资产、负债等 7大报表科目的审核，编写货币资金、固定资产、营业收入、营业成本、",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 26
+                        },
+                        {
+                            "bbox": [
+                                38,
+                                306,
+                                127,
+                                316
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        306,
+                                        127,
+                                        316
+                                    ],
+                                    "score": 1.0,
+                                    "content": "管理费用等科目的底稿。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 27
+                        }
+                    ],
+                    "index": 26.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        321,
+                        563,
+                        349
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                322,
+                                564,
+                                332
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        322,
+                                        564,
+                                        332
+                                    ],
+                                    "score": 1.0,
+                                    "content": "函证项目：执行函证程序，对银行函证发函，进行固定资产盘点，根据银行账户信息统计发函信息、确认回函内容，形成数据分析计算回函比",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 28
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                336,
+                                179,
+                                349
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        336,
+                                        179,
+                                        349
+                                    ],
+                                    "score": 1.0,
+                                    "content": "例，针对未回函的内容进行替代测试。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 29
+                        }
+                    ],
+                    "index": 28.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        352,
+                        115,
+                        363
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                353,
+                                114,
+                                363
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        353,
+                                        114,
+                                        363
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2023.10-2023.12",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 30
+                        }
+                    ],
+                    "index": 30
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        522,
+                        352,
+                        561,
+                        365
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                522,
+                                352,
+                                561,
+                                365
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        522,
+                                        352,
+                                        561,
+                                        365
+                                    ],
+                                    "score": 1.0,
+                                    "content": "清博智能",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 31
+                        }
+                    ],
+                    "index": 31
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        37,
+                        367,
+                        102,
+                        380
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                368,
+                                102,
+                                380
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        368,
+                                        102,
+                                        380
+                                    ],
+                                    "score": 1.0,
+                                    "content": "数据分析实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 32
+                        }
+                    ],
+                    "index": 32
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        383,
+                        569,
+                        428
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                384,
+                                567,
+                                395
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        384,
+                                        567,
+                                        395
+                                    ],
+                                    "score": 1.0,
+                                    "content": " 通过清博舆情系统监测的各平台数据，结合客户需求，熟练运用office 和其他应用软件进行数据分析，清理数据中的异常值，提升数据质量",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 33
+                        },
+                        {
+                            "bbox": [
+                                45,
+                                401,
+                                312,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        45,
+                                        401,
+                                        312,
+                                        410
+                                    ],
+                                    "score": 1.0,
+                                    "content": "余分析准确度；制作图表，在职期间累计撰写完成 20份数据分析报告；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 34
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                415,
+                                475,
+                                426
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        415,
+                                        475,
+                                        426
+                                    ],
+                                    "score": 1.0,
+                                    "content": " 分析与研究网络舆情事件，判断事件潜在风险，根据自己的思考提出针对性应对建议，最终形成网络舆情分析报告。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 35
+                        }
+                    ],
+                    "index": 34
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        431,
+                        88,
+                        442
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                430,
+                                88,
+                                443
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        430,
+                                        88,
+                                        443
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022-2024",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 36
+                        }
+                    ],
+                    "index": 36
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        526,
+                        430,
+                        565,
+                        442
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                525,
+                                430,
+                                566,
+                                444
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        525,
+                                        430,
+                                        566,
+                                        444
+                                    ],
+                                    "score": 1.0,
+                                    "content": "校外兼职",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 37
+                        }
+                    ],
+                    "index": 37
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        445,
+                        565,
+                        474
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                447,
+                                566,
+                                457
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        447,
+                                        566,
+                                        457
+                                    ],
+                                    "score": 1.0,
+                                    "content": "家教兼职：在校期间做过多段上门家教兼职，负责初中的英语和理科辅导，把控教学进度，制定教学计划，总计辅导过 10 名学生，学生成绩",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 38
+                        },
+                        {
+                            "bbox": [
+                                37,
+                                462,
+                                148,
+                                474
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        462,
+                                        64,
+                                        474
+                                    ],
+                                    "score": 1.0,
+                                    "content": "平均高",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        65,
+                                        462,
+                                        84,
+                                        473
+                                    ],
+                                    "score": 0.86,
+                                    "content": "30 \\%",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        84,
+                                        462,
+                                        148,
+                                        474
+                                    ],
+                                    "score": 1.0,
+                                    "content": "，获得家长认可。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 39
+                        }
+                    ],
+                    "index": 38.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        477,
+                        563,
+                        505
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                478,
+                                565,
+                                488
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        478,
+                                        565,
+                                        488
+                                    ],
+                                    "score": 1.0,
+                                    "content": "PPT 兼职：课余时间长期兼职线上 PPT 代做，精通数据可视化与 PPT高级功能，曾负责制作述职报告和企业年终总结等企业级PPT，擅长战",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 40
+                        },
+                        {
+                            "bbox": [
+                                37,
+                                493,
+                                181,
+                                504
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        493,
+                                        149,
+                                        503
+                                    ],
+                                    "score": 1.0,
+                                    "content": "略逻辑视觉化，累计成单金额",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        150,
+                                        493,
+                                        177,
+                                        504
+                                    ],
+                                    "score": 0.81,
+                                    "content": "5 0 0 0 +",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        177,
+                                        493,
+                                        181,
+                                        503
+                                    ],
+                                    "score": 1.0,
+                                    "content": "。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 41
+                        }
+                    ],
+                    "index": 40.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        33,
+                        509,
+                        123,
+                        525
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                505,
+                                126,
+                                528
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        505,
+                                        126,
+                                        528
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在校经历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 42
+                        }
+                    ],
+                    "index": 42
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        528,
+                        99,
+                        539
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                527,
+                                100,
+                                540
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        527,
+                                        100,
+                                        540
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022.5-2023.5",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 43
+                        }
+                    ],
+                    "index": 43
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        485,
+                        528,
+                        559,
+                        540
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                485,
+                                527,
+                                560,
+                                540
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        485,
+                                        527,
+                                        560,
+                                        540
+                                    ],
+                                    "score": 1.0,
+                                    "content": "校排球协会副会长",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 44
+                        }
+                    ],
+                    "index": 44
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        32,
+                        544,
+                        276,
+                        556
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                545,
+                                276,
+                                556
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        545,
+                                        276,
+                                        556
+                                    ],
+                                    "score": 1.0,
+                                    "content": "财务管理：管理社团财务支出，负责社团物资的采购及报销工作；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 45
+                        }
+                    ],
+                    "index": 45
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        32,
+                        560,
+                        564,
+                        603
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                561,
+                                562,
+                                570
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        561,
+                                        562,
+                                        570
+                                    ],
+                                    "score": 1.0,
+                                    "content": "活动策划：作为社团负责人，协助校文体部组织策划 2场大型校级排球比赛，包括宣传落地、人员安排、场地选择，工作协调等。活动中组织",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 46
+                        },
+                        {
+                            "bbox": [
+                                32,
+                                575,
+                                314,
+                                587
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        575,
+                                        50,
+                                        586
+                                    ],
+                                    "score": 0.77,
+                                    "content": "^ { 1 0 + }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        50,
+                                        575,
+                                        314,
+                                        587
+                                    ],
+                                    "score": 1.0,
+                                    "content": "部门成员协调流程、保障比赛顺利执行。每场平均吸引 100 多人参加；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 47
+                        },
+                        {
+                            "bbox": [
+                                31,
+                                590,
+                                482,
+                                603
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        590,
+                                        453,
+                                        603
+                                    ],
+                                    "score": 1.0,
+                                    "content": "媒体运营:运营社团官方公众号，进行内容规划统筹，图片采集等工作。在职期间发布推文 10 余篇，阅读量平均",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        453,
+                                        591,
+                                        475,
+                                        601
+                                    ],
+                                    "score": 0.82,
+                                    "content": "4 0 0 +",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        476,
+                                        590,
+                                        482,
+                                        603
+                                    ],
+                                    "score": 1.0,
+                                    "content": "。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 48
+                        }
+                    ],
+                    "index": 47
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        32,
+                        609,
+                        65,
+                        620
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                608,
+                                65,
+                                621
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        608,
+                                        65,
+                                        621
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2023.9",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 49
+                        }
+                    ],
+                    "index": 49
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        462,
+                        609,
+                        555,
+                        621
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                464,
+                                609,
+                                555,
+                                620
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        464,
+                                        609,
+                                        555,
+                                        620
+                                    ],
+                                    "score": 1.0,
+                                    "content": "高教杯建模大赛论文手",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 50
+                        }
+                    ],
+                    "index": 50
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        32,
+                        626,
+                        555,
+                        669
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                627,
+                                509,
+                                637
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        628,
+                                        354,
+                                        637
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在第 16 届“高教杯”数模竞赛中担任团队队长，并运用 Excel与 Origin 软件对 80 万",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        354,
+                                        627,
+                                        361,
+                                        636
+                                    ],
+                                    "score": 0.62,
+                                    "content": "^ +",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        361,
+                                        628,
+                                        509,
+                                        637
+                                    ],
+                                    "score": 1.0,
+                                    "content": "的原始数据进行分析整合和可视化处理；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 51
+                        },
+                        {
+                            "bbox": [
+                                32,
+                                642,
+                                551,
+                                653
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        642,
+                                        551,
+                                        653
+                                    ],
+                                    "score": 1.0,
+                                    "content": "协助团队成员建立 ARIMA 预测模型，完成题为《基于 ARIMA预测模型的蔬菜类商品的自动定价与补货决策》的 2 万字论文编辑与格式处",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 52
+                        },
+                        {
+                            "bbox": [
+                                32,
+                                658,
+                                131,
+                                669
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        658,
+                                        131,
+                                        669
+                                    ],
+                                    "score": 1.0,
+                                    "content": "理，最终获得校级优秀奖。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 53
+                        }
+                    ],
+                    "index": 52
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        32,
+                        675,
+                        99,
+                        686
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                675,
+                                99,
+                                686
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        675,
+                                        99,
+                                        686
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022.5-2024.5",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 54
+                        }
+                    ],
+                    "index": 54
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        502,
+                        674,
+                        559,
+                        687
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                503,
+                                674,
+                                560,
+                                687
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        503,
+                                        674,
+                                        560,
+                                        687
+                                    ],
+                                    "score": 1.0,
+                                    "content": "院排球队队长",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 55
+                        }
+                    ],
+                    "index": 55
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        691,
+                        557,
+                        720
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                692,
+                                557,
+                                703
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        692,
+                                        557,
+                                        703
+                                    ],
+                                    "score": 1.0,
+                                    "content": "负责球队整体的日常运营管理，包括纳新（通过自媒体、微信公众号等发布纳新消息）、队员管理、考勤、每周训练等。在职期间，带领院排",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 56
+                        },
+                        {
+                            "bbox": [
+                                32,
+                                708,
+                                392,
+                                718
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        708,
+                                        392,
+                                        718
+                                    ],
+                                    "score": 1.0,
+                                    "content": "球队参赛连续2 年获得校区排球赛冠军，2022 年华南师范大学阳光体育运动会排球比赛总冠军。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 57
+                        }
+                    ],
+                    "index": 56.5
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        47,
+                        725,
+                        134,
+                        741
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                45,
+                                723,
+                                134,
+                                742
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        45,
+                                        723,
+                                        134,
+                                        742
+                                    ],
+                                    "score": 1.0,
+                                    "content": "相关技能",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 58
+                        }
+                    ],
+                    "index": 58
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        40,
+                        752,
+                        446,
+                        765
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                753,
+                                424,
+                                765
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        753,
+                                        424,
+                                        765
+                                    ],
+                                    "score": 1.0,
+                                    "content": "语言技能：普通话二乙，英语 CET-4 证书，英语 CET-6 证书，在读专业为全英教学，读写译水平良好。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 59
+                        }
+                    ],
+                    "index": 59
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        768,
+                        533,
+                        780
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                769,
+                                527,
+                                781
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        769,
+                                        527,
+                                        781
+                                    ],
+                                    "score": 1.0,
+                                    "content": "办公技能：计算机一级，计算机二级证书，熟练掌握 Office 软件，Excel 数据分析（vlookup、数据透视表），MySQL，用友 ERP。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 60
+                        }
+                    ],
+                    "index": 60
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        41,
+                        784,
+                        415,
+                        796
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                784,
+                                406,
+                                797
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        784,
+                                        406,
+                                        797
+                                    ],
+                                    "score": 1.0,
+                                    "content": "综合能力：性格友善、思维敏捷、勤奋好学、擅长组织策划，有良好的对外沟通和团队协作能力。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 61
+                        }
+                    ],
+                    "index": 61
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        41,
+                        800,
+                        426,
+                        812
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                801,
+                                426,
+                                811
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        801,
+                                        426,
+                                        811
+                                    ],
+                                    "score": 1.0,
+                                    "content": "爱好特长：擅长各类体育运动，爱好排球篮球，热爱看美剧和阅读各类书籍杂志，关注时事和流行文化。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 62
+                        }
+                    ],
+                    "index": 62
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        500,
+                        157,
+                        557,
+                        169
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                499,
+                                156,
+                                558,
+                                170
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        499,
+                                        156,
+                                        558,
+                                        170
+                                    ],
+                                    "score": 1.0,
+                                    "content": "华南师范大学",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        35,
+                        140,
+                        55,
+                        153
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                137,
+                                57,
+                                154
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        137,
+                                        57,
+                                        154
+                                    ],
+                                    "score": 0.775,
+                                    "content": "合",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        37,
+                        223,
+                        56,
+                        241
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                220,
+                                59,
+                                244
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        220,
+                                        59,
+                                        244
+                                    ],
+                                    "score": 0.0,
+                                    "content": "",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "discarded",
+                    "bbox": [
+                        43,
+                        725,
+                        58,
+                        740
+                    ],
+                    "lines": []
+                }
+            ],
+            "para_blocks": [
+                {
+                    "type": "title",
+                    "bbox": [
+                        33,
+                        28,
+                        117,
+                        55
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                26,
+                                120,
+                                58
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        28,
+                                        61,
+                                        56
+                                    ],
+                                    "score": 1.0,
+                                    "content": "王",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        88,
+                                        26,
+                                        120,
+                                        58
+                                    ],
+                                    "score": 1.0,
+                                    "content": "棉",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0.5,
+                    "virtual_lines": [
+                        {
+                            "bbox": [
+                                33,
+                                28,
+                                117,
+                                41.5
+                            ],
+                            "spans": [],
+                            "index": 0
+                        },
+                        {
+                            "bbox": [
+                                33,
+                                41.5,
+                                117,
+                                55.0
+                            ],
+                            "spans": [],
+                            "index": 1
+                        }
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        149,
+                        38,
+                        257,
+                        52
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                149,
+                                38,
+                                257,
+                                52
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        149,
+                                        38,
+                                        257,
+                                        52
+                                    ],
+                                    "score": 1.0,
+                                    "content": "求职意向：运营、财务",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2,
+                    "bbox_fs": [
+                        149,
+                        38,
+                        257,
+                        52
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        419,
+                        21,
+                        501,
+                        135
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                419,
+                                21,
+                                501,
+                                135
+                            ],
+                            "group_id": 8,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        419,
+                                        21,
+                                        501,
+                                        135
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                419,
+                                                21,
+                                                501,
+                                                135
+                                            ],
+                                            "score": 0.959,
+                                            "type": "image",
+                                            "image_path": "d14399d47eb3d9a7344350b89344513e738e4b85a1160849bac00f99d76adeb5.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        419,
+                                        21,
+                                        501,
+                                        135
+                                    ],
+                                    "spans": [],
+                                    "index": 3
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        34,
+                        66,
+                        50,
+                        82
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                34,
+                                66,
+                                50,
+                                82
+                            ],
+                            "group_id": 0,
+                            "lines": [],
+                            "index": 4,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        66,
+                                        50,
+                                        82
+                                    ],
+                                    "spans": [],
+                                    "index": 4
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        67,
+                        132,
+                        80
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                65,
+                                131,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        65,
+                                        52,
+                                        83
+                                    ],
+                                    "score": 0.0,
+                                    "content": "",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        51,
+                                        68,
+                                        131,
+                                        80
+                                    ],
+                                    "score": 1.0,
+                                    "content": "生日：2003-01-13",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 5,
+                    "bbox_fs": [
+                        33,
+                        65,
+                        131,
+                        83
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        174,
+                        66,
+                        190,
+                        81
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                174,
+                                66,
+                                190,
+                                81
+                            ],
+                            "group_id": 4,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        66,
+                                        190,
+                                        81
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                174,
+                                                66,
+                                                190,
+                                                81
+                                            ],
+                                            "score": 0.153,
+                                            "type": "image",
+                                            "image_path": "a6f8820b49f43a51e7989fd55cfccb978f43dee4f1c2ae006d0c81a87d701fef.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 6,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        66,
+                                        190,
+                                        81
+                                    ],
+                                    "spans": [],
+                                    "index": 6
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        194,
+                        67,
+                        234,
+                        80
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                194,
+                                66,
+                                235,
+                                81
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        194,
+                                        66,
+                                        235,
+                                        81
+                                    ],
+                                    "score": 1.0,
+                                    "content": "性别：女",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 7
+                        }
+                    ],
+                    "index": 7,
+                    "bbox_fs": [
+                        194,
+                        66,
+                        235,
+                        81
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        34,
+                        88,
+                        50,
+                        103
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                34,
+                                88,
+                                50,
+                                103
+                            ],
+                            "group_id": 1,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        88,
+                                        50,
+                                        103
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                34,
+                                                88,
+                                                50,
+                                                103
+                                            ],
+                                            "score": 0.712,
+                                            "type": "image",
+                                            "image_path": "faddfa7a2fdd91603758dc07071505e0500356bf7b389ceb8969a097d7b1041b.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        88,
+                                        50,
+                                        103
+                                    ],
+                                    "spans": [],
+                                    "index": 8
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        52,
+                        89,
+                        99,
+                        102
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                88,
+                                100,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        88,
+                                        100,
+                                        102
+                                    ],
+                                    "score": 1.0,
+                                    "content": "学历：本科",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9,
+                    "bbox_fs": [
+                        51,
+                        88,
+                        100,
+                        102
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        174,
+                        88,
+                        190,
+                        103
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                174,
+                                88,
+                                190,
+                                103
+                            ],
+                            "group_id": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        88,
+                                        190,
+                                        103
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                174,
+                                                88,
+                                                190,
+                                                103
+                                            ],
+                                            "score": 0.12,
+                                            "type": "image",
+                                            "image_path": "668040289b828fcb79574921d01ceacf2d9bba633b995d3d20bb1fed080b7d75.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 10,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        88,
+                                        190,
+                                        103
+                                    ],
+                                    "spans": [],
+                                    "index": 10
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        193,
+                        89,
+                        289,
+                        102
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                196,
+                                90,
+                                287,
+                                100
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        196,
+                                        90,
+                                        287,
+                                        100
+                                    ],
+                                    "score": 1.0,
+                                    "content": "意向城市：广州、深圳",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 11
+                        }
+                    ],
+                    "index": 11,
+                    "bbox_fs": [
+                        196,
+                        90,
+                        287,
+                        100
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        34,
+                        112,
+                        50,
+                        127
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                34,
+                                112,
+                                50,
+                                127
+                            ],
+                            "group_id": 2,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        112,
+                                        50,
+                                        127
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                34,
+                                                112,
+                                                50,
+                                                127
+                                            ],
+                                            "score": 0.695,
+                                            "type": "image",
+                                            "image_path": "95545ca56324c26ecff2daaed20f8b5f7ca3ddd9610e790988e60e4e92de7463.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 12,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        112,
+                                        50,
+                                        127
+                                    ],
+                                    "spans": [],
+                                    "index": 12
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        51,
+                        112,
+                        138,
+                        124
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                113,
+                                139,
+                                123
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        113,
+                                        139,
+                                        123
+                                    ],
+                                    "score": 1.0,
+                                    "content": "电话：13430410898",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        }
+                    ],
+                    "index": 13,
+                    "bbox_fs": [
+                        52,
+                        113,
+                        139,
+                        123
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        174,
+                        112,
+                        190,
+                        127
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                174,
+                                112,
+                                190,
+                                127
+                            ],
+                            "group_id": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        112,
+                                        190,
+                                        127
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                174,
+                                                112,
+                                                190,
+                                                127
+                                            ],
+                                            "score": 0.099,
+                                            "type": "image",
+                                            "image_path": "f62ba0218f8bbe5fb5846fe1254ef8a2868c295cbafcbc6d27e80ac71797f1c7.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 14,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        174,
+                                        112,
+                                        190,
+                                        127
+                                    ],
+                                    "spans": [],
+                                    "index": 14
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        192,
+                        113,
+                        319,
+                        126
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                194,
+                                113,
+                                319,
+                                126
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        194,
+                                        113,
+                                        319,
+                                        126
+                                    ],
+                                    "score": 1.0,
+                                    "content": "邮箱：wmian0113@163.com",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        }
+                    ],
+                    "index": 15,
+                    "bbox_fs": [
+                        194,
+                        113,
+                        319,
+                        126
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        61,
+                        138,
+                        123,
+                        154
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                137,
+                                125,
+                                156
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        137,
+                                        125,
+                                        156
+                                    ],
+                                    "score": 1.0,
+                                    "content": "教育背景",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16
+                        }
+                    ],
+                    "index": 16
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        158,
+                        99,
+                        168
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                156,
+                                100,
+                                170
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        156,
+                                        100,
+                                        170
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2021.9-2025.6",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17
+                        }
+                    ],
+                    "index": 17,
+                    "bbox_fs": [
+                        31,
+                        156,
+                        100,
+                        170
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        33,
+                        172,
+                        86,
+                        184
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                173,
+                                86,
+                                184
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        173,
+                                        86,
+                                        184
+                                    ],
+                                    "score": 1.0,
+                                    "content": "财务管理专业",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        189,
+                        557,
+                        217
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                191,
+                                558,
+                                201
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        191,
+                                        558,
+                                        201
+                                    ],
+                                    "score": 1.0,
+                                    "content": "主修课程：商务统计学（python）、会计学原理、初级财务会计、中级财务会计、财务管理、金融市场学、金融市场学、成本会计、税法、经",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 19
+                        },
+                        {
+                            "bbox": [
+                                33,
+                                205,
+                                259,
+                                216
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        205,
+                                        259,
+                                        216
+                                    ],
+                                    "score": 1.0,
+                                    "content": "济法、会计电算化（用友 ERP 软件）、Excel 财务职场实训等",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 20
+                        }
+                    ],
+                    "index": 19.5,
+                    "bbox_fs": [
+                        33,
+                        191,
+                        558,
+                        216
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        65,
+                        224,
+                        126,
+                        240
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                63,
+                                222,
+                                128,
+                                242
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        63,
+                                        222,
+                                        128,
+                                        242
+                                    ],
+                                    "score": 1.0,
+                                    "content": "校 外 经 历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 21
+                        }
+                    ],
+                    "index": 21
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        244,
+                        105,
+                        254
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                243,
+                                105,
+                                255
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        243,
+                                        105,
+                                        255
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2024.1-2024-3",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 22
+                        }
+                    ],
+                    "index": 22,
+                    "bbox_fs": [
+                        36,
+                        243,
+                        105,
+                        255
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        463,
+                        243,
+                        564,
+                        255
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                463,
+                                243,
+                                564,
+                                255
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        463,
+                                        243,
+                                        564,
+                                        255
+                                    ],
+                                    "score": 1.0,
+                                    "content": "毕马威华振会计师事务所",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 23
+                        }
+                    ],
+                    "index": 23,
+                    "bbox_fs": [
+                        463,
+                        243,
+                        564,
+                        255
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        37,
+                        259,
+                        76,
+                        271
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                258,
+                                76,
+                                271
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        258,
+                                        76,
+                                        271
+                                    ],
+                                    "score": 1.0,
+                                    "content": "审计助理",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 24
+                        }
+                    ],
+                    "index": 24
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        274,
+                        519,
+                        286
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                275,
+                                518,
+                                285
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        275,
+                                        518,
+                                        285
+                                    ],
+                                    "score": 1.0,
+                                    "content": "审计项目：审核客户方的规章制度、财务报表及其他凭证资料，负责业务数据复核就异常的科目变动原因做好分析并撰写备忘录。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 25
+                        }
+                    ],
+                    "index": 25,
+                    "bbox_fs": [
+                        38,
+                        275,
+                        518,
+                        285
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        38,
+                        290,
+                        563,
+                        317
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                290,
+                                560,
+                                301
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        290,
+                                        560,
+                                        301
+                                    ],
+                                    "score": 1.0,
+                                    "content": "审计底稿：与被审计单位财务、销售等部门沟通，负责资产、负债等 7大报表科目的审核，编写货币资金、固定资产、营业收入、营业成本、",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 26
+                        },
+                        {
+                            "bbox": [
+                                38,
+                                306,
+                                127,
+                                316
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        306,
+                                        127,
+                                        316
+                                    ],
+                                    "score": 1.0,
+                                    "content": "管理费用等科目的底稿。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 27
+                        }
+                    ],
+                    "index": 26.5,
+                    "bbox_fs": [
+                        38,
+                        290,
+                        560,
+                        316
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        321,
+                        563,
+                        349
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                322,
+                                564,
+                                332
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        322,
+                                        564,
+                                        332
+                                    ],
+                                    "score": 1.0,
+                                    "content": "函证项目：执行函证程序，对银行函证发函，进行固定资产盘点，根据银行账户信息统计发函信息、确认回函内容，形成数据分析计算回函比",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 28
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                336,
+                                179,
+                                349
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        336,
+                                        179,
+                                        349
+                                    ],
+                                    "score": 1.0,
+                                    "content": "例，针对未回函的内容进行替代测试。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 29
+                        }
+                    ],
+                    "index": 28.5,
+                    "bbox_fs": [
+                        36,
+                        322,
+                        564,
+                        349
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        352,
+                        115,
+                        363
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                353,
+                                114,
+                                363
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        353,
+                                        114,
+                                        363
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2023.10-2023.12",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 30
+                        }
+                    ],
+                    "index": 30,
+                    "bbox_fs": [
+                        37,
+                        353,
+                        114,
+                        363
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        522,
+                        352,
+                        561,
+                        365
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                522,
+                                352,
+                                561,
+                                365
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        522,
+                                        352,
+                                        561,
+                                        365
+                                    ],
+                                    "score": 1.0,
+                                    "content": "清博智能",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 31
+                        }
+                    ],
+                    "index": 31,
+                    "bbox_fs": [
+                        522,
+                        352,
+                        561,
+                        365
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        37,
+                        367,
+                        102,
+                        380
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                368,
+                                102,
+                                380
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        368,
+                                        102,
+                                        380
+                                    ],
+                                    "score": 1.0,
+                                    "content": "数据分析实习生",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 32
+                        }
+                    ],
+                    "index": 32
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        383,
+                        569,
+                        428
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                384,
+                                567,
+                                395
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        384,
+                                        567,
+                                        395
+                                    ],
+                                    "score": 1.0,
+                                    "content": " 通过清博舆情系统监测的各平台数据，结合客户需求，熟练运用office 和其他应用软件进行数据分析，清理数据中的异常值，提升数据质量",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 33
+                        },
+                        {
+                            "bbox": [
+                                45,
+                                401,
+                                312,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        45,
+                                        401,
+                                        312,
+                                        410
+                                    ],
+                                    "score": 1.0,
+                                    "content": "余分析准确度；制作图表，在职期间累计撰写完成 20份数据分析报告；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 34
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                415,
+                                475,
+                                426
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        415,
+                                        475,
+                                        426
+                                    ],
+                                    "score": 1.0,
+                                    "content": " 分析与研究网络舆情事件，判断事件潜在风险，根据自己的思考提出针对性应对建议，最终形成网络舆情分析报告。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 35
+                        }
+                    ],
+                    "index": 34,
+                    "bbox_fs": [
+                        36,
+                        384,
+                        567,
+                        426
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        37,
+                        431,
+                        88,
+                        442
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                430,
+                                88,
+                                443
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        430,
+                                        88,
+                                        443
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022-2024",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 36
+                        }
+                    ],
+                    "index": 36,
+                    "bbox_fs": [
+                        36,
+                        430,
+                        88,
+                        443
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        526,
+                        430,
+                        565,
+                        442
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                525,
+                                430,
+                                566,
+                                444
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        525,
+                                        430,
+                                        566,
+                                        444
+                                    ],
+                                    "score": 1.0,
+                                    "content": "校外兼职",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 37
+                        }
+                    ],
+                    "index": 37,
+                    "bbox_fs": [
+                        525,
+                        430,
+                        566,
+                        444
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        34,
+                        445,
+                        565,
+                        474
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                447,
+                                566,
+                                457
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        447,
+                                        566,
+                                        457
+                                    ],
+                                    "score": 1.0,
+                                    "content": "家教兼职：在校期间做过多段上门家教兼职，负责初中的英语和理科辅导，把控教学进度，制定教学计划，总计辅导过 10 名学生，学生成绩",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 38
+                        },
+                        {
+                            "bbox": [
+                                37,
+                                462,
+                                148,
+                                474
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        462,
+                                        64,
+                                        474
+                                    ],
+                                    "score": 1.0,
+                                    "content": "平均高",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        65,
+                                        462,
+                                        84,
+                                        473
+                                    ],
+                                    "score": 0.86,
+                                    "content": "30 \\%",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        84,
+                                        462,
+                                        148,
+                                        474
+                                    ],
+                                    "score": 1.0,
+                                    "content": "，获得家长认可。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 39
+                        }
+                    ],
+                    "index": 38.5,
+                    "bbox_fs": [
+                        37,
+                        447,
+                        566,
+                        474
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        36,
+                        477,
+                        563,
+                        505
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                478,
+                                565,
+                                488
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        478,
+                                        565,
+                                        488
+                                    ],
+                                    "score": 1.0,
+                                    "content": "PPT 兼职：课余时间长期兼职线上 PPT 代做，精通数据可视化与 PPT高级功能，曾负责制作述职报告和企业年终总结等企业级PPT，擅长战",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 40
+                        },
+                        {
+                            "bbox": [
+                                37,
+                                493,
+                                181,
+                                504
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        493,
+                                        149,
+                                        503
+                                    ],
+                                    "score": 1.0,
+                                    "content": "略逻辑视觉化，累计成单金额",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        150,
+                                        493,
+                                        177,
+                                        504
+                                    ],
+                                    "score": 0.81,
+                                    "content": "5 0 0 0 +",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        177,
+                                        493,
+                                        181,
+                                        503
+                                    ],
+                                    "score": 1.0,
+                                    "content": "。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 41
+                        }
+                    ],
+                    "index": 40.5,
+                    "bbox_fs": [
+                        37,
+                        478,
+                        565,
+                        504
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        33,
+                        509,
+                        123,
+                        525
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                505,
+                                126,
+                                528
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        505,
+                                        126,
+                                        528
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在校经历",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 42
+                        }
+                    ],
+                    "index": 42
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        528,
+                        99,
+                        539
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                527,
+                                100,
+                                540
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        527,
+                                        100,
+                                        540
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022.5-2023.5",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 43
+                        }
+                    ],
+                    "index": 43,
+                    "bbox_fs": [
+                        32,
+                        527,
+                        100,
+                        540
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        485,
+                        528,
+                        559,
+                        540
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                485,
+                                527,
+                                560,
+                                540
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        485,
+                                        527,
+                                        560,
+                                        540
+                                    ],
+                                    "score": 1.0,
+                                    "content": "校排球协会副会长",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 44
+                        }
+                    ],
+                    "index": 44,
+                    "bbox_fs": [
+                        485,
+                        527,
+                        560,
+                        540
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        32,
+                        544,
+                        276,
+                        556
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                545,
+                                276,
+                                556
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        545,
+                                        276,
+                                        556
+                                    ],
+                                    "score": 1.0,
+                                    "content": "财务管理：管理社团财务支出，负责社团物资的采购及报销工作；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 45
+                        }
+                    ],
+                    "index": 45,
+                    "bbox_fs": [
+                        32,
+                        545,
+                        276,
+                        556
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        32,
+                        560,
+                        564,
+                        603
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                561,
+                                562,
+                                570
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        561,
+                                        562,
+                                        570
+                                    ],
+                                    "score": 1.0,
+                                    "content": "活动策划：作为社团负责人，协助校文体部组织策划 2场大型校级排球比赛，包括宣传落地、人员安排、场地选择，工作协调等。活动中组织",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 46
+                        },
+                        {
+                            "bbox": [
+                                32,
+                                575,
+                                314,
+                                587
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        575,
+                                        50,
+                                        586
+                                    ],
+                                    "score": 0.77,
+                                    "content": "^ { 1 0 + }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        50,
+                                        575,
+                                        314,
+                                        587
+                                    ],
+                                    "score": 1.0,
+                                    "content": "部门成员协调流程、保障比赛顺利执行。每场平均吸引 100 多人参加；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 47
+                        },
+                        {
+                            "bbox": [
+                                31,
+                                590,
+                                482,
+                                603
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        590,
+                                        453,
+                                        603
+                                    ],
+                                    "score": 1.0,
+                                    "content": "媒体运营:运营社团官方公众号，进行内容规划统筹，图片采集等工作。在职期间发布推文 10 余篇，阅读量平均",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        453,
+                                        591,
+                                        475,
+                                        601
+                                    ],
+                                    "score": 0.82,
+                                    "content": "4 0 0 +",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        476,
+                                        590,
+                                        482,
+                                        603
+                                    ],
+                                    "score": 1.0,
+                                    "content": "。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 48
+                        }
+                    ],
+                    "index": 47,
+                    "bbox_fs": [
+                        31,
+                        561,
+                        562,
+                        603
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        32,
+                        609,
+                        65,
+                        620
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                608,
+                                65,
+                                621
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        608,
+                                        65,
+                                        621
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2023.9",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 49
+                        }
+                    ],
+                    "index": 49
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        462,
+                        609,
+                        555,
+                        621
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                464,
+                                609,
+                                555,
+                                620
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        464,
+                                        609,
+                                        555,
+                                        620
+                                    ],
+                                    "score": 1.0,
+                                    "content": "高教杯建模大赛论文手",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 50
+                        }
+                    ],
+                    "index": 50,
+                    "bbox_fs": [
+                        464,
+                        609,
+                        555,
+                        620
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        32,
+                        626,
+                        555,
+                        669
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                627,
+                                509,
+                                637
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        628,
+                                        354,
+                                        637
+                                    ],
+                                    "score": 1.0,
+                                    "content": "在第 16 届“高教杯”数模竞赛中担任团队队长，并运用 Excel与 Origin 软件对 80 万",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        354,
+                                        627,
+                                        361,
+                                        636
+                                    ],
+                                    "score": 0.62,
+                                    "content": "^ +",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        361,
+                                        628,
+                                        509,
+                                        637
+                                    ],
+                                    "score": 1.0,
+                                    "content": "的原始数据进行分析整合和可视化处理；",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 51
+                        },
+                        {
+                            "bbox": [
+                                32,
+                                642,
+                                551,
+                                653
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        642,
+                                        551,
+                                        653
+                                    ],
+                                    "score": 1.0,
+                                    "content": "协助团队成员建立 ARIMA 预测模型，完成题为《基于 ARIMA预测模型的蔬菜类商品的自动定价与补货决策》的 2 万字论文编辑与格式处",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 52
+                        },
+                        {
+                            "bbox": [
+                                32,
+                                658,
+                                131,
+                                669
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        658,
+                                        131,
+                                        669
+                                    ],
+                                    "score": 1.0,
+                                    "content": "理，最终获得校级优秀奖。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 53
+                        }
+                    ],
+                    "index": 52,
+                    "bbox_fs": [
+                        32,
+                        627,
+                        551,
+                        669
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        32,
+                        675,
+                        99,
+                        686
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                675,
+                                99,
+                                686
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        675,
+                                        99,
+                                        686
+                                    ],
+                                    "score": 1.0,
+                                    "content": "2022.5-2024.5",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 54
+                        }
+                    ],
+                    "index": 54
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        502,
+                        674,
+                        559,
+                        687
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                503,
+                                674,
+                                560,
+                                687
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        503,
+                                        674,
+                                        560,
+                                        687
+                                    ],
+                                    "score": 1.0,
+                                    "content": "院排球队队长",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 55
+                        }
+                    ],
+                    "index": 55,
+                    "bbox_fs": [
+                        503,
+                        674,
+                        560,
+                        687
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        691,
+                        557,
+                        720
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                692,
+                                557,
+                                703
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        692,
+                                        557,
+                                        703
+                                    ],
+                                    "score": 1.0,
+                                    "content": "负责球队整体的日常运营管理，包括纳新（通过自媒体、微信公众号等发布纳新消息）、队员管理、考勤、每周训练等。在职期间，带领院排",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 56
+                        },
+                        {
+                            "bbox": [
+                                32,
+                                708,
+                                392,
+                                718
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        708,
+                                        392,
+                                        718
+                                    ],
+                                    "score": 1.0,
+                                    "content": "球队参赛连续2 年获得校区排球赛冠军，2022 年华南师范大学阳光体育运动会排球比赛总冠军。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 57
+                        }
+                    ],
+                    "index": 56.5,
+                    "bbox_fs": [
+                        32,
+                        692,
+                        557,
+                        718
+                    ]
+                },
+                {
+                    "type": "title",
+                    "bbox": [
+                        47,
+                        725,
+                        134,
+                        741
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                45,
+                                723,
+                                134,
+                                742
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        45,
+                                        723,
+                                        134,
+                                        742
+                                    ],
+                                    "score": 1.0,
+                                    "content": "相关技能",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 58
+                        }
+                    ],
+                    "index": 58
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        40,
+                        752,
+                        446,
+                        765
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                753,
+                                424,
+                                765
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        753,
+                                        424,
+                                        765
+                                    ],
+                                    "score": 1.0,
+                                    "content": "语言技能：普通话二乙，英语 CET-4 证书，英语 CET-6 证书，在读专业为全英教学，读写译水平良好。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 59
+                        }
+                    ],
+                    "index": 59,
+                    "bbox_fs": [
+                        39,
+                        753,
+                        424,
+                        765
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        33,
+                        768,
+                        533,
+                        780
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                769,
+                                527,
+                                781
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        769,
+                                        527,
+                                        781
+                                    ],
+                                    "score": 1.0,
+                                    "content": "办公技能：计算机一级，计算机二级证书，熟练掌握 Office 软件，Excel 数据分析（vlookup、数据透视表），MySQL，用友 ERP。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 60
+                        }
+                    ],
+                    "index": 60,
+                    "bbox_fs": [
+                        38,
+                        769,
+                        527,
+                        781
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        41,
+                        784,
+                        415,
+                        796
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                784,
+                                406,
+                                797
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        784,
+                                        406,
+                                        797
+                                    ],
+                                    "score": 1.0,
+                                    "content": "综合能力：性格友善、思维敏捷、勤奋好学、擅长组织策划，有良好的对外沟通和团队协作能力。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 61
+                        }
+                    ],
+                    "index": 61,
+                    "bbox_fs": [
+                        38,
+                        784,
+                        406,
+                        797
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        41,
+                        800,
+                        426,
+                        812
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                801,
+                                426,
+                                811
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        801,
+                                        426,
+                                        811
+                                    ],
+                                    "score": 1.0,
+                                    "content": "爱好特长：擅长各类体育运动，爱好排球篮球，热爱看美剧和阅读各类书籍杂志，关注时事和流行文化。",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 62
+                        }
+                    ],
+                    "index": 62,
+                    "bbox_fs": [
+                        39,
+                        801,
+                        426,
+                        811
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "2.5.4"
+}

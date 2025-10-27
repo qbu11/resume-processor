@@ -1,0 +1,60 @@
+{
+  "test_time": "2025-10-24 17:48:38",
+  "statistics": {
+    "total_files": 5,
+    "download_success": 5,
+    "upload_success": 0
+  },
+  "file_details": [
+    {
+      "row_index": 0,
+      "wechat_id": "howred26637484",
+      "file_token": "OljIbqieYorg2uxIcHTcm5Ixnsc",
+      "file_name": "后端开发-简历v4_3.pdf",
+      "local_path": "E:\\Resume\\resume-processor\\搬家\\downloads\\0_后端开发-简历v4_3.pdf",
+      "downloaded": true,
+      "download_msg": "方法1成功",
+      "new_file_token": null
+    },
+    {
+      "row_index": 1,
+      "wechat_id": "LHH_ui",
+      "file_token": "DYxaboh49oteBjxtn05c9RecnKc",
+      "file_name": "数据分析-刘慧慧-本科.pdf",
+      "local_path": "E:\\Resume\\resume-processor\\搬家\\downloads\\1_数据分析-刘慧慧-本科.pdf",
+      "downloaded": true,
+      "download_msg": "方法1成功",
+      "new_file_token": null
+    },
+    {
+      "row_index": 2,
+      "wechat_id": "x15083222329",
+      "file_token": "APhUbtQcRo1dqVx8R6tcUiyHn5c",
+      "file_name": "郭晓霞产品经理-四年.pdf",
+      "local_path": "E:\\Resume\\resume-processor\\搬家\\downloads\\2_郭晓霞产品经理-四年.pdf",
+      "downloaded": true,
+      "download_msg": "方法1成功",
+      "new_file_token": null
+    },
+    {
+      "row_index": 3,
+      "wechat_id": "Lnikko102",
+      "file_token": "EEo5b5lMZoD4LGxQkfRcNPEFnQB",
+      "file_name": "产品-秋招简历.pdf",
+      "local_path": "E:\\Resume\\resume-processor\\搬家\\downloads\\3_产品-秋招简历.pdf",
+      "downloaded": true,
+      "download_msg": "方法1成功",
+      "new_file_token": null
+    },
+    {
+      "row_index": 4,
+      "wechat_id": "17793300190",
+      "file_token": "Oik8bboVkowfd1xYRfTciRAynCg",
+      "file_name": "运营、市场、管培生简历.pdf",
+      "local_path": "E:\\Resume\\resume-processor\\搬家\\downloads\\4_运营、市场、管培生简历.pdf",
+      "downloaded": true,
+      "download_msg": "方法1成功",
+      "new_file_token": null
+    }
+  ]
+}

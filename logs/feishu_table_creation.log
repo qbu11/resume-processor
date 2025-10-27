@@ -1,0 +1,53 @@
+2025-10-24 11:59:46,406 - src.integrations.feishu_client - INFO - 飞书客户端初始化成功
+2025-10-24 11:59:46,698 - src.integrations.feishu_client - ERROR - 飞书连接测试失败: 99991672 - Access denied. One of the following scopes is required: [bitable:app:readonly, bitable:app, base:app:read].应用尚未开通所需的应用身份权限：[bitable:app:readonly, bitable:app, base:app:read]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a870d0b51439100d/auth?q=bitable:app:readonly,bitable:app,base:app:read&op_from=openapi&token_type=tenant
+2025-10-24 11:59:46,698 - src.integrations.feishu_client - ERROR - 飞书API连接测试失败
+2025-10-24 12:07:26,163 - src.integrations.feishu_client - INFO - 飞书客户端初始化成功
+2025-10-24 12:07:26,443 - src.integrations.feishu_client - ERROR - 飞书连接测试失败: 91402 - NOTEXIST
+2025-10-24 12:07:26,443 - src.integrations.feishu_client - ERROR - 飞书API连接测试失败
+2025-10-24 12:07:53,054 - src.integrations.feishu_client - INFO - 飞书客户端初始化成功
+2025-10-24 12:07:53,055 - src.integrations.feishu_client - INFO - 飞书API连接测试成功
+2025-10-24 12:07:53,055 - src.integrations.feishu_client - INFO - 开始创建简历管理表: 简历管理表
+2025-10-24 12:07:54,970 - src.integrations.feishu_client - INFO - 成功创建多维表格: 简历管理表, app_token: HelybKMeoaQB3csDXk4cfQAAnSb
+2025-10-24 12:07:54,970 - src.integrations.feishu_client - INFO - 多维表格创建成功，app_token: HelybKMeoaQB3csDXk4cfQAAnSb
+2025-10-24 12:07:55,189 - src.integrations.feishu_client - INFO - 使用默认数据表，table_id: tblgOIj4KD71G7MY
+2025-10-24 12:07:55,478 - src.integrations.feishu_client - INFO - 获取到 4 个字段
+2025-10-24 12:08:01,145 - src.integrations.feishu_client - INFO - 删除默认字段: 单选
+2025-10-24 12:08:02,358 - src.integrations.feishu_client - INFO - 删除默认字段: 日期
+2025-10-24 12:08:03,550 - src.integrations.feishu_client - INFO - 删除默认字段: 附件
+2025-10-24 12:08:04,807 - src.integrations.feishu_client - INFO - 更新字段成功: 文件名
+2025-10-24 12:08:05,826 - src.integrations.feishu_client - INFO - 成功创建字段: 上传时间, field_id: fldYdrT4L1
+2025-10-24 12:08:05,826 - src.integrations.feishu_client - INFO - 字段创建成功: 上传时间
+2025-10-24 12:08:06,834 - src.integrations.feishu_client - INFO - 成功创建字段: 姓名, field_id: fldizPrGDz
+2025-10-24 12:08:06,834 - src.integrations.feishu_client - INFO - 字段创建成功: 姓名
+2025-10-24 12:08:08,270 - src.integrations.feishu_client - INFO - 成功创建字段: 手机号, field_id: fldxxzyBM8
+2025-10-24 12:08:08,270 - src.integrations.feishu_client - INFO - 字段创建成功: 手机号
+2025-10-24 12:08:09,293 - src.integrations.feishu_client - INFO - 成功创建字段: 邮箱, field_id: fldWRi1zFQ
+2025-10-24 12:08:09,293 - src.integrations.feishu_client - INFO - 字段创建成功: 邮箱
+2025-10-24 12:08:10,342 - src.integrations.feishu_client - INFO - 成功创建字段: 现居住地, field_id: fld8fxlUVk
+2025-10-24 12:08:10,342 - src.integrations.feishu_client - INFO - 字段创建成功: 现居住地
+2025-10-24 12:08:11,975 - src.integrations.feishu_client - INFO - 成功创建字段: 最高学历, field_id: fldUMAREZY
+2025-10-24 12:08:11,975 - src.integrations.feishu_client - INFO - 字段创建成功: 最高学历
+2025-10-24 12:08:13,032 - src.integrations.feishu_client - INFO - 成功创建字段: 毕业院校, field_id: fldhBGq8f5
+2025-10-24 12:08:13,032 - src.integrations.feishu_client - INFO - 字段创建成功: 毕业院校
+2025-10-24 12:08:14,356 - src.integrations.feishu_client - INFO - 成功创建字段: 累计工作年限, field_id: fld1TLBwaj
+2025-10-24 12:08:14,356 - src.integrations.feishu_client - INFO - 字段创建成功: 累计工作年限
+2025-10-24 12:08:15,362 - src.integrations.feishu_client - INFO - 成功创建字段: 最近公司, field_id: fldt1bQnnL
+2025-10-24 12:08:15,362 - src.integrations.feishu_client - INFO - 字段创建成功: 最近公司
+2025-10-24 12:08:16,441 - src.integrations.feishu_client - INFO - 成功创建字段: 主要技能, field_id: fldKG1C4YO
+2025-10-24 12:08:16,441 - src.integrations.feishu_client - INFO - 字段创建成功: 主要技能
+2025-10-24 12:08:17,463 - src.integrations.feishu_client - INFO - 成功创建字段: 项目经历摘要, field_id: fld5Q6uGmJ
+2025-10-24 12:08:17,464 - src.integrations.feishu_client - INFO - 字段创建成功: 项目经历摘要
+2025-10-24 12:08:18,607 - src.integrations.feishu_client - INFO - 成功创建字段: 抽取状态, field_id: fldZYX0ZTm
+2025-10-24 12:08:18,607 - src.integrations.feishu_client - INFO - 字段创建成功: 抽取状态
+2025-10-24 12:08:19,739 - src.integrations.feishu_client - INFO - 成功创建字段: 筛选结果, field_id: fldQtAnXtV
+2025-10-24 12:08:19,740 - src.integrations.feishu_client - INFO - 字段创建成功: 筛选结果
+2025-10-24 12:08:20,761 - src.integrations.feishu_client - INFO - 成功创建字段: 备注, field_id: fldzshNHtH
+2025-10-24 12:08:20,761 - src.integrations.feishu_client - INFO - 字段创建成功: 备注
+2025-10-24 12:08:20,761 - src.integrations.feishu_client - INFO - 简历管理表创建完成！成功创建 15 个字段
+2025-10-24 12:08:20,761 - src.integrations.feishu_client - INFO - 表格访问链接: https://u6lb91ymjl.feishu.cn/base/HelybKMeoaQB3csDXk4cfQAAnSb
+2025-10-24 12:08:21,049 - src.integrations.feishu_client - INFO - 获取到 15 个字段
+2025-10-24 12:08:21,050 - src.integrations.feishu_client - INFO - 表格验证结果: {'valid': True, 'total_fields': 15, 'missing_fields': [], 'extra_fields': [], 'field_details': [{'field_id': 'fld5gxlGfY', 'field_name': '文件名', 'type': 1, 'description': None}, {'field_id': 'fldYdrT4L1', 'field_name': '上传时间', 'type': 5, 'description': None}, {'field_id': 'fldizPrGDz', 'field_name': '姓名', 'type': 1, 'description': None}, {'field_id': 'fldxxzyBM8', 'field_name': '手机号', 'type': 13, 'description': None}, {'field_id': 'fldWRi1zFQ', 'field_name': '邮箱', 'type': 15, 'description': None}, {'field_id': 'fld8fxlUVk', 'field_name': '现居住地', 'type': 1, 'description': None}, {'field_id': 'fldUMAREZY', 'field_name': '最高学历', 'type': 3, 'description': None}, {'field_id': 'fldhBGq8f5', 'field_name': '毕业院校', 'type': 1, 'description': None}, {'field_id': 'fld1TLBwaj', 'field_name': '累计工作年限', 'type': 2, 'description': None}, {'field_id': 'fldt1bQnnL', 'field_name': '最近公司', 'type': 1, 'description': None}, {'field_id': 'fldKG1C4YO', 'field_name': '主要技能', 'type': 1, 'description': None}, {'field_id': 'fld5Q6uGmJ', 'field_name': '项目经历摘要', 'type': 1, 'description': None}, {'field_id': 'fldZYX0ZTm', 'field_name': '抽取状态', 'type': 3, 'description': None}, {'field_id': 'fldQtAnXtV', 'field_name': '筛选结果', 'type': 3, 'description': None}, {'field_id': 'fldzshNHtH', 'field_name': '备注', 'type': 1, 'description': None}]}
+2025-10-24 12:08:21,050 - src.integrations.feishu_client - INFO - 请将以下信息更新到配置文件中：
+2025-10-24 12:08:21,050 - src.integrations.feishu_client - INFO - app_token: HelybKMeoaQB3csDXk4cfQAAnSb
+2025-10-24 12:08:21,050 - src.integrations.feishu_client - INFO - table_id: tblgOIj4KD71G7MY
+2025-10-24 12:08:21,050 - src.integrations.feishu_client - INFO - 访问链接: https://u6lb91ymjl.feishu.cn/base/HelybKMeoaQB3csDXk4cfQAAnSb

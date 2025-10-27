@@ -1,0 +1,25 @@
+{
+  "total": 2,
+  "success": 2,
+  "failed": 0,
+  "partial": 0,
+  "files": [
+    {
+      "filename": "产品经理-陈昕琪.pdf",
+      "success": true,
+      "error": null,
+      "processing_time": 22.18436574935913,
+      "status": "success",
+      "completion_score": 0.8
+    },
+    {
+      "filename": "产品经理-陈昕琪.pdf",
+      "success": true,
+      "error": null,
+      "processing_time": 19.04461169242859,
+      "status": "success",
+      "completion_score": 0.8
+    }
+  ],
+  "generated_at": "2025-10-24T12:12:50.283991"
+}

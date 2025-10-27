@@ -1,0 +1,28 @@
+[
+    {
+        "type": "text",
+        "text": "求职简历",
+        "text_level": 1,
+        "bbox": [
+            423,
+            87,
+            574,
+            118
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/f70db3e4f65d57f118a0f30044d95803a51558e772f649cbb89c489083630063.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=8>求职间历</td></tr><tr><td rowspan=1 colspan=1>求职意向</td><td rowspan=1 colspan=7>行政专员</td></tr><tr><td rowspan=1 colspan=8>基本信息</td></tr><tr><td rowspan=1 colspan=1>姓名</td><td rowspan=1 colspan=1>艾紫赞</td><td rowspan=1 colspan=1>性别</td><td rowspan=1 colspan=1>女</td><td rowspan=1 colspan=2>民族</td><td rowspan=1 colspan=1>汉</td><td rowspan=4 colspan=1>8</td></tr><tr><td rowspan=1 colspan=1>政治面貌</td><td rowspan=1 colspan=1>团员</td><td rowspan=1 colspan=1>出生日期</td><td rowspan=1 colspan=1>2001.01</td><td rowspan=1 colspan=2>婚否</td><td rowspan=1 colspan=1>未婚</td></tr><tr><td rowspan=1 colspan=1>学历</td><td rowspan=1 colspan=1>本科</td><td rowspan=1 colspan=1>现所在地</td><td rowspan=1 colspan=1>北京</td><td rowspan=1 colspan=2>健康状况</td><td rowspan=1 colspan=1>健康</td></tr><tr><td rowspan=1 colspan=1>手机号码</td><td rowspan=1 colspan=2>17319205058</td><td rowspan=1 colspan=1>电子邮箱</td><td rowspan=1 colspan=3>1963423060@qq.com</td></tr><tr><td rowspan=1 colspan=8>教育培训经历</td></tr><tr><td rowspan=1 colspan=2>起止时间</td><td rowspan=1 colspan=3>教育机构</td><td rowspan=1 colspan=3>专业及学位</td></tr><tr><td rowspan=1 colspan=2>2021.9-2023.06</td><td rowspan=1 colspan=3>郑州财经学院</td><td rowspan=1 colspan=3>本科 (酒店管理)</td></tr><tr><td rowspan=1 colspan=2></td><td rowspan=1 colspan=3></td><td rowspan=1 colspan=3></td></tr><tr><td rowspan=1 colspan=8>工作经历</td></tr><tr><td rowspan=1 colspan=2>起止时间</td><td rowspan=1 colspan=3>公司名称及职位</td><td rowspan=1 colspan=3>工作内容</td></tr><tr><td rowspan=1 colspan=2>2023.06-2023.12</td><td rowspan=1 colspan=3>北京香格里拉酒店 (预订部）实习</td><td rowspan=1 colspan=3>接受线上、线下的预定要求，并给予妥善解决等</td></tr><tr><td rowspan=1 colspan=2>2024.1-2024.11</td><td rowspan=1 colspan=3>北京日和行政酒店 (前厅部)</td><td rowspan=1 colspan=3>为客人提供接待、预定、问询、结账等服务</td></tr><tr><td rowspan=1 colspan=2></td><td rowspan=1 colspan=3></td><td rowspan=1 colspan=3></td></tr><tr><td rowspan=1 colspan=2></td><td rowspan=1 colspan=3></td><td rowspan=1 colspan=3></td></tr><tr><td rowspan=1 colspan=8>其他个人介绍</td></tr><tr><td rowspan=1 colspan=2>个人技能</td><td rowspan=1 colspan=6>语言技能：普通话二甲办公技能：熟练使用Office 办公软件，如word、excel、powerpoint 等其他技能:手工、在校期间组织过活动</td></tr><tr><td rowspan=1 colspan=2>获奖情况</td><td rowspan=1 colspan=6>国家奖学金、三好学生称号</td></tr><tr><td rowspan=1 colspan=2>自我评价</td><td rowspan=1 colspan=6>我是一个充满着热情和责任感的管理学应届毕业生，具备扎实的理论基础和丰富的实习经验。我擅长团队协作与沟通，能够在高压环境中高效工作，快速适应不同的工作要求。在工作期间注重细节，追求卓越并且致力于为企业创作和谐且高效的工作环境。对行政管理充满热情，我相信通过我的努力和专业素养能够为团队带来积极的影响和显著价值。</td></tr></table>",
+        "bbox": [
+            80,
+            104,
+            919,
+            916
+        ],
+        "page_idx": 0
+    }
+]
