@@ -1,0 +1,1 @@
+print(max(range(101), key=lambda i: i**(101 - i)))
